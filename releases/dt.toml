@@ -5725,6 +5725,12 @@ commits = ["bdca88a774151e99a7367885883f7af3382f2cfd"]
 at = 2026-11-21T13:11:38Z
 seq = 1046
 
+[[approved]]
+task = "DT-SHARED-TASK-0422"
+commits = ["0f1bf617ad2eeafa55c5a390bdf4b05289baf135", "f19542a1e1969ecdde1ea92bf8b39fb07c087277", "0d68171da20f7c95fafcc1a1bbdbde9eb238bb40", "9f5b46b68c6ef9db709a3af6318979ef47f9fdac"]
+at = 2026-11-21T13:11:39Z
+seq = 1047
+
 [[later]]
 task = "DT-DESKTOP-TASK-0204"
 at = 2026-11-02T10:13:28Z
