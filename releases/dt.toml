@@ -7333,6 +7333,14 @@ outcome = "failed"
 why = 'its member reported that the release failed: verify (fix on next): .claude/ci/check-prose --log build/check-prose.log exited 1. prose-lint counted 74 vague words against the 73 recorded; the 74th was "names" in the docstring of check_parent in requirement-spec/scripts/check_requirements.py:528, from de58caa of SKILLS-TASK-0159. The fix is 4b46a1d on next (Refs: SKILLS-TASK-0159), pushed; please review it and send the request again. Nothing was committed on main, tagged or pushed besides next.'
 at = 2026-11-20T23:54:46Z
 
+[[release_closed]]
+key = "01M7YDB9773Z03A4KBEXD69H9C"
+outcome = "released"
+tag = "v0.19.0"
+tip = "6d2dd9c5e149bcb47f4137ab6efe170ec9608034"
+tell = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded", "dt-lab"]
+at = 2026-11-21T06:46:11Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
