@@ -5401,6 +5401,12 @@ commits = ["882cdfc6f7e242eb45f6277dc7ba86683cd9c1d2"]
 at = 2026-11-21T05:55:14Z
 seq = 992
 
+[[approved]]
+task = "DT-SECRETS-TASK-0270"
+commits = ["0e3120f1056438ebd5d88a504883530350d17ddd"]
+at = 2026-11-21T05:55:14Z
+seq = 993
+
 [[later]]
 task = "DT-DESKTOP-TASK-0204"
 at = 2026-11-02T10:13:28Z
