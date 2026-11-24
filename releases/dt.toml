@@ -8290,6 +8290,17 @@ moved = ["SKILLS-TASK-0199"]
 removed = []
 at = 2026-11-23T23:27:03Z
 
+[[release]]
+key = "01M87YFVD47Y8A6SPH0DR7RXJC"
+member = "skills"
+main = "09034828bf7ab81955e5189bf47cb5e15373b1bc"
+approved = ["94ea0482668f154a6ecaa13b69e5dbbe4ffd7751", "beaf36abbfa4d81e8ace2a4f4c4905dacd098a81", "012e0ba12341f78fe429e5aeb9d41dd2ec0e3257", "b86011e4d8e37558e08884db92a029efb83dbbdc", "02a6848f1790779a63d9d547cef506e7ca8c0564", "0358ba08d4d3b5a36afd95bfcfb511654f0960ca", "baf04a54b5dd0989d9701ee9dac79375d30714f4", "190450faefc0f44e5959fe02583988c99a07600c", "d91415cfe60329632bc1bc7713cbc30fb2ebb0a5", "5f6888a8e98f1b0a61e19d21e4b8fdb27ddb37ec"]
+revert = []
+untasked = ["11448a39bbdc49a54006392dcdbd8b20756af09a"]
+moved = ["SKILLS-TASK-0199"]
+removed = []
+at = 2026-11-24T23:33:07Z
+
 [[release_closed]]
 key = "01M68PP9QXF9ZHQ990RJ7HHGN5"
 outcome = "refused"
