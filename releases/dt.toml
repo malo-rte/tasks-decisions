@@ -8485,6 +8485,17 @@ moved = ["DT-SHARED-TASK-0463", "DT-SHARED-TASK-0455", "DT-SHARED-TASK-0474", "D
 removed = []
 at = 2026-11-25T06:08:25Z
 
+[[release]]
+key = "01M88ZGFYVFN6EFAGG73GT2J2R"
+member = "skills"
+main = "1f2d4d0eebedcd16b47b446d6121e94997f73274"
+approved = ["38560a8c2b232ad4c5770d7794960aa30dc7a0d5", "5811f0b4f998aeb779100aee78db62ec919ae41a"]
+revert = []
+untasked = ["01670a9a76b759934e058f6ceef8f9242fef69ff"]
+moved = []
+removed = []
+at = 2026-11-25T09:10:11Z
+
 [[release_closed]]
 key = "01M68PP9QXF9ZHQ990RJ7HHGN5"
 outcome = "refused"
