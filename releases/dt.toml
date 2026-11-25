@@ -8898,6 +8898,14 @@ tip = "de455f7593571b9c5b62834a1d807ccbcb1ad320"
 tell = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded", "dt-lab"]
 at = 2026-11-24T23:36:47Z
 
+[[release_closed]]
+key = "01M88816MZX6WK7X7EGCC1KF4W"
+outcome = "released"
+tag = "v0.23.0"
+tip = "1f2d4d0eebedcd16b47b446d6121e94997f73274"
+tell = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded", "dt-lab"]
+at = 2026-11-25T02:22:30Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
