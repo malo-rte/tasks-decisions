@@ -8013,6 +8013,12 @@ task = "DT-WORKSPACE-TASK-0202"
 at = 2026-11-10T07:10:27Z
 seq = 441
 
+[[assigned]]
+commit = "147eda64027cf6ba6dbed3cbd4c2a347aa799641"
+task = "DT-EMBEDDED-TASK-0113"
+at = 2026-11-26T07:11:56Z
+seq = 1354
+
 [[release]]
 key = "01M68PP9QXF9ZHQ990RJ7HHGN5"
 member = "dt-workspace"
