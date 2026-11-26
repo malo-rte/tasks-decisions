@@ -9570,6 +9570,14 @@ outcome = "failed"
 why = 'its member reported that the release failed: Step 7, verify: ./run-all-checks.sh exited 1, because the check `prose: lint` failed on the vague word "gave" in a comment at lib/arkiv-core/src/labels.rs:42, from DT-ARKIV-TASK-0183 (commit cc08d4c). The fix is a one-word change of that comment, committed on next with Refs: DT-ARKIV-TASK-0183. Please review it and send the release request again. Nothing was pushed.'
 at = 2026-11-26T17:55:09Z
 
+[[release_closed]]
+key = "01M8CGB2GNG3Q0M28PGJK43PPJ"
+outcome = "released"
+tag = "v0.3.0"
+tip = "23f8eead9dd7b90e904d8e233f2f21596d23eca0"
+tell = ["dt-desktop"]
+at = 2026-11-26T19:54:02Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
