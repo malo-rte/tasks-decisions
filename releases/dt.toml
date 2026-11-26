@@ -9040,6 +9040,17 @@ moved = []
 removed = []
 at = 2026-11-26T18:02:03Z
 
+[[release]]
+key = "01M8CVSVBBVFFRD44665C33H8D"
+member = "skills"
+main = "2a1226658f2d3c447344ce999d94191d45e54068"
+approved = ["ccf90c0b6db8df22f88ed32562c808ac5847c6d1", "31fcc6c52b88cdd47fa9a531aedc41eee2b2b97d", "239bd711c5efcf6becebc3955a66fc5b59a78e81", "e5504d7a8d3d3aef3f23287732265ed3825e4177", "944c78bc710f4ef66ebc5de8ae1eb3a15aa7ea96", "757002c0f047b39dbd6ae718370a3a414b85248c", "26b4c2dddcb8059bc326961184ba5a9554f14128"]
+revert = []
+untasked = ["ac7f2a434b4f3f7a33e2c73625e1248a895f2163"]
+moved = []
+removed = []
+at = 2026-11-26T21:22:21Z
+
 [[release_closed]]
 key = "01M68PP9QXF9ZHQ990RJ7HHGN5"
 outcome = "refused"
