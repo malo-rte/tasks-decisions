@@ -9327,6 +9327,12 @@ tip = "46367e8cfd7aacd8623d639e0b8353bf935db543"
 tell = ["dt-desktop"]
 at = 2026-11-25T10:28:01Z
 
+[[release_closed]]
+key = "01M8ATKXT00HWWAS4RMRB5Y6GE"
+outcome = "failed"
+why = "its member reported that the release failed: Step 1, the check of next, failed: four commits on next belong to no approved task and are not in untasked: 1085fd3fed6d6c7706c76c5bbd7d86f078827d45, 0557664cf9dd901b9ec55c2f729f7a0380440adc, bfebaca1a7bc5272d9b120eda2de54f42a49a1a5 and c314ec8ff348952e69eb90a70c721abe7c8fab0c. They are installs of the skills pack made on 2026-11-03 and 2026-11-04 with no Refs: trailer. Nothing was changed on next and nothing was pushed. Please admit them as untasked in the review, or choose a task that records them, and send the request again."
+at = 2026-11-26T02:25:22Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
