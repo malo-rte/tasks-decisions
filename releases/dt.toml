@@ -9516,3 +9516,8 @@ at = 2026-11-25T09:12:54Z
 key = "01M890BNZQ8W3FNNG5T5ARB3QF"
 to = ["dt-desktop"]
 at = 2026-11-25T10:28:01Z
+
+[[release_told]]
+key = "01M8AW9T5NMM9721WDEBGJBQ0X"
+to = ["dt-arkiv", "dt-desktop"]
+at = 2026-11-26T06:24:16Z
