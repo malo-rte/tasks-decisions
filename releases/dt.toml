@@ -9389,6 +9389,14 @@ outcome = "failed"
 why = """its member reported that the release failed: Step 7, the full test run, failed one of 66 checks: `docs: index rendered`, because docs/INDEX.adoc is not what `docs-librarian render` writes after step 6 changed the manuals' versions in docs/_index.yaml. dt-secrets has no .claude/skill-config/release/config.toml, so step 6 rendered nothing. Nothing was committed or pushed; the version change is staged in the checkout only. The fix is a commit on next that adds the settings file with `render = [["docs-librarian", "render"]]`, in a task for the developer to approve, and then the request again."""
 at = 2026-11-26T02:46:34Z
 
+[[release_closed]]
+key = "01M8AW9T5NMM9721WDEBGJBQ0X"
+outcome = "released"
+tag = "v0.3.0"
+tip = "a7ea46daa29a5c2c67e5d23ea3ede2d5051be7a7"
+tell = ["dt-arkiv", "dt-desktop"]
+at = 2026-11-26T06:24:15Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
