@@ -9367,6 +9367,12 @@ outcome = "failed"
 why = "its member reported that the release failed: Step 1, the check of next, failed: four commits on next belong to no approved task and are not in untasked: 1085fd3fed6d6c7706c76c5bbd7d86f078827d45, 0557664cf9dd901b9ec55c2f729f7a0380440adc, bfebaca1a7bc5272d9b120eda2de54f42a49a1a5 and c314ec8ff348952e69eb90a70c721abe7c8fab0c. They are installs of the skills pack made on 2026-11-03 and 2026-11-04 with no Refs: trailer. Nothing was changed on next and nothing was pushed. Please admit them as untasked in the review, or choose a task that records them, and send the request again."
 at = 2026-11-26T02:25:22Z
 
+[[release_closed]]
+key = "01M8AVF8SHTPX8BSRWKG993SD9"
+outcome = "failed"
+why = """its member reported that the release failed: Step 7, the full test run, failed one of 66 checks: `docs: index rendered`, because docs/INDEX.adoc is not what `docs-librarian render` writes after step 6 changed the manuals' versions in docs/_index.yaml. dt-secrets has no .claude/skill-config/release/config.toml, so step 6 rendered nothing. Nothing was committed or pushed; the version change is staged in the checkout only. The fix is a commit on next that adds the settings file with `render = [["docs-librarian", "render"]]`, in a task for the developer to approve, and then the request again."""
+at = 2026-11-26T02:46:34Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
