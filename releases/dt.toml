@@ -10094,6 +10094,12 @@ tip = "30d0061d131b02f180aba7e3f09132f312bcfe0c"
 tell = ["dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop"]
 at = 2026-11-27T08:01:44Z
 
+[[release_closed]]
+key = "01M8E3QFACWHENHGDRYQFM95W6"
+outcome = "failed"
+why = "its member reported that the release failed: release-request: changelog (fix on next): the ## [Unreleased] section of CHANGELOG.md is empty. None of the 8 approved tasks wrote a changelog entry. The fix is a commit on next that writes the entries of the 8 tasks into the Unreleased section; the developer reviews it, assigns it to a task or admits it without one, and sends the request again."
+at = 2026-11-27T09:00:53Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
