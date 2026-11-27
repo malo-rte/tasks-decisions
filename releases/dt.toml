@@ -10279,6 +10279,14 @@ outcome = "failed"
 why = "its member reported that the release failed: release-request: changelog (fix on next): the ## [Unreleased] section of CHANGELOG.md is empty. DT-ARKIV-TASK-0190 and DT-ARKIV-TASK-0191 added no changelog entry. dt-arkiv asks the developer to approve a commit on next that adds the entries for the adoption of the skills pack v0.25.0, dt-shared v0.20.0 and dt-secrets v0.4.0, and then to send the release request again."
 at = 2026-11-27T09:56:33Z
 
+[[release_closed]]
+key = "01M8E7YH1TFSGS1TQMSCKGE39X"
+outcome = "released"
+tag = "v0.26.0"
+tip = "2993d87f0b64858f61e7af7ef85fc1a49128cb8b"
+tell = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded", "dt-lab"]
+at = 2026-11-27T10:21:03Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
