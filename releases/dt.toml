@@ -10398,6 +10398,14 @@ outcome = "failed"
 why = "its member reported that the release failed: Not run: the Unreleased section of CHANGELOG.md is empty and changelog.d has no fragment, because DT-SECRETS-TASK-0360 wrote no changelog entry, so step 6 would stop. The fix is a commit on next with the fragment changelog.d/DT-SECRETS-TASK-0360.md and the trailer Refs: DT-SECRETS-TASK-0360; the developer approves it with the task and sends the request again."
 at = 2026-11-27T10:37:18Z
 
+[[release_closed]]
+key = "01M8E9HASQFZ3EAT1EXHB2NWNJ"
+outcome = "released"
+tag = "v0.5.0"
+tip = "1e5d19e2573f3f27da9a702a72ca9507aceea531"
+tell = ["dt-arkiv", "dt-desktop"]
+at = 2026-11-27T13:02:09Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
