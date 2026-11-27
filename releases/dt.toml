@@ -10323,3 +10323,8 @@ at = 2026-11-27T00:59:36Z
 key = "01M8E057E4WYNKFFK4ZGAVNK06"
 to = ["dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop"]
 at = 2026-11-27T08:01:45Z
+
+[[release_told]]
+key = "01M8E4B1X63TP1TQ5VB3ZA3JYY"
+to = ["dt-arkiv", "dt-desktop"]
+at = 2026-11-27T09:47:22Z
