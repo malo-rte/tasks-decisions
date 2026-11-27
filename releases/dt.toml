@@ -9713,6 +9713,17 @@ moved = ["DT-SECRETS-TASK-0048", "DT-SECRETS-TASK-0072", "DT-SECRETS-TASK-0040",
 removed = []
 at = 2026-11-27T10:36:15Z
 
+[[release]]
+key = "01M8E9HASQFZ3EAT1EXHB2NWNJ"
+member = "dt-secrets"
+main = "74b4924845bfffe0822a24d7bd6d8ca0b63e1158"
+approved = ["d5154f07eb4e9fa5a5fcff72626a3ebcab41eee1", "71592268684b2ecbb153d26ef4b4e6cb1befc095"]
+revert = []
+untasked = ["004ce78594668ea11f53a76a9441652b700b5779"]
+moved = ["DT-SECRETS-TASK-0048", "DT-SECRETS-TASK-0072", "DT-SECRETS-TASK-0040", "DT-SECRETS-TASK-0041", "DT-SECRETS-TASK-0045", "DT-SECRETS-TASK-0064", "DT-SECRETS-TASK-0070"]
+removed = []
+at = 2026-11-27T10:41:37Z
+
 [[release_closed]]
 key = "01M68PP9QXF9ZHQ990RJ7HHGN5"
 outcome = "refused"
