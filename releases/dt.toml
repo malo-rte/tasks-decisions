@@ -8551,6 +8551,12 @@ task = "DT-EMBEDDED-TASK-0113"
 at = 2026-11-26T07:12:16Z
 seq = 1355
 
+[[assigned]]
+commit = "3f67346300994a660e8ba4f61d35226079552ced"
+task = "DT-SECRETS-TASK-0359"
+at = 2026-11-27T09:09:57Z
+seq = 1445
+
 [[release]]
 key = "01M68PP9QXF9ZHQ990RJ7HHGN5"
 member = "dt-workspace"
