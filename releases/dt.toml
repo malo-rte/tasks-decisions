@@ -10171,6 +10171,14 @@ outcome = "failed"
 why = "its member reported that the release failed: Not run: the request reverts 3f67346, the commit that writes the changelog entries of the eight approved tasks, so step 6 would stop again on an empty Unreleased section of CHANGELOG.md. The developer assigns 3f67346 to DT-SECRETS-TASK-0359 with `taskctl review assign dt 3f67346 DT-SECRETS-TASK-0359` and sends the request again."
 at = 2026-11-27T09:09:28Z
 
+[[release_closed]]
+key = "01M8E4B1X63TP1TQ5VB3ZA3JYY"
+outcome = "released"
+tag = "v0.4.0"
+tip = "74b4924845bfffe0822a24d7bd6d8ca0b63e1158"
+tell = ["dt-arkiv", "dt-desktop"]
+at = 2026-11-27T09:47:21Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
