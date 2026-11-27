@@ -8391,6 +8391,11 @@ task = "DT-SECRETS-TASK-0040"
 at = 2026-11-27T08:59:36Z
 seq = 1437
 
+[[later]]
+task = "DT-SECRETS-TASK-0041"
+at = 2026-11-27T08:59:37Z
+seq = 1438
+
 [[unqueued]]
 task = "SKILLS-TASK-0108"
 at = 2026-11-15T04:43:05Z
