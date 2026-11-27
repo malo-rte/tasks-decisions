@@ -8089,6 +8089,12 @@ commits = ["9fbf9d24738f23da28233ae91d277f150bfd72e1"]
 at = 2026-11-27T16:06:59Z
 seq = 1488
 
+[[approved]]
+task = "DT-EMBEDDED-TASK-0089"
+commits = ["5228d8980fd596540a9c5ff34a47919d9df70fdd"]
+at = 2026-11-27T16:07:00Z
+seq = 1489
+
 [[later]]
 task = "DT-DESKTOP-TASK-0204"
 at = 2026-11-02T10:13:28Z
