@@ -11633,3 +11633,8 @@ at = 2026-11-29T09:03:33Z
 key = "01M8MBACK6T9SGE18G37RFNTQS"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded", "dt-lab", "dt-config"]
 at = 2026-11-29T19:12:33Z
+
+[[release_told]]
+key = "01M8MET0Q2STVTP16WY0FAYT5C"
+to = ["dt-desktop"]
+at = 2026-11-29T20:13:37Z
