@@ -10786,6 +10786,18 @@ moved = []
 removed = []
 at = 2026-11-29T22:31:59Z
 
+[[release]]
+key = "01M8MQKAVZRNSKK4BT1R2W8H3M"
+member = "dt-secrets"
+main = "1e5d19e2573f3f27da9a702a72ca9507aceea531"
+approved = ["29142017c262a4d388e419278e1c776d9abd4186", "29142017c262a4d388e419278e1c776d9abd4186", "ceae275cf1de203103989b38573b639455d7d0f9", "4d1576c529cf0536ba0f07b40dacb7c3d9510ad4", "84b6c8af33efd4926b10bd16945f5cdaad6d6d60"]
+revert = ["19f069fe8bd9745bb2ee0cb33222daf312a61d18"]
+untasked = ["349ef930b0e013f104ef31d42be711e52adc2598", "9301d2a1f59d5aac14aaaa876bd1c1c86a161c98"]
+assigned = ["4d1576c529cf0536ba0f07b40dacb7c3d9510ad4"]
+moved = []
+removed = []
+at = 2026-11-29T22:42:49Z
+
 [[release_closed]]
 key = "01M68PP9QXF9ZHQ990RJ7HHGN5"
 outcome = "refused"
