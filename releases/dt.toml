@@ -11758,3 +11758,8 @@ at = 2026-11-29T19:12:33Z
 key = "01M8MET0Q2STVTP16WY0FAYT5C"
 to = ["dt-desktop"]
 at = 2026-11-29T20:13:37Z
+
+[[release_told]]
+key = "01M8MRXQFXBC40Z62QC61SQPBF"
+to = ["dt-arkiv", "dt-desktop"]
+at = 2026-11-29T23:14:07Z
