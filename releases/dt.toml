@@ -9487,6 +9487,11 @@ task = "DT-WORKSPACE-TASK-0561"
 at = 2026-11-29T18:55:37Z
 seq = 1624
 
+[[later]]
+task = "DT-WORKSPACE-TASK-0563"
+at = 2026-11-29T18:55:41Z
+seq = 1625
+
 [[unqueued]]
 task = "SKILLS-TASK-0108"
 at = 2026-11-15T04:43:05Z
