@@ -11367,6 +11367,12 @@ tip = "4ebd853afeb384cf673e073d1c5cb401691aec11"
 tell = ["dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop"]
 at = 2026-11-29T09:03:32Z
 
+[[release_closed]]
+key = "01M8MBACP5QR13EX6ZHVAZS7QW"
+outcome = "failed"
+why = 'its member reported that the release failed: Step 1, the check of next, failed before any change: the approved tasks DT-WORKSPACE-TASK-0501, 0527, 0528, 0536 and 0551 have no changelog fragment and no commit with the trailer "Changelog: none, REASON". Their commits change only documents, dependency versions and the skills pack. I add one commit on next that refers to the five tasks with that trailer; please approve it in the review and send the request again.'
+at = 2026-11-29T19:10:41Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
