@@ -10859,6 +10859,17 @@ moved = []
 removed = []
 at = 2026-11-29T23:05:58Z
 
+[[release]]
+key = "01M8MVBQYSKHAY820XM4T43ZF8"
+member = "dt-workspace"
+main = "af9ae7b3a3122b3b69db58efa77375fe4cee61b4"
+approved = ["caae1cdb6b1005877b4ca79e5d1025f5515b085e"]
+revert = []
+untasked = ["dcfa9baccb576042e46ae610270e8a9e397378c5"]
+moved = ["DT-WORKSPACE-TASK-0550", "DT-WORKSPACE-TASK-0559", "DT-WORKSPACE-TASK-0561", "DT-WORKSPACE-TASK-0563"]
+removed = []
+at = 2026-11-29T23:48:34Z
+
 [[release_closed]]
 key = "01M68PP9QXF9ZHQ990RJ7HHGN5"
 outcome = "refused"
