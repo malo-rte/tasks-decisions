@@ -11566,6 +11566,14 @@ outcome = "failed"
 why = """its member reported that the release failed: Step 1 of release-request prepare stopped before any change: DT-SECRETS-TASK-0064 has no changelog.d/DT-SECRETS-TASK-0064.md and no commit with the trailer "Changelog: none, REASON". The task changed no code and was closed against 2914201, the skills adoption commit. dt-secrets proposes an empty commit on next with "Refs: DT-SECRETS-TASK-0064" and "Changelog: none, the task found the causes and changed no code", after the developer's approval in the session; please send a new request after it is pushed. Nothing was reverted, committed or pushed."""
 at = 2026-11-29T23:01:06Z
 
+[[release_closed]]
+key = "01M8MRXQFXBC40Z62QC61SQPBF"
+outcome = "released"
+tag = "v0.6.0"
+tip = "00279917aefaf44a088bba798eefb0446c55959b"
+tell = ["dt-arkiv", "dt-desktop"]
+at = 2026-11-29T23:14:06Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
