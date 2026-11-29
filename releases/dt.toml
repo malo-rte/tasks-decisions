@@ -9318,11 +9318,6 @@ at = 2026-11-24T21:34:08Z
 seq = 1250
 
 [[later]]
-task = "DT-WORKSPACE-TASK-0485"
-at = 2026-11-24T21:34:10Z
-seq = 1251
-
-[[later]]
 task = "DT-WORKSPACE-TASK-0486"
 at = 2026-11-24T21:34:11Z
 seq = 1252
@@ -9453,11 +9448,6 @@ at = 2026-11-27T20:01:44Z
 seq = 1502
 
 [[later]]
-task = "DT-WORKSPACE-TASK-0557"
-at = 2026-11-29T02:00:05Z
-seq = 1567
-
-[[later]]
 task = "SKILLS-TASK-0199"
 at = 2026-11-29T08:48:30Z
 seq = 1604
@@ -9501,11 +9491,6 @@ seq = 571
 task = "DT-SECRETS-TASK-0304"
 at = 2026-11-22T06:21:56Z
 seq = 1164
-
-[[unqueued]]
-task = "DT-WORKSPACE-TASK-0485"
-at = 2026-11-27T00:05:20Z
-seq = 1393
 
 [[assigned]]
 commit = "aecc96ece0174add215654fb27af760a15a4de88"
