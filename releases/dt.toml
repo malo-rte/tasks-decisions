@@ -11290,6 +11290,11 @@ key = "01M8N51QXTYYJX6PGZKB97KYJK"
 to = ["dt-desktop"]
 at = 2026-11-30T02:41:30Z
 
+[[release_told]]
+key = "01M8PXXA0S0SFBVNE37EQ0HZXT"
+to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded", "dt-lab"]
+at = 2026-11-30T19:17:13Z
+
 [[placed]]
 id = "SKILLS-TASK-0236"
 from = 1
