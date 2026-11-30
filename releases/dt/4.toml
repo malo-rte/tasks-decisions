@@ -1,0 +1,27 @@
+number = 4
+tasks = ["DT-NET-TASK-0004", "DT-NET-TASK-0005", "DT-NET-TASK-0006", "DT-NET-TASK-0007", "DT-NET-TASK-0008"]
+
+[[placed]]
+id = "DT-NET-TASK-0004"
+at = 2026-11-30T22:43:09Z
+seq = 1
+
+[[placed]]
+id = "DT-NET-TASK-0005"
+at = 2026-11-30T22:43:09Z
+seq = 2
+
+[[placed]]
+id = "DT-NET-TASK-0006"
+at = 2026-11-30T22:43:09Z
+seq = 3
+
+[[placed]]
+id = "DT-NET-TASK-0007"
+at = 2026-11-30T22:43:09Z
+seq = 4
+
+[[placed]]
+id = "DT-NET-TASK-0008"
+at = 2026-11-30T22:43:09Z
+seq = 5
