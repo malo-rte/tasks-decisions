@@ -9295,6 +9295,12 @@ task = "DT-ARKIV-TASK-0197"
 at = 2026-11-30T23:03:30Z
 seq = 1675
 
+[[assigned]]
+commit = "63b1340ccbc2e0b84e03134621f8ee61d5e53823"
+task = "DT-DESKTOP-TASK-0344"
+at = 2026-11-30T23:03:37Z
+seq = 1676
+
 [[release_started]]
 key = "01M68PP9QXF9ZHQ990RJ7HHGN5"
 member = "dt-workspace"
