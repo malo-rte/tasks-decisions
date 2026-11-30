@@ -10310,6 +10310,17 @@ postponed = ["DT-WORKSPACE-TASK-0550", "DT-WORKSPACE-TASK-0559", "DT-WORKSPACE-T
 removed = []
 at = 2026-11-30T02:37:52Z
 
+[[release_started]]
+key = "01M8PXXA0S0SFBVNE37EQ0HZXT"
+member = "skills"
+main = "53d0167538a4a2df76a8eacdb074f1c05cb32af5"
+approved = ["7f39bc42857d42370519df70733b2df577877d2c", "3ea2fac29de3ebc85938ab4ac55a879bf7456ca6", "64afc0f546e5b591d10556818996ce5e01a6fbc1"]
+revert = []
+untasked = ["4e55a17cf74379a9aa49850fb0c73a9fb5b716e0"]
+postponed = ["SKILLS-TASK-0236"]
+removed = []
+at = 2026-11-30T19:11:36Z
+
 [[release_closed]]
 key = "01M68PP9QXF9ZHQ990RJ7HHGN5"
 outcome = "refused"
