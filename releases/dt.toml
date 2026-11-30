@@ -10502,6 +10502,18 @@ postponed = ["SKILLS-TASK-0236"]
 removed = []
 at = 2026-11-30T19:11:36Z
 
+[[release_started]]
+key = "01M8QB9DEVBZ88KBJMSP6N3ZHY"
+member = "dt-secrets"
+main = "00279917aefaf44a088bba798eefb0446c55959b"
+approved = ["37f75085e281efd6845c333a38d597518b0e94d8", "2037b222a44ea5a9e34102d7f9562a7fe002024b", "351c144cbfb8bd0f2826faf2dbce78e755d7196c"]
+revert = []
+untasked = ["c8015f30d9b7e76ab0083b0d4288be4796aff8e1"]
+assigned = ["2037b222a44ea5a9e34102d7f9562a7fe002024b"]
+postponed = []
+removed = []
+at = 2026-11-30T23:05:24Z
+
 [[release_closed]]
 key = "01M68PP9QXF9ZHQ990RJ7HHGN5"
 outcome = "refused"
