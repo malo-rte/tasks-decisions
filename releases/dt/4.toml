@@ -1,5 +1,5 @@
 number = 4
-tasks = ["DT-NET-TASK-0004", "DT-NET-TASK-0005", "DT-NET-TASK-0006", "DT-NET-TASK-0007", "DT-NET-TASK-0008"]
+tasks = ["DT-NET-TASK-0004", "DT-NET-TASK-0005", "DT-NET-TASK-0006", "DT-NET-TASK-0007", "DT-NET-TASK-0008", "DT-SECRETS-TASK-0041", "DT-SECRETS-TASK-0045", "DT-SECRETS-TASK-0048", "DT-SECRETS-TASK-0070", "DT-SECRETS-TASK-0072", "DT-SECRETS-TASK-0080", "DT-SECRETS-TASK-0006", "DT-SECRETS-TASK-0007", "DT-ARKIV-TASK-0016", "DT-ARKIV-TASK-0017", "DT-ARKIV-TASK-0018", "DT-ARKIV-TASK-0019", "DT-ARKIV-TASK-0024", "DT-DESKTOP-TASK-0013"]
 
 [[placed]]
 id = "DT-NET-TASK-0004"
@@ -25,3 +25,73 @@ seq = 4
 id = "DT-NET-TASK-0008"
 at = 2026-11-30T22:43:09Z
 seq = 5
+
+[[placed]]
+id = "DT-SECRETS-TASK-0041"
+at = 2026-11-30T22:56:14Z
+seq = 6
+
+[[placed]]
+id = "DT-SECRETS-TASK-0045"
+at = 2026-11-30T22:56:14Z
+seq = 7
+
+[[placed]]
+id = "DT-SECRETS-TASK-0048"
+at = 2026-11-30T22:56:14Z
+seq = 8
+
+[[placed]]
+id = "DT-SECRETS-TASK-0070"
+at = 2026-11-30T22:56:14Z
+seq = 9
+
+[[placed]]
+id = "DT-SECRETS-TASK-0072"
+at = 2026-11-30T22:56:14Z
+seq = 10
+
+[[placed]]
+id = "DT-SECRETS-TASK-0080"
+at = 2026-11-30T22:56:14Z
+seq = 11
+
+[[placed]]
+id = "DT-SECRETS-TASK-0006"
+at = 2026-11-30T22:56:14Z
+seq = 12
+
+[[placed]]
+id = "DT-SECRETS-TASK-0007"
+at = 2026-11-30T22:56:14Z
+seq = 13
+
+[[placed]]
+id = "DT-ARKIV-TASK-0016"
+at = 2026-11-30T22:56:14Z
+seq = 14
+
+[[placed]]
+id = "DT-ARKIV-TASK-0017"
+at = 2026-11-30T22:56:14Z
+seq = 15
+
+[[placed]]
+id = "DT-ARKIV-TASK-0018"
+at = 2026-11-30T22:56:14Z
+seq = 16
+
+[[placed]]
+id = "DT-ARKIV-TASK-0019"
+at = 2026-11-30T22:56:14Z
+seq = 17
+
+[[placed]]
+id = "DT-ARKIV-TASK-0024"
+at = 2026-11-30T22:56:14Z
+seq = 18
+
+[[placed]]
+id = "DT-DESKTOP-TASK-0013"
+at = 2026-11-30T22:56:14Z
+seq = 19
