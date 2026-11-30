@@ -9081,6 +9081,12 @@ task = "DT-EMBEDDED-TASK-0112"
 at = 2026-11-26T07:00:47Z
 seq = 1352
 
+[[postponed]]
+task = "DT-WORKSPACE-TASK-0550"
+to = 3
+at = 2026-11-30T20:32:55Z
+seq = 1662
+
 [[removed]]
 task = "SKILLS-TASK-0108"
 at = 2026-11-15T04:43:05Z
