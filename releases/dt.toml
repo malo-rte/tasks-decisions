@@ -9487,6 +9487,12 @@ task = "DT-DESKTOP-TASK-0204"
 at = 2026-12-01T02:32:02Z
 seq = 1707
 
+[[assigned]]
+commit = "223fec80dd1184356629949b78f74bd22845a428"
+task = "DT-DESKTOP-TASK-0204"
+at = 2026-12-01T02:32:18Z
+seq = 1708
+
 [[release_started]]
 key = "01M68PP9QXF9ZHQ990RJ7HHGN5"
 member = "dt-workspace"
