@@ -9451,6 +9451,12 @@ task = "DT-OFFICE-TASK-0077"
 at = 2026-12-01T02:30:27Z
 seq = 1701
 
+[[assigned]]
+commit = "fcdb55ffa1e2624c491663ce90e8e0ca25ef555c"
+task = "DT-WORKSPACE-TASK-0590"
+at = 2026-12-01T02:30:35Z
+seq = 1702
+
 [[release_started]]
 key = "01M68PP9QXF9ZHQ990RJ7HHGN5"
 member = "dt-workspace"
