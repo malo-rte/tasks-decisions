@@ -9507,6 +9507,12 @@ to = 4
 at = 2026-12-01T16:50:19Z
 seq = 1748
 
+[[postponed]]
+task = "DT-OFFICE-TASK-0073"
+to = 4
+at = 2026-12-01T16:52:08Z
+seq = 1754
+
 [[removed]]
 task = "SKILLS-TASK-0108"
 at = 2026-11-15T04:43:05Z
