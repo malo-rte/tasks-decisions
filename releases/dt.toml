@@ -11087,6 +11087,17 @@ postponed = []
 removed = []
 at = 2026-12-04T17:55:54Z
 
+[[release_started]]
+key = "01M9135JWGEMQT4GGN1PGR4KT5"
+member = "dt-lab"
+main = "5f34394220e499fc250bd30b0c06ad902e5797e6"
+approved = ["7eb963a2b9aa80373b8143aed60de163f01b4aec", "18289921b522687c5e2305efb808d8f4008e8b6a", "bf820575cbaa76fbbeaa39da8f326ac790aa8593", "3117720d0a44d1b196bdc370afc0b5d202ea2995", "c2cc44f3936c09362d8ff5f2d5b6405668d9009c", "625dc9bc61df844ad4fdcb918aeaa5c22c032015", "f2b8c9dedbb1908b18a447dbc663adef5bce1c23", "4c5be289122f28afdb7ef2297dbffc464680adcb", "be152928d7ccd633fdf8ceb1730d94fc586c82de", "8a4d911ba7b2ce4cc22af7ab13b62bcf5cf460cc", "8e4b926bca77b26f915dc0a301f4e31dd4bb76c6", "2107f4dc7185edb6e893f383804d6dd155fc9bbd", "6caffca1459f55d9749a1c6b491fbec31198ed9a", "5ce4549bc191b1a5793db5a04cadbb2a839e98e6", "84aefbd62beb16fa85f95311462e6858436be885", "e6fef86d40b116d45d793fe531a65a2cf3eb5c33", "9f857ed5ed37555cff7cf2c995827a1c5cfb5b73", "8ec54967c3661ebe87cd6434198bd25ac3f9cf2e", "c7a050c4e9a260f1dbf7e68ea8871bd99567eaf7", "db1e9e5a4bd58a2f5d9950242e674bd0c015263c", "26e345bfd1e44152ea0c81518edc67df0d39dde9", "cbfcf1d46a87af216c4a726e0ad53bef4d5d3962", "1585c33925c75aeb4ef693dd1d577ade46801529", "6e15ca6209cb4b6d52d760ff3d593eadeba4ced4", "fd30afeabf161e88d3d05d98b9552a8335db0b18"]
+revert = []
+assigned = ["26e345bfd1e44152ea0c81518edc67df0d39dde9"]
+postponed = ["DT-LAB-TASK-0006", "DT-LAB-TASK-0011"]
+removed = []
+at = 2026-12-04T17:55:54Z
+
 [[release_closed]]
 key = "01M68PP9QXF9ZHQ990RJ7HHGN5"
 outcome = "refused"
