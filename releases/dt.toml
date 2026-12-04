@@ -9994,24 +9994,6 @@ at = 2026-11-26T07:00:47Z
 seq = 1352
 
 [[postponed]]
-task = "DT-WORKSPACE-TASK-0550"
-to = 3
-at = 2026-11-30T20:32:55Z
-seq = 1662
-
-[[postponed]]
-task = "DT-WORKSPACE-TASK-0561"
-to = 3
-at = 2026-11-30T22:59:17Z
-seq = 1672
-
-[[postponed]]
-task = "DT-WORKSPACE-TASK-0563"
-to = 3
-at = 2026-11-30T22:59:19Z
-seq = 1673
-
-[[postponed]]
 task = "DT-LAB-TASK-0006"
 to = 4
 at = 2026-12-01T16:50:18Z
@@ -12494,6 +12476,14 @@ key = "01M91B685XT12B62GATERRVYXS"
 outcome = "failed"
 why = 'its member reported that the release failed: Step 1, check next: 54 of the 65 approved tasks have no changelog fragment changelog.d/TASK-ID.md and no commit with the trailer "Changelog: none, REASON": DT-DESKTOP-TASK-0002, 0026, 0203 to 0225, 0231 to 0233, 0282, 0284, 0285, 0291, 0299, 0302, 0304, 0305, 0307 to 0314, 0319, 0321 to 0324, 0326 to 0328, 0334, 0336 and 0337. Their commits came before changelog fragments, and the Unreleased section of CHANGELOG.md is empty. Nothing was changed or pushed. The fix is one commit on next with a fragment for each of these tasks, which the developer reviews before sending the request again.'
 at = 2026-12-04T20:18:47Z
+
+[[release_closed]]
+key = "01M91B67TZZATXG945FSPKAS3S"
+outcome = "released"
+tag = "v0.29.1"
+tip = "f9f56022d60579ad93b88bdd2a937583e4f40ee1"
+tell = ["dt-desktop"]
+at = 2026-12-04T20:27:00Z
 
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
