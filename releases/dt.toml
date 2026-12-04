@@ -10130,6 +10130,12 @@ commits = ["6b912a26ebbdf3f6bcb429531240d13bedcc632f", "c5756ff6bd298d11a21329a0
 at = 2026-12-04T23:25:14Z
 seq = 1882
 
+[[approved]]
+task = "DT-DESKTOP-TASK-0307"
+commits = ["6b912a26ebbdf3f6bcb429531240d13bedcc632f", "95e084062aacb8bd216f28535f24c57a947f4628"]
+at = 2026-12-04T23:25:14Z
+seq = 1883
+
 [[postponed]]
 task = "DT-SHARED-TASK-0243"
 at = 2026-11-03T10:40:31Z
