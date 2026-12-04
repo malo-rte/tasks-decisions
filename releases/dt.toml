@@ -11900,6 +11900,12 @@ tip = "2b32d5b47b255c4bf9effd1fc97b8c08cc7f7e40"
 tell = ["dt-arkiv", "dt-desktop"]
 at = 2026-12-01T01:46:12Z
 
+[[release_closed]]
+key = "01M9135JHPCJ6EVAPNYGS32FGX"
+outcome = "failed"
+why = "its member reported that the release failed: step 6 (changelog and version): dt-office has no CHANGELOG.md with an Unreleased section and no VERSION file, so the release commit has no version to step and no changelog to date; it has never released. Nothing was changed or pushed. The fix is a task of dt-office that adds CHANGELOG.md with an Unreleased section and a VERSION file, approved in the review; then the developer sends the request again."
+at = 2026-12-04T17:56:23Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
