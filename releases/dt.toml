@@ -11075,6 +11075,18 @@ postponed = ["DT-SECRETS-TASK-0040"]
 removed = []
 at = 2026-12-04T17:55:54Z
 
+[[release_started]]
+key = "01M9135JTFJ6ZCJBR47KDS9YJ3"
+member = "dt-arkiv"
+main = "a968639c2d04676d7610275193ca5c53beab2bef"
+approved = ["ec20e62333c08c3fd04f486b2c7a515dce71a7df", "2f65c66add909d83b9dc7f44cd26ae02374b9c1c", "dfb53e64f4a6724f8a5a86e49d8d69975dc54ac3", "a308b46e5b8966af09d2eb904feaf43352e9b968", "0ea896bbb19b994993c9d6e105f62c01868f0cac", "a631e23797a2a2338b008af439bdadb114bcfe83", "ef05706069f20e3a3b9c09ff02b7dbe15bceb395", "5ab4e8c9b4831fd2cc3aa8fcf6d06a6c62203b76", "8770691ac7480b7c68b4f98180c605ed8a390fbe"]
+revert = []
+untasked = ["07713f248110920b42dc6e7e1228c39d07bee71d"]
+assigned = ["a631e23797a2a2338b008af439bdadb114bcfe83"]
+postponed = []
+removed = []
+at = 2026-12-04T17:55:54Z
+
 [[release_closed]]
 key = "01M68PP9QXF9ZHQ990RJ7HHGN5"
 outcome = "refused"
