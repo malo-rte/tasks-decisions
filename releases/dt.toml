@@ -9580,12 +9580,6 @@ at = 2026-11-30T22:59:19Z
 seq = 1673
 
 [[postponed]]
-task = "DT-SECRETS-TASK-0040"
-to = 4
-at = 2026-12-01T16:50:18Z
-seq = 1745
-
-[[postponed]]
 task = "DT-LAB-TASK-0006"
 to = 4
 at = 2026-12-01T16:50:18Z
@@ -11955,6 +11949,14 @@ tag = "v0.29.0"
 tip = "4b7236db8203bc54ba92b4f161d15f65578377b8"
 why = "its release does not pass the release check: the pair tests of dt-workspace fail against the next of dt-shared at 5aa3b003ce6e: `wsctl project run-pair-tests dt-workspace --provider dt-shared --commit 5aa3b003ce6eacb542a4e495ad66e54c4e38adcc` exited with code 3: the run of the pair tests cannot start"
 at = 2026-12-04T18:23:52Z
+
+[[release_closed]]
+key = "01M9135JRF35HCH0RM2DR6CDX2"
+outcome = "released"
+tag = "v0.8.0"
+tip = "50047414269c6345d6642417e280ffcccc30be58"
+tell = ["dt-arkiv", "dt-desktop", "dt-net"]
+at = 2026-12-04T18:26:13Z
 
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
