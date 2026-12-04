@@ -11918,6 +11918,14 @@ outcome = "failed"
 why = "its member reported that the release failed: check next (fix on next): commits of no approved task: 87e014829037a436c55892e1ca7955a0c4f57a30 (Upgrade the skills pack to d6f4a69). The commit names no task, and the request does not list it in untasked. Please admit it as untasked in the review, or assign it to an approved task, and send the request again. Nothing was reverted, committed or pushed."
 at = 2026-12-04T17:57:26Z
 
+[[release_closed]]
+key = "01M9135JTFJ6ZCJBR47KDS9YJ3"
+outcome = "released"
+tag = "v0.5.0"
+tip = "f41788bc581420b482ccd24215161e5c4337b310"
+tell = ["dt-desktop"]
+at = 2026-12-04T18:00:24Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
