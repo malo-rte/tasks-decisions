@@ -11108,6 +11108,16 @@ postponed = ["DT-CONFIG-TASK-0006", "DT-CONFIG-TASK-0007", "DT-CONFIG-TASK-0008"
 removed = []
 at = 2026-12-04T17:55:54Z
 
+[[release_started]]
+key = "01M9135K0QPCXMMKTB4B23K8MC"
+member = "dt-net"
+main = "ab31ae6377148d17c561af6eb4054faa1ccfba59"
+approved = ["8ebe84756dbaa6f214965e65086821fb61eb0c11", "c630480e15647b248950f80ab306d430141cc79d", "a64029ecdb1d24a64e85e568fda478f50590057d", "2207d32b86d7107c7eb5514479ecf2bb600f6b29", "c321cfb9e32981fa820408e9e4aaa27f2adbe831", "8585b8c15c805ca6ce9ed9cd169e66a297027121", "222360e9c9e22b7ca4276bf59c4f59f7e28f7d45"]
+revert = []
+postponed = []
+removed = []
+at = 2026-12-04T17:55:55Z
+
 [[release_closed]]
 key = "01M68PP9QXF9ZHQ990RJ7HHGN5"
 outcome = "refused"
