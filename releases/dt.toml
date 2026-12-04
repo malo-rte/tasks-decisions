@@ -9592,12 +9592,6 @@ at = 2026-12-01T16:52:08Z
 seq = 1754
 
 [[postponed]]
-task = "SKILLS-TASK-0236"
-to = 4
-at = 2026-12-01T20:15:07Z
-seq = 1755
-
-[[postponed]]
 task = "DT-CONFIG-TASK-0007"
 to = 4
 at = 2026-12-04T17:44:52Z
@@ -11933,6 +11927,14 @@ tag = "v0.22.0"
 tip = "9ddaa84abb606cf6c7a5a25e3b8a54e39b24bb07"
 why = "its release does not pass the release check: the pair tests of dt-shared fail against the next of skills at 8d0313527c4b: `wsctl project run-pair-tests dt-shared --provider skills --commit 8d0313527c4b348483c81a7d0c1aa8e97d7c08ec` exited with code 2: the command line of the pair tests is wrong"
 at = 2026-12-04T18:00:38Z
+
+[[release_closed]]
+key = "01M9135J6XJEA9P2HBSBPBEK3F"
+outcome = "released"
+tag = "v0.30.0"
+tip = "213f2c3c3a7a9c121051653ed1e05b432277bfda"
+tell = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded", "dt-lab", "dt-config", "dt-net"]
+at = 2026-12-04T18:03:42Z
 
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
