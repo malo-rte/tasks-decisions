@@ -11040,6 +11040,18 @@ postponed = ["DT-OFFICE-TASK-0073"]
 removed = []
 at = 2026-12-04T17:55:54Z
 
+[[release_started]]
+key = "01M9135JKZ42Y07ASAF40EWFRD"
+member = "dt-shared"
+main = "4ebd853afeb384cf673e073d1c5cb401691aec11"
+approved = ["125d433fb67cbe25155a2fc2b65cf822481e969d", "e440b0688ee018aebe96a0e749617e2545ec9bcc", "e522d51c15e1d8014a79e0e7740490cbf4afdc05", "6cada34100f50b308be2712ab3080f4088edd85b", "e940fda4a32511dbf76c856256009e1d7c28a670", "fc9df5fbc118026baca186ef435e5c663355e571", "af3f595feb1c5e8ebac0046fd8e801c9698c6d3f"]
+revert = []
+untasked = ["bc48d2a5d4b1b7cc793448afc1cd781a08e17e86"]
+assigned = ["e522d51c15e1d8014a79e0e7740490cbf4afdc05"]
+postponed = []
+removed = []
+at = 2026-12-04T17:55:54Z
+
 [[release_closed]]
 key = "01M68PP9QXF9ZHQ990RJ7HHGN5"
 outcome = "refused"
