@@ -12147,6 +12147,12 @@ outcome = "failed"
 why = 'its member reported that the release failed: step 1, check next (fix on next): the approved tasks DT-OFFICE-TASK-0001 to 0064 that predate the changelog rule have no changelog fragment and no commit with the trailer "Changelog: none, REASON". Nothing was changed or pushed. dt-office adds one empty commit on next that refers to these tasks with that trailer; the developer approves it in the review and sends the request again.'
 at = 2026-12-04T20:17:54Z
 
+[[release_closed]]
+key = "01M91B685XT12B62GATERRVYXS"
+outcome = "failed"
+why = 'its member reported that the release failed: Step 1, check next: 54 of the 65 approved tasks have no changelog fragment changelog.d/TASK-ID.md and no commit with the trailer "Changelog: none, REASON": DT-DESKTOP-TASK-0002, 0026, 0203 to 0225, 0231 to 0233, 0282, 0284, 0285, 0291, 0299, 0302, 0304, 0305, 0307 to 0314, 0319, 0321 to 0324, 0326 to 0328, 0334, 0336 and 0337. Their commits came before changelog fragments, and the Unreleased section of CHANGELOG.md is empty. Nothing was changed or pushed. The fix is one commit on next with a fragment for each of these tasks, which the developer reviews before sending the request again.'
+at = 2026-12-04T20:18:47Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
