@@ -11912,6 +11912,12 @@ outcome = "failed"
 why = 'its member reported that the release failed: Step 1, check next (fix on next): the approved tasks have no changelog entry. dt-lab has no CHANGELOG.md and no changelog.d folder, so no task has a fragment changelog.d/TASK-ID.md or a commit with the trailer "Changelog: none, REASON". The script listed DT-LAB-TASK-0001, 0004, 0007, 0008, 0009, 0010, 0005, 0003, 0002 and 0012; the same holds for 0013 to 0018. Nothing was changed or pushed. The fix is a commit on next that adds CHANGELOG.md with an Unreleased section and a fragment for each approved task, reviewed before the request is sent again.'
 at = 2026-12-04T17:56:23Z
 
+[[release_closed]]
+key = "01M9135JYKJH3VAXGTADDNNCDH"
+outcome = "failed"
+why = "its member reported that the release failed: check next (fix on next): commits of no approved task: 87e014829037a436c55892e1ca7955a0c4f57a30 (Upgrade the skills pack to d6f4a69). The commit names no task, and the request does not list it in untasked. Please admit it as untasked in the review, or assign it to an approved task, and send the request again. Nothing was reverted, committed or pushed."
+at = 2026-12-04T17:57:26Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
