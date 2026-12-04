@@ -12715,6 +12715,11 @@ key = "01M9135JRF35HCH0RM2DR6CDX2"
 to = ["dt-arkiv", "dt-desktop", "dt-net"]
 at = 2026-12-04T18:26:13Z
 
+[[release_told]]
+key = "01M91B67TZZATXG945FSPKAS3S"
+to = ["dt-desktop"]
+at = 2026-12-04T20:27:01Z
+
 [[placed]]
 id = "SKILLS-TASK-0236"
 from = 1
