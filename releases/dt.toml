@@ -11936,6 +11936,14 @@ tip = "213f2c3c3a7a9c121051653ed1e05b432277bfda"
 tell = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded", "dt-lab", "dt-config", "dt-net"]
 at = 2026-12-04T18:03:42Z
 
+[[release_closed]]
+key = "01M9135JP8WK863BX0N3HJ7WVC"
+outcome = "failed"
+tag = "v0.29.0"
+tip = "4b7236db8203bc54ba92b4f161d15f65578377b8"
+why = "its release does not pass the release check: the pair tests of dt-workspace fail against the next of dt-shared at 5aa3b003ce6e: `wsctl project run-pair-tests dt-workspace --provider dt-shared --commit 5aa3b003ce6eacb542a4e495ad66e54c4e38adcc` exited with code 3: the run of the pair tests cannot start"
+at = 2026-12-04T18:23:52Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
