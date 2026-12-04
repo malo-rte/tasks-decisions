@@ -11052,6 +11052,18 @@ postponed = []
 removed = []
 at = 2026-12-04T17:55:54Z
 
+[[release_started]]
+key = "01M9135JP8WK863BX0N3HJ7WVC"
+member = "dt-workspace"
+main = "4186a434116c8a43788eced2666d5e234bd4be27"
+approved = ["9738a97a9eacaff08974c877f0d541034fa6aefd", "fcdb55ffa1e2624c491663ce90e8e0ca25ef555c", "a24216242bedf7617c3f21ab122657d1c7e53801", "3e0f7ad3ea9034423c306a2fd57b30fe205ff7ab", "e0a908295b81e314bb4d55339ad3282a4af65a6d", "ea516684c72aa8b9cbd2b49e9c634941a5a310f3", "f4ccf26ba88fe95f4ec972d4142c176a4b3f0178", "1b0706064b06555aa1c8bf91cc17ab1863557111", "15017cfaa169c1d8e4b920ef54a1fdd32db7a53d", "48fe83b2ac9af1b603527707b8e791cef09c11ec", "54ed428180d560e878b4174e94da75bfc6671e6d", "13ea124eb7afb90a5d65b870c7f243dbca8c2c42", "963929e450faf03bdad49f37001adb90ad861234", "46cc55b58d7f41167545f38ce42790b00ce34e6c", "a998a628aca173b434f3fd5adb4e340d2003ff2f", "22ea0add53b2d04825e8089982b3c854a5ce994d", "ecf5d39637ee285ddfd735b8496c9dbcac8d6fb4", "0edb94ad781e8f0f010d463b345e8b07b874daae"]
+revert = []
+untasked = ["7553dcd828f2ac0aa9394dbd898bd02b4813c53a"]
+assigned = ["fcdb55ffa1e2624c491663ce90e8e0ca25ef555c"]
+postponed = ["DT-WORKSPACE-TASK-0550", "DT-WORKSPACE-TASK-0561", "DT-WORKSPACE-TASK-0563"]
+removed = []
+at = 2026-12-04T17:55:54Z
+
 [[release_closed]]
 key = "01M68PP9QXF9ZHQ990RJ7HHGN5"
 outcome = "refused"
