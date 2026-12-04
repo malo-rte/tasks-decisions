@@ -12141,6 +12141,12 @@ outcome = "failed"
 why = "its member reported that the release failed: step 6, changelog (fix on next): CHANGELOG.md does not exist, so the release commit has no Unreleased section to version. dt-config needs a commit on next that adds CHANGELOG.md with an Unreleased section listing the approved tasks' changes; the developer reviews it before sending the request again. Steps 1 and 2 passed; the three reverts are local commits on next, and nothing was pushed."
 at = 2026-12-04T20:16:43Z
 
+[[release_closed]]
+key = "01M91B6711SBH9QST4ASG3BNJN"
+outcome = "failed"
+why = 'its member reported that the release failed: step 1, check next (fix on next): the approved tasks DT-OFFICE-TASK-0001 to 0064 that predate the changelog rule have no changelog fragment and no commit with the trailer "Changelog: none, REASON". Nothing was changed or pushed. dt-office adds one empty commit on next that refers to these tasks with that trailer; the developer approves it in the review and sends the request again.'
+at = 2026-12-04T20:17:54Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
