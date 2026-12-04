@@ -12156,6 +12156,11 @@ key = "01M9135JTFJ6ZCJBR47KDS9YJ3"
 to = ["dt-desktop"]
 at = 2026-12-04T18:00:28Z
 
+[[release_told]]
+key = "01M9135J6XJEA9P2HBSBPBEK3F"
+to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded", "dt-lab", "dt-config", "dt-net"]
+at = 2026-12-04T18:03:44Z
+
 [[placed]]
 id = "SKILLS-TASK-0236"
 from = 1
