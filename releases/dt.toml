@@ -11018,6 +11018,17 @@ postponed = []
 removed = []
 at = 2026-11-30T23:05:24Z
 
+[[release_started]]
+key = "01M9135J6XJEA9P2HBSBPBEK3F"
+member = "skills"
+main = "d6f4a69ec2a407ced7c126f5a56cfa0a4bc37dbd"
+approved = ["fbc0d6eccea86b736400a56fbfd0a846b7cbd9f4", "74c3ae9733f75d7dd9fa6dc5cc95891dc9a489d9", "8dd8c418e1ecb46e17105ba6fc32705429a97d2d", "843f778553f8edb3ed1c5d66282ad609d691060a", "8d0313527c4b348483c81a7d0c1aa8e97d7c08ec"]
+revert = []
+untasked = ["4027460cbb39436435513f03d6285a1c6ef73eb7"]
+postponed = ["SKILLS-TASK-0236"]
+removed = []
+at = 2026-12-04T17:55:54Z
+
 [[release_closed]]
 key = "01M68PP9QXF9ZHQ990RJ7HHGN5"
 outcome = "refused"
