@@ -17237,6 +17237,12 @@ reason = "the dry run of the reverts of dt-office found what the approved plan d
 at = 2026-12-05T19:54:16Z
 seq = 1970
 
+[[train]]
+event = "started"
+plan = 1967
+at = 2026-12-05T19:55:15Z
+seq = 1971
+
 [[placed]]
 id = "SKILLS-TASK-0236"
 from = 1
