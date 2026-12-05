@@ -13418,6 +13418,11 @@ key = "01M92P2TN22ZSK7KHS16THD5T6"
 to = ["dt-desktop"]
 at = 2026-12-05T08:49:14Z
 
+[[release_told]]
+key = "01M92P2TGHTN91RYD1C8Q9JZSG"
+to = ["dt-desktop"]
+at = 2026-12-05T08:52:31Z
+
 [[placed]]
 id = "SKILLS-TASK-0236"
 from = 1
