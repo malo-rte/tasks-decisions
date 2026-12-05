@@ -17800,6 +17800,15 @@ dependency = "dt-secrets"
 member = "dt-net"
 dependency = "skills"
 
+[[plan_decision]]
+proposal = "dt-office:01M93C51FBS0D1VYNSNX450GXC"
+number = 3
+outcome = "rejected"
+reason = "The train restarted the plan after five members released, so dt-net and dt-desktop cannot receive a request"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-05T20:00:22Z
+seq = 1975
+
 [[train]]
 event = "stopped"
 plan = 1946
