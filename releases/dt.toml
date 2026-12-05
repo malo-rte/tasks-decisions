@@ -10516,12 +10516,6 @@ at = 2026-12-04T19:02:24Z
 seq = 1779
 
 [[postponed]]
-task = "DT-DESKTOP-TASK-0059"
-to = 4
-at = 2026-12-04T19:02:27Z
-seq = 1780
-
-[[postponed]]
 task = "DT-CONFIG-TASK-0006"
 to = 4
 at = 2026-12-05T08:44:24Z
@@ -13180,6 +13174,13 @@ key = "01M92P2TSGJ6QQSEVT3VS85150"
 outcome = "failed"
 why = "its member reported that the release failed: step 10, push (the release check refused main): the revert 99053fe of 417ef14 is not its exact inverse. The added and removed lines match, but two context lines differ, because ee5d227 of DT-CONFIG-TASK-0011 added /etc/syslesskey next to the Waybar lines in tests/component/test_packaging.py and tests/system/packages-in-container.sh. The fix is a commit for DT-CONFIG-TASK-0011 on next that moves both entries out of the context of 417ef14 and 8860740; in a worktree of origin/next with it, all three reverts have the patch IDs of the inverted commits and run-all-tests.sh passes. Nothing was pushed: the release commit, the merge and the signed tag v0.1.0 are local only. Please approve the fix in the review and send the request again."
 at = 2026-12-05T08:54:12Z
+
+[[release_closed]]
+key = "01M92P2TQ9ZFHPFE9HSHNEZ60R"
+outcome = "released"
+tag = "v0.2.0"
+tip = "01bf0e9843c8e1004f01261916fc09bfd4eaeb94"
+at = 2026-12-05T09:03:11Z
 
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
