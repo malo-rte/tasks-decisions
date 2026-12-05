@@ -13227,6 +13227,11 @@ tag = "v0.2.0"
 tip = "01bf0e9843c8e1004f01261916fc09bfd4eaeb94"
 at = 2026-12-05T09:03:11Z
 
+[[release_closed]]
+key = "01M92QAT5DSYZP5PKW0H2VTQQ7"
+outcome = "reverted"
+at = 2026-12-05T09:07:51Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
