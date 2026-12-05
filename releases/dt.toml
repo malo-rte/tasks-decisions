@@ -13371,6 +13371,12 @@ tag = "v0.3.0"
 tip = "b22dace1fed2cbaed6ac134ed9c6f7c3f416d7b0"
 at = 2026-12-05T14:27:00Z
 
+[[release_closed]]
+key = "01M93HXTMQDEKKSG4WSRN4WWTG"
+outcome = "failed"
+why = 'its member reported that the release failed: Step 2 failed: git revert of a438c84 exited 1 with "nothing to commit", because a438c84 is an empty commit (it only carries the trailer "Changelog: none" for SKILLS-TASK-0248), so its revert changes nothing. next is unchanged and clean at a438c84. Please keep the commit in the release with `taskctl review assign dt a438c84 SKILLS-TASK-0249`, and send the request again.'
+at = 2026-12-05T16:52:37Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
