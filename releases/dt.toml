@@ -13147,6 +13147,14 @@ outcome = "failed"
 why = """its member reported that the release failed: Step 7 (verify) could not start the full test run: release-request reads only the quoted form check "full-test-run" from project.kdl, and dt-office's project.kdl has check full-test-run "./run-all-tests.sh", the unquoted form that wsctl wrote; dt-office has no .claude/skill-config/release/config.toml with checks. Steps 1 to 6 passed (version 0.1.0 staged); nothing was committed or pushed. The fix is a dt-office task on next that adds .claude/skill-config/release/config.toml with checks = [["./run-all-tests.sh"]]; the developer reviews it and sends the request again."""
 at = 2026-12-05T08:46:48Z
 
+[[release_closed]]
+key = "01M92P2TN22ZSK7KHS16THD5T6"
+outcome = "released"
+tag = "v0.6.0"
+tip = "807f7ef7697223e294400f769c928ccd9d08dcc1"
+tell = ["dt-desktop"]
+at = 2026-12-05T08:49:11Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
