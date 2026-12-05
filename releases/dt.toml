@@ -12941,6 +12941,12 @@ tip = "5d7c86b72024c2e65da2ac65487e0fd4c9ae885f"
 tell = ["dt-desktop"]
 at = 2026-12-05T04:17:14Z
 
+[[release_closed]]
+key = "01M92KJXSH7Q11MNYNJQE1B1N3"
+outcome = "failed"
+why = 'its member reported that the release failed: Step 1 of release-request prepare failed before any change on next: the approved task SKILLS-TASK-0236 has no changelog entry. It has no commit at all, because its work was a host test run that changed no file, so it has neither changelog.d/SKILLS-TASK-0236.md nor a commit with the trailer "Changelog: none, REASON". Please remove SKILLS-TASK-0236 from the release, which reverts nothing because it has no commit, or approve a commit for it on next with that trailer, and send the request again. The request also reverts 282fcaa (home product="dt" in project.kdl), which the review did not admit as a commit without a task; please check that this revert is intended.'
+at = 2026-12-05T08:02:39Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
