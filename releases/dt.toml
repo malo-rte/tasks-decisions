@@ -13129,6 +13129,12 @@ tip = "913d25ed19fe709130819ee0308317f10822c615"
 tell = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded", "dt-lab", "dt-config", "dt-net"]
 at = 2026-12-05T08:07:48Z
 
+[[release_closed]]
+key = "01M92P2TE4VPEEQJKZ1GS4TA85"
+outcome = "failed"
+why = 'its member reported that the release failed: release-request: changelog (fix on next): the ## [Unreleased] section of CHANGELOG.md is empty. The only approved task, DT-SHARED-TASK-0513, adopts skills v0.30.1 and has the trailer "Changelog: none", so no fragment in changelog.d gives the release an entry. Step 6 cannot write a versioned section. Nothing was changed or pushed; next is at 5ed6534.'
+at = 2026-12-05T08:46:01Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
