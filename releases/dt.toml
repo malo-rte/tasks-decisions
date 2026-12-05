@@ -12158,6 +12158,17 @@ postponed = []
 removed = []
 at = 2026-12-05T08:45:41Z
 
+[[release_started]]
+key = "01M92P2TGHTN91RYD1C8Q9JZSG"
+member = "dt-workspace"
+main = "5d7c86b72024c2e65da2ac65487e0fd4c9ae885f"
+approved = ["302329a3977bdf4c0dcf79dd6675cc4aa597de24", "f9cd90fd4e477609172bc05210c4d9713e2b035f"]
+revert = []
+untasked = ["6aed9e4ab9175d2ab73c695bdacdca296c9e0e0d"]
+postponed = []
+removed = []
+at = 2026-12-05T08:45:41Z
+
 [[release_closed]]
 key = "01M68PP9QXF9ZHQ990RJ7HHGN5"
 outcome = "refused"
