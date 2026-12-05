@@ -12881,6 +12881,12 @@ tip = "e27f36955436e4a578268ebf16623a73158cdd80"
 tell = ["dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-lab", "dt-net"]
 at = 2026-12-05T03:59:04Z
 
+[[release_closed]]
+key = "01M925VTSQC1QBA1ADEGZNT3S5"
+outcome = "failed"
+why = 'its member reported that the release failed: release-request prepare stopped before its first step: the working tree of skills has an uncommitted change in project.kdl that the session did not make, the line home product="dt" in the project node. Nothing was changed or pushed. Please decide whether that change is committed, set aside or removed, and then send the release request again.'
+at = 2026-12-05T04:02:52Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
