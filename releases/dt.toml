@@ -17216,6 +17216,13 @@ plan = 1964
 at = 2026-12-05T18:33:03Z
 seq = 1966
 
+[[train]]
+event = "stopped"
+plan = 1964
+reason = "the developer made a new decision on the plan of the release"
+at = 2026-12-05T18:33:03Z
+seq = 1968
+
 [[placed]]
 id = "SKILLS-TASK-0236"
 from = 1
