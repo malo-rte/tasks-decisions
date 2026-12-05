@@ -12335,6 +12335,17 @@ postponed = []
 removed = []
 at = 2026-12-05T14:22:07Z
 
+[[release_started]]
+key = "01M93HXTMQDEKKSG4WSRN4WWTG"
+member = "skills"
+main = "913d25ed19fe709130819ee0308317f10822c615"
+approved = ["efca9f079e7561ed1f23270e79efbe78380aaf0e"]
+revert = ["a438c84b14e7ec220ffc8a37dbc9cbf8fb6248ca"]
+untasked = ["1a350dc12a08b8b78aff91a1a6eb09ea1b9e8162"]
+postponed = []
+removed = []
+at = 2026-12-05T16:52:18Z
+
 [[release_closed]]
 key = "01M68PP9QXF9ZHQ990RJ7HHGN5"
 outcome = "refused"
