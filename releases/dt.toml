@@ -13533,6 +13533,12 @@ key = "01M93QKQ8H38QYTCGRQN903PHA"
 outcome = "reverted"
 at = 2026-12-05T18:32:17Z
 
+[[release_closed]]
+key = "01M93QKQC5RXE5V6XA2T8QF40V"
+outcome = "failed"
+why = 'its member reported that the release failed: Step 1, check next: DT-NET-TASK-0013 has no changelog entry, neither changelog.d/DT-NET-TASK-0013.md nor a commit of the task with "Changelog: none, REASON". Its commit 27d2f0d was made before the task was split off DT-NET-TASK-0011 and refers to 0011. Without a fragment the Unreleased section would also be empty, which step 6 refuses. Nothing was changed or pushed. The fix is a commit on next with the fragment changelog.d/DT-NET-TASK-0013.md, which I can make for the chosen task; please review it and send the request again.'
+at = 2026-12-05T18:32:28Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
