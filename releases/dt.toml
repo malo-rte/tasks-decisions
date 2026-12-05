@@ -12271,6 +12271,17 @@ postponed = ["DT-CONFIG-TASK-0006"]
 removed = []
 at = 2026-12-05T09:07:32Z
 
+[[release_started]]
+key = "01M939AVBQG7VRZDD54CE163P7"
+member = "dt-desktop"
+main = "01bf0e9843c8e1004f01261916fc09bfd4eaeb94"
+approved = ["293bb726a5e12c00754de8ccaac42009bd6f8cc6"]
+revert = []
+untasked = ["c89c571f03d4fc7d0f9ac09123c33bee61f01a65"]
+postponed = []
+removed = []
+at = 2026-12-05T14:22:07Z
+
 [[release_closed]]
 key = "01M68PP9QXF9ZHQ990RJ7HHGN5"
 outcome = "refused"
