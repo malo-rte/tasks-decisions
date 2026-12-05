@@ -17809,6 +17809,14 @@ by = "Mats Loman <mats.loman@rte.se>"
 at = 2026-12-05T20:00:22Z
 seq = 1975
 
+[[plan_decision]]
+proposal = "dt-office:01M93WSKYTNRKDDT8QDN6BZPEK"
+number = 3
+outcome = "approved"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-05T20:02:34Z
+seq = 1976
+
 [[train]]
 event = "stopped"
 plan = 1946
