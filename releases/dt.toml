@@ -10510,12 +10510,6 @@ at = 2026-12-04T17:45:22Z
 seq = 1765
 
 [[postponed]]
-task = "DT-CONFIG-TASK-0006"
-to = 4
-at = 2026-12-04T17:49:57Z
-seq = 1766
-
-[[postponed]]
 task = "DT-DESKTOP-TASK-0039"
 to = 4
 at = 2026-12-04T19:02:14Z
@@ -10526,12 +10520,6 @@ task = "DT-DESKTOP-TASK-0056"
 to = 4
 at = 2026-12-04T19:02:24Z
 seq = 1779
-
-[[postponed]]
-task = "DT-CONFIG-TASK-0006"
-to = 4
-at = 2026-12-05T08:44:24Z
-seq = 1930
 
 [[removed]]
 task = "SKILLS-TASK-0108"
@@ -13231,6 +13219,13 @@ at = 2026-12-05T09:03:11Z
 key = "01M92QAT5DSYZP5PKW0H2VTQQ7"
 outcome = "reverted"
 at = 2026-12-05T09:07:51Z
+
+[[release_closed]]
+key = "01M92QAT9GNADP1FHW5JV51T6R"
+outcome = "released"
+tag = "v0.1.0"
+tip = "5b58d5d3c5968fcbe21a2e4fdff346dd39e44655"
+at = 2026-12-05T09:08:51Z
 
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
