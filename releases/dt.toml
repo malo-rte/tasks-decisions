@@ -12887,6 +12887,12 @@ outcome = "failed"
 why = 'its member reported that the release failed: release-request prepare stopped before its first step: the working tree of skills has an uncommitted change in project.kdl that the session did not make, the line home product="dt" in the project node. Nothing was changed or pushed. Please decide whether that change is committed, set aside or removed, and then send the release request again.'
 at = 2026-12-05T04:02:52Z
 
+[[release_closed]]
+key = "01M925VTYSJH8NJ7RP9SPTXZHJ"
+outcome = "failed"
+why = """its member reported that the release failed: The push of main, the tag v0.30.0 and the test notes was refused by the release check of origin: the commits 65c661e5, e4450626, e42c2cd2 and 96c20936 on next are in none of the lists of the request. They are empty commits that state the trailer "Changelog: none, REASON" for DT-WORKSPACE-TASK-0612, 0614, 0616 and 0619, whose own commits have the trailers before a blank line, so git read no trailer from them and step 1 found no changelog decision. They came after the review, so no approval covers them. Nothing was pushed: the local main, tag, notes and release commit are undone with the developer's yes, and main and next equal origin's. Please approve the four tasks again in the next review, which then lists the empty commits with them, and send a new release request."""
+at = 2026-12-05T04:11:52Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
