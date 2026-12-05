@@ -10618,12 +10618,6 @@ at = 2026-12-04T19:02:24Z
 seq = 1779
 
 [[postponed]]
-task = "DT-SHARED-TASK-0508"
-to = 4
-at = 2026-12-05T17:48:45Z
-seq = 1956
-
-[[postponed]]
 task = "DT-ARKIV-TASK-0011"
 to = 4
 at = 2026-12-05T17:49:03Z
@@ -13471,6 +13465,14 @@ at = 2026-12-05T16:57:35Z
 key = "01M93N8G59Z6VRQ9MEMQJ1N0A8"
 outcome = "reverted"
 at = 2026-12-05T17:50:55Z
+
+[[release_closed]]
+key = "01M93N8G0RSZN1WZSCS10MDQGT"
+outcome = "released"
+tag = "v0.23.0"
+tip = "05bb61933c6f2da8715ba2f3905c4e0cbb9147f1"
+tell = ["dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-lab", "dt-net"]
+at = 2026-12-05T17:52:53Z
 
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
