@@ -17229,6 +17229,14 @@ reason = "the developer made a new decision on the plan of the release"
 at = 2026-12-05T18:33:03Z
 seq = 1968
 
+[[train]]
+event = "stopped"
+plan = 1967
+member = "dt-office"
+reason = "the dry run of the reverts of dt-office found what the approved plan does not contain; the revert of 2aad3bdb6fdb changes the files .claude/pack-manifest.json, .claude/skills/release/scripts/release_request.py and .claude/skills/release/scripts/test_release_request.py of the skills pack"
+at = 2026-12-05T19:54:16Z
+seq = 1970
+
 [[placed]]
 id = "SKILLS-TASK-0236"
 from = 1
