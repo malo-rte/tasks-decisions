@@ -16615,6 +16615,12 @@ reason = 'the release of dt-net failed; its member reported that the release fai
 at = 2026-12-05T17:50:31Z
 seq = 1965
 
+[[train]]
+event = "started"
+plan = 1964
+at = 2026-12-05T18:33:03Z
+seq = 1966
+
 [[placed]]
 id = "SKILLS-TASK-0236"
 from = 1
