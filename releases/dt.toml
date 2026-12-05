@@ -13141,6 +13141,12 @@ outcome = "failed"
 why = 'its member reported that the release failed: release-request prepare stopped at step 6: the Unreleased section of CHANGELOG.md is empty and changelog.d has no fragment. Both approved tasks, DT-SECRETS-TASK-0373 and DT-SECRETS-TASK-0376, only adopt skills releases and committed with "Changelog: none", and the untasked commit 8269b1f is the reopen commit of v0.8.0. Nothing was changed or pushed. Either postpone this release of dt-secrets until it contains a change for users, or approve a changelog fragment on next that records the adoption of the skills pack v0.30.1, and send a new release request.'
 at = 2026-12-05T08:46:01Z
 
+[[release_closed]]
+key = "01M92P2T3VMQM8A11CJRP95QKQ"
+outcome = "failed"
+why = """its member reported that the release failed: Step 7 (verify) could not start the full test run: release-request reads only the quoted form check "full-test-run" from project.kdl, and dt-office's project.kdl has check full-test-run "./run-all-tests.sh", the unquoted form that wsctl wrote; dt-office has no .claude/skill-config/release/config.toml with checks. Steps 1 to 6 passed (version 0.1.0 staged); nothing was committed or pushed. The fix is a dt-office task on next that adds .claude/skill-config/release/config.toml with checks = [["./run-all-tests.sh"]]; the developer reviews it and sends the request again."""
+at = 2026-12-05T08:46:48Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
