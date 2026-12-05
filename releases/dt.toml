@@ -13170,6 +13170,11 @@ key = "01M91B67FNBQFCAV5SYZPBPJDK"
 to = ["dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-lab", "dt-net"]
 at = 2026-12-05T03:59:10Z
 
+[[release_told]]
+key = "01M926HJQEF3TEA4CX2XK8GPN0"
+to = ["dt-desktop"]
+at = 2026-12-05T04:17:15Z
+
 [[placed]]
 id = "SKILLS-TASK-0236"
 from = 1
