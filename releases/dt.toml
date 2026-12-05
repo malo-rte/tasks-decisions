@@ -12467,6 +12467,17 @@ postponed = []
 removed = []
 at = 2026-12-05T17:52:54Z
 
+[[release_started]]
+key = "01M93QKQ8H38QYTCGRQN903PHA"
+member = "dt-arkiv"
+main = "807f7ef7697223e294400f769c928ccd9d08dcc1"
+approved = []
+revert = ["819a623f31d60f30bc7de6dc0209c2fbe7ef389f", "6323d6d85a9706208df5cd182eac9de9ea8d180e"]
+untasked = ["e2c39dae30a90e03386b2a4f2c895364dbd4f6ef"]
+postponed = ["DT-ARKIV-TASK-0011"]
+removed = []
+at = 2026-12-05T18:31:38Z
+
 [[release_closed]]
 key = "01M68PP9QXF9ZHQ990RJ7HHGN5"
 outcome = "refused"
