@@ -13645,6 +13645,14 @@ by = "Mats Loman <mats.loman@rte.se>"
 at = 2026-12-05T15:12:21Z
 seq = 1946
 
+[[train]]
+event = "stopped"
+plan = 1946
+member = "skills"
+reason = 'the release of skills failed; its member reported that the release failed: Step 2 failed: git revert of a438c84 exited 1 with "nothing to commit", because a438c84 is an empty commit (it only carries the trailer "Changelog: none" for SKILLS-TASK-0248), so its revert changes nothing. next is unchanged and clean at a438c84. Please keep the commit in the release with `taskctl review assign dt a438c84 SKILLS-TASK-0249`, and send the request again.'
+at = 2026-12-05T16:52:38Z
+seq = 1952
+
 [[placed]]
 id = "SKILLS-TASK-0236"
 from = 1
