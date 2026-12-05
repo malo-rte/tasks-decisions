@@ -10635,12 +10635,6 @@ to = 4
 at = 2026-12-05T17:49:19Z
 seq = 1961
 
-[[postponed]]
-task = "DT-CONFIG-TASK-0006"
-to = 4
-at = 2026-12-05T17:49:39Z
-seq = 1963
-
 [[removed]]
 task = "SKILLS-TASK-0108"
 at = 2026-11-15T04:43:05Z
@@ -13472,6 +13466,11 @@ outcome = "released"
 tag = "v0.2.0"
 tip = "28a6a53dbdf839c73e6c8afe71f2e4807b4ba197"
 at = 2026-12-05T16:57:35Z
+
+[[release_closed]]
+key = "01M93N8G59Z6VRQ9MEMQJ1N0A8"
+outcome = "reverted"
+at = 2026-12-05T17:50:55Z
 
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
