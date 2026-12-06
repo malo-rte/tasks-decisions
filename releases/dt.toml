@@ -19259,6 +19259,14 @@ reason = "the developer made a new decision on the plan of the release"
 at = 2026-12-06T08:27:09Z
 seq = 2034
 
+[[train]]
+event = "stopped"
+plan = 2047
+member = "dt-desktop"
+reason = 'the release of dt-desktop failed; its member reported that the release failed: step 1, check next: DT-DESKTOP-TASK-0363, 0364 and 0365 have no changelog entry of their own. Their work is in commit 81891b1, together with DT-DESKTOP-TASK-0372, and its one fragment changelog.d/DT-DESKTOP-TASK-0372.md describes all four adoptions. The fix is an empty commit on next whose Refs: trailer refers to the three tasks with "Changelog: none, the entry is in changelog.d/DT-DESKTOP-TASK-0372.md". Nothing was changed or pushed on next.'
+at = 2026-12-06T18:31:25Z
+seq = 2052
+
 [[placed]]
 id = "SKILLS-TASK-0236"
 from = 1
