@@ -18529,6 +18529,14 @@ reason = "the developer stopped the release train"
 at = 2026-12-05T19:57:04Z
 seq = 1974
 
+[[train]]
+event = "stopped"
+plan = 1978
+member = "dt-office"
+reason = "the release of dt-office failed; its member reported that the release failed: The train sent the request before the adoption task DT-OFFICE-TASK-0093 was done: the task adopts skills v0.31.0, which ended released at the same time, so the request approves no task. No step of the request ran; next and main are unchanged. dt-office now adopts skills v0.31.0 in 0093 on next. Please review 0093, decide whether DT-OFFICE-TASK-0095 (commit 706b2db) joins this release, and start the train again for dt-office."
+at = 2026-12-06T01:14:48Z
+seq = 1996
+
 [[placed]]
 id = "SKILLS-TASK-0236"
 from = 1
