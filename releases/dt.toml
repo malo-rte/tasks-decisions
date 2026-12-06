@@ -14089,6 +14089,12 @@ tip = "78a4bb51b988f7337883c34e9064965b1144f73b"
 tell = ["dt-desktop"]
 at = 2026-12-06T18:07:09Z
 
+[[release_closed]]
+key = "01M969YR3E6GZPZHEZW4NBN3ME"
+outcome = "failed"
+why = 'its member reported that the release failed: step 1, check next: DT-DESKTOP-TASK-0363, 0364 and 0365 have no changelog entry of their own. Their work is in commit 81891b1, together with DT-DESKTOP-TASK-0372, and its one fragment changelog.d/DT-DESKTOP-TASK-0372.md describes all four adoptions. The fix is an empty commit on next whose Refs: trailer refers to the three tasks with "Changelog: none, the entry is in changelog.d/DT-DESKTOP-TASK-0372.md". Nothing was changed or pushed on next.'
+at = 2026-12-06T18:31:24Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
