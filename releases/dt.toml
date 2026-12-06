@@ -12585,6 +12585,17 @@ postponed = ["DT-NET-TASK-0011"]
 removed = []
 at = 2026-12-05T18:31:38Z
 
+[[release_started]]
+key = "01M94EP1F16VBNZJ41B3K5DBH1"
+member = "skills"
+main = "52161e0449030d8b61c81b5125106cf9cf2c95ea"
+approved = ["15fde9fc6a71ab474c7574be79356860917fc9fb", "53ec3d474d52b3ba4ba84827eedf9cf58e46d4e3"]
+revert = []
+untasked = ["68ba82869e90e269b1a32e54a662116c55494256"]
+postponed = []
+removed = []
+at = 2026-12-06T01:14:51Z
+
 [[release_closed]]
 key = "01M68PP9QXF9ZHQ990RJ7HHGN5"
 outcome = "refused"
