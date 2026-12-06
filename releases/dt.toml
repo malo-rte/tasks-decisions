@@ -12743,6 +12743,17 @@ postponed = []
 removed = []
 at = 2026-12-06T02:37:16Z
 
+[[release_started]]
+key = "01M94KCYPQKTS5B60K89TBG977"
+member = "dt-workspace"
+main = "6009ac4635824d2614fa207aebe77623a5b68f9e"
+approved = ["626fd35e190560c4f005b348ac642e36f297c922", "b8b6bdca8e561ddba505ba0064a49bd5e628a473", "c9fe88355119fc39a0d9d3569d51b64a060ada70", "b8b6bdca8e561ddba505ba0064a49bd5e628a473", "33b68629f4f178552c73ac1da31f0f022247feda", "b8b6bdca8e561ddba505ba0064a49bd5e628a473", "5eeea9d1c19a778fec7976daac014c5d244dc90d"]
+revert = []
+untasked = ["9e6178b56eeea97201d513d26b00b61f1c9e488a"]
+postponed = []
+removed = []
+at = 2026-12-06T02:37:16Z
+
 [[release_closed]]
 key = "01M68PP9QXF9ZHQ990RJ7HHGN5"
 outcome = "refused"
