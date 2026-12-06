@@ -13690,6 +13690,12 @@ tip = "6009ac4635824d2614fa207aebe77623a5b68f9e"
 tell = ["dt-desktop"]
 at = 2026-12-06T01:26:18Z
 
+[[release_closed]]
+key = "01M94F0ESV8MAZ79RPTJWRR7BG"
+outcome = "failed"
+why = "its member reported that the release failed: The train sent the request before the adoption task DT-OFFICE-TASK-0093 was done: the task adopts skills v0.31.0, which ended released at the same time, so the request approves no task. No step of the request ran; next and main are unchanged. dt-office now adopts skills v0.31.0 in 0093 on next. Please review 0093, decide whether DT-OFFICE-TASK-0095 (commit 706b2db) joins this release, and start the train again for dt-office."
+at = 2026-12-06T01:31:14Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
