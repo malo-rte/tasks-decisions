@@ -1,6 +1,6 @@
 number = 5
 stories = ["DT-STORY-0002"]
-tasks = ["SKILLS-TASK-0248", "DT-WORKSPACE-TASK-0618", "DT-NET-TASK-0011"]
+tasks = ["SKILLS-TASK-0248", "DT-WORKSPACE-TASK-0618"]
 
 [[placed]]
 id = "SKILLS-TASK-0248"
