@@ -18879,6 +18879,15 @@ dependency = "skills"
 member = "dt-workspace"
 dependency = "skills"
 
+[[plan_decision]]
+proposal = "dt-office:01M93WSKYTNRKDDT8QDN6BZPEK"
+number = 3
+outcome = "rejected"
+reason = "All members of release 3 released; replace its plan with the dt-shared v0.23.0 adoptions"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-06T03:38:57Z
+seq = 2020
+
 [[train]]
 event = "stopped"
 plan = 1946
