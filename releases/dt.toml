@@ -10737,6 +10737,78 @@ to = 4
 at = 2026-12-05T17:49:19Z
 seq = 1961
 
+[[postponed]]
+task = "SKILLS-TASK-0250"
+to = 4
+at = 2026-12-06T01:42:30Z
+seq = 2001
+
+[[postponed]]
+task = "SKILLS-TASK-0251"
+to = 4
+at = 2026-12-06T01:42:30Z
+seq = 2002
+
+[[postponed]]
+task = "DT-WORKSPACE-TASK-0626"
+to = 4
+at = 2026-12-06T01:42:30Z
+seq = 2003
+
+[[postponed]]
+task = "DT-WORKSPACE-TASK-0629"
+to = 4
+at = 2026-12-06T01:42:30Z
+seq = 2004
+
+[[postponed]]
+task = "DT-WORKSPACE-TASK-0630"
+to = 4
+at = 2026-12-06T01:42:30Z
+seq = 2005
+
+[[postponed]]
+task = "DT-WORKSPACE-TASK-0631"
+to = 4
+at = 2026-12-06T01:42:30Z
+seq = 2006
+
+[[postponed]]
+task = "DT-WORKSPACE-TASK-0632"
+to = 4
+at = 2026-12-06T01:42:30Z
+seq = 2007
+
+[[postponed]]
+task = "DT-WORKSPACE-TASK-0633"
+to = 4
+at = 2026-12-06T01:42:30Z
+seq = 2008
+
+[[postponed]]
+task = "DT-WORKSPACE-TASK-0634"
+to = 4
+at = 2026-12-06T01:42:30Z
+seq = 2009
+
+[[postponed]]
+task = "DT-WORKSPACE-TASK-0638"
+to = 4
+at = 2026-12-06T01:42:30Z
+seq = 2010
+
+[[postponed]]
+task = "DT-WORKSPACE-TASK-0639"
+to = 4
+at = 2026-12-06T01:42:30Z
+seq = 2011
+
+[[postponed]]
+task = "DT-WORKSPACE-TASK-0640"
+to = 4
+at = 2026-12-06T01:42:30Z
+seq = 2012
+
 [[removed]]
 task = "SKILLS-TASK-0108"
 at = 2026-11-15T04:43:05Z
