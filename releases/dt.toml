@@ -12919,6 +12919,17 @@ postponed = ["DT-ARKIV-TASK-0016", "DT-ARKIV-TASK-0019", "DT-ARKIV-TASK-0024", "
 removed = []
 at = 2026-12-06T17:57:56Z
 
+[[release_started]]
+key = "01M9682QZQKJG4WPRPDPZ6YN5Q"
+member = "dt-net"
+main = "6a02e4f33b38d7522d6cf037c1f7208404d6be8b"
+approved = ["7a5040ce9b94dbdc46cfca1b72afe1b97990ae79", "dbaa46cf2ec262e7c98fa6b5976dd783aaacdca4", "27d2f0d9c389db5b50e6bbea89378b986f2e39ae", "52b962f8c0c28bbd4390c5b0b7cefb8a52b6abde", "27d2f0d9c389db5b50e6bbea89378b986f2e39ae", "5a3514f2a6fc00fc157316d1cfe288187ecca914", "1a391a923b584ec174eab2ceec473626bf74b94e", "a7396cc9ab3bac9935bfb3671aa9c0ff2ea7a486"]
+revert = []
+untasked = ["61173851a63a76c7e71de120c83bc9ed5d533207"]
+postponed = []
+removed = []
+at = 2026-12-06T17:57:56Z
+
 [[release_closed]]
 key = "01M68PP9QXF9ZHQ990RJ7HHGN5"
 outcome = "refused"
