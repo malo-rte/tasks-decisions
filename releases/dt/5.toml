@@ -1,4 +1,5 @@
 number = 5
+stories = ["DT-STORY-0002"]
 tasks = ["SKILLS-TASK-0248", "DT-WORKSPACE-TASK-0618", "DT-NET-TASK-0011"]
 
 [[placed]]
@@ -30,3 +31,9 @@ id = "DT-NET-TASK-0011"
 from = 4
 at = 2026-12-05T19:56:27Z
 seq = 5
+
+[[placed]]
+id = "DT-STORY-0002"
+from = 4
+at = 2026-12-06T01:49:20Z
+seq = 6
