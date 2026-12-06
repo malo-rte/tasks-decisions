@@ -11032,6 +11032,12 @@ to = 6
 at = 2026-12-06T19:01:50Z
 seq = 2066
 
+[[postponed]]
+task = "DT-CONFIG-TASK-0006"
+to = 6
+at = 2026-12-06T19:01:57Z
+seq = 2067
+
 [[removed]]
 task = "SKILLS-TASK-0108"
 at = 2026-11-15T04:43:05Z
