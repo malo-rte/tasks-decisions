@@ -18968,6 +18968,13 @@ reason = "the release of dt-office failed; its member reported that the release 
 at = 2026-12-06T01:14:48Z
 seq = 1996
 
+[[train]]
+event = "stopped"
+plan = 2014
+reason = "the developer made a new decision on the plan of the release"
+at = 2026-12-06T03:47:18Z
+seq = 2022
+
 [[placed]]
 id = "SKILLS-TASK-0236"
 from = 1
