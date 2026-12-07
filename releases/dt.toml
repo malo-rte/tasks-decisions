@@ -13145,6 +13145,17 @@ postponed = ["DT-DESKTOP-TASK-0013"]
 removed = []
 at = 2026-12-06T18:43:38Z
 
+[[release_started]]
+key = "01M979GKXTNQ0E9SCKXFQJQK59"
+member = "skills"
+main = "59b2fadcc6138b87b2c7bf9313943666011bd8f6"
+approved = ["70e5892a865442f47fa83b1682822c9ef2c5317c", "bc4201ab4daafe8541af80b3aaf5c50693f0dc25"]
+revert = []
+untasked = ["4f6f9d702c4b7e43d120c14bd2adb2b23c6e4112"]
+postponed = []
+removed = []
+at = 2026-12-07T03:42:14Z
+
 [[release_closed]]
 key = "01M68PP9QXF9ZHQ990RJ7HHGN5"
 outcome = "refused"
