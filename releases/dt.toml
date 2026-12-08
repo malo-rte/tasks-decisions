@@ -47621,6 +47621,14 @@ plan = 2204
 at = 2026-12-08T10:50:39Z
 seq = 2210
 
+[[train]]
+event = "stopped"
+plan = 2204
+member = "dt-arkiv"
+reason = 'the release of dt-arkiv failed; its member reported that the release failed: Step 1, check next: DT-ARKIV-TASK-0222 has no changelog entry, neither changelog.d/DT-ARKIV-TASK-0222.md nor a commit of the task with the trailer "Changelog: none, REASON". The entry for its work is in changelog.d/DT-ARKIV-TASK-0019.md, the task whose work 0222 restored. The fix is a commit on next, under DT-ARKIV-TASK-0222, that renames that fragment to changelog.d/DT-ARKIV-TASK-0222.md. Nothing was changed or pushed.'
+at = 2026-12-08T10:50:39Z
+seq = 2214
+
 [[placed]]
 id = "SKILLS-TASK-0236"
 from = 1
