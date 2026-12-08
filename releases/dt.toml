@@ -38876,3 +38876,10 @@ criteria = ["A plan whose task waits for a release of the same run, or for the d
 tasks = []
 at = 2026-12-08T08:13:36Z
 seq = 2182
+
+[[confirmed]]
+story = "DT-STORY-0004"
+criteria = ["In the lead's container, release choose, unchoose, postpone, remove and scope, and plan level and move, change an approved plan after the developer's yes to one decision in wsmux that lists the changed checks.", "Without the developer's yes the approved plan stays unchanged, and the lead's session receives the refusal with its reason.", "A member other than the lead cannot change an approved plan from its container.", "The preflight, the review and the train's messages state each step that the lead can run, with the command, and each step that only the developer can run, marked as a step of the host.", "The lead's session can read the review state of each member's tasks, as review show prints it on the host."]
+tasks = ["DT-WORKSPACE-TASK-0650"]
+at = 2026-12-08T08:13:46Z
+seq = 2183
