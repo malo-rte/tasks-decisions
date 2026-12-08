@@ -15040,6 +15040,12 @@ outcome = "failed"
 why = 'its member reported that the release failed: Step 1, check next: DT-WORKSPACE-TASK-0664 has no changelog.d/DT-WORKSPACE-TASK-0664.md and no commit with the trailer "Changelog: none, REASON"; its entry was in the fragment of DT-WORKSPACE-TASK-0635. Nothing was changed or pushed by the release. The fix is commit 557cc15a on next, which moves the entry "dt-workspace builds with dt-shared v0.24.0 in place of v0.23.0" unchanged into a fragment of 0664, with Refs: DT-WORKSPACE-TASK-0664; please review it and send the request again once its push to next has passed the full test run.'
 at = 2026-12-08T10:43:25Z
 
+[[release_closed]]
+key = "01M9AMMMBW6QNG2M2TM17N24R3"
+outcome = "failed"
+why = 'its member reported that the release failed: Step 1, check next: DT-ARKIV-TASK-0222 has no changelog entry, neither changelog.d/DT-ARKIV-TASK-0222.md nor a commit of the task with the trailer "Changelog: none, REASON". The entry for its work is in changelog.d/DT-ARKIV-TASK-0019.md, the task whose work 0222 restored. The fix is a commit on next, under DT-ARKIV-TASK-0222, that renames that fragment to changelog.d/DT-ARKIV-TASK-0222.md. Nothing was changed or pushed.'
+at = 2026-12-08T10:54:54Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
