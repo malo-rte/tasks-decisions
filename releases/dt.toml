@@ -49897,6 +49897,13 @@ reason = """the release of dt-desktop failed; its member reported that the relea
 at = 2026-12-08T12:02:01Z
 seq = 2227
 
+[[train]]
+event = "stopped"
+plan = 2233
+reason = "the developer made a new decision on the plan of the release"
+at = 2026-12-08T20:20:18Z
+seq = 2236
+
 [[placed]]
 id = "SKILLS-TASK-0236"
 from = 1
