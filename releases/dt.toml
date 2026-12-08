@@ -49823,6 +49823,14 @@ before = "adoption:dt-workspace:skills"
 after = "task:DT-WORKSPACE-TASK-0674"
 kind = "adoption"
 
+[[plan_decision]]
+proposal = "dt-office:01M9C06M2Z6S86ZJZGF417QVBH"
+number = 7
+outcome = "approved"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-08T23:36:54Z
+seq = 2254
+
 [[train]]
 event = "stopped"
 plan = 1946
