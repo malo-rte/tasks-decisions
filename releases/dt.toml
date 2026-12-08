@@ -15122,6 +15122,15 @@ tip = "dc6f523daa1017c167f0078e72e6d138501002a3"
 tell = ["dt-desktop"]
 at = 2026-12-08T11:13:52Z
 
+[[release_closed]]
+key = "01M9AN8DHH58BEKS44DNGJ98W1"
+outcome = "released"
+tag = "v0.32.0"
+tip = "da872e38932778f0de64b0bb75eec326719aabd0"
+accepted = "The release check could not start the pair tests: ~/.local/bin/wsctl from next reads the older defaults in /etc/workspace/, which lack hardware-stop-grace (DT-WORKSPACE-TASK-0673). The pair tests pass against dt-shared 6831aa5 on a tree equal to v0.32.0."
+tell = ["dt-desktop"]
+at = 2026-12-08T11:23:03Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
