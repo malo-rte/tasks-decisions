@@ -45959,6 +45959,14 @@ reason = "the developer made a new decision on the plan of the release"
 at = 2026-12-08T08:41:14Z
 seq = 2200
 
+[[train]]
+event = "stopped"
+plan = 2199
+member = "dt-secrets"
+reason = "the release of dt-secrets failed; its member reported that the release failed: not run: the request does not approve DT-SECRETS-TASK-0411, which sets full-run-seconds for dt-secrets, so verify would fail again on the 600 s budget that failed request 01M9AD12SRT24ND2846CHB6P41 (1040 s, all 71 checks passed). Agreed with dt-office (message 01M9AGBJ10NQJ4VYWWBZ9WF2GD): the developer chooses 0411, dt-secrets commits it on next after a full test run, and the train sends a new request that approves it. Nothing was changed on next by this request and nothing was pushed."
+at = 2026-12-08T09:26:19Z
+seq = 2203
+
 [[placed]]
 id = "SKILLS-TASK-0236"
 from = 1
