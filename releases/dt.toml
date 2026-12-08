@@ -15088,6 +15088,14 @@ outcome = "failed"
 why = "its member reported that the release failed: Step 1, check next: DT-ARKIV-TASK-0222 still has no changelog entry, because next is unchanged since request 01M9AMMMR0WJ6BD5QE2RXXNHE5 at 9d24f2a. The fix, a commit on next under DT-ARKIV-TASK-0222 that renames changelog.d/DT-ARKIV-TASK-0019.md to changelog.d/DT-ARKIV-TASK-0222.md, waits for the developer's yes in dt-arkiv's session. Nothing was changed or pushed."
 at = 2026-12-08T11:05:34Z
 
+[[release_closed]]
+key = "01M9AN8DHH58BEKS44DNGJ98W1"
+outcome = "failed"
+tag = "v0.32.0"
+tip = "da872e38932778f0de64b0bb75eec326719aabd0"
+why = "its release does not pass the release check: the pair tests of dt-workspace fail against the next of dt-shared at 6831aa5a80d4: `wsctl project run-pair-tests dt-workspace --provider dt-shared --commit 6831aa5a80d4e5c5dfdd3999b2ca3802a1f3ea31` exited with code 3: the run of the pair tests cannot start"
+at = 2026-12-08T11:08:40Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
