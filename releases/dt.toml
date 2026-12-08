@@ -14921,6 +14921,12 @@ outcome = "failed"
 why = 'its member reported that the release failed: verify (fix on next): the full test run ran for 1040 s, over its budget of 600 s. All 71 checks passed ("GATE PASSED -- 71 checks clean"); only the time budget of the test report failed. The budget is the default full-run-seconds of test-writing-rules, as dt-secrets sets none. The runs of 2026-12-07 and 2026-12-08 took 871 s, 665 s and 1040 s. The fix is a task on next: set full-run-seconds for dt-secrets with its reason, or make the run faster. Nothing was pushed; the release changes are staged on the local next only.'
 at = 2026-12-08T08:59:29Z
 
+[[release_closed]]
+key = "01M9AFKET67QW4WYYQEYSX1NP0"
+outcome = "failed"
+why = "its member reported that the release failed: not run: the request does not approve DT-SECRETS-TASK-0411, which sets full-run-seconds for dt-secrets, so verify would fail again on the 600 s budget that failed request 01M9AD12SRT24ND2846CHB6P41 (1040 s, all 71 checks passed). Agreed with dt-office (message 01M9AGBJ10NQJ4VYWWBZ9WF2GD): the developer chooses 0411, dt-secrets commits it on next after a full test run, and the train sends a new request that approves it. Nothing was changed on next by this request and nothing was pushed."
+at = 2026-12-08T09:39:38Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
