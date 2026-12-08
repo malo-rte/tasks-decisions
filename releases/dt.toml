@@ -41351,6 +41351,13 @@ reason = "the developer made a new decision on the plan of the release"
 at = 2026-12-08T08:14:42Z
 seq = 2185
 
+[[train]]
+event = "stopped"
+plan = 2184
+reason = "the developer made a new decision on the plan of the release"
+at = 2026-12-08T08:27:38Z
+seq = 2188
+
 [[placed]]
 id = "SKILLS-TASK-0236"
 from = 1
