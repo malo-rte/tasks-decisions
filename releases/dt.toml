@@ -44391,6 +44391,12 @@ reason = "the release of dt-secrets failed; the daemon refused its request: not-
 at = 2026-12-08T08:32:23Z
 seq = 2197
 
+[[train]]
+event = "started"
+plan = 2194
+at = 2026-12-08T08:41:14Z
+seq = 2198
+
 [[placed]]
 id = "SKILLS-TASK-0236"
 from = 1
