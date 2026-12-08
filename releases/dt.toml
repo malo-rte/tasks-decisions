@@ -33754,6 +33754,14 @@ reason = "the developer made a new decision on the plan of the release"
 at = 2026-12-08T03:31:25Z
 seq = 2170
 
+[[train]]
+event = "stopped"
+plan = 2173
+member = "dt-secrets"
+reason = 'the release of dt-secrets failed; its member reported that the release failed: verify (fix on next): prepare passed and reverted 0c140f2, 12ca679 and 2328b7a again, though the developer answered in the session on 2026-12-08 that these three commits stay in the release. On that candidate the check of the full test run "tests: a failure names the test" fails: 362 test helpers panic without #[track_caller], over the recorded 360. doc-gate failed on the same reverts in the first request (devtools-bundle-cli changed with no document touched). The full test run was not run again, as these failures come from the reverts and DT-SECRETS-TASK-0407 fixed only serde_json. Either keep the three commits (approve or assign them, with an empty revert) or choose a task that fixes both checks on a next with them reverted. Nothing was pushed.'
+at = 2026-12-08T03:41:48Z
+seq = 2176
+
 [[placed]]
 id = "SKILLS-TASK-0236"
 from = 1
