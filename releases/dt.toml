@@ -15046,6 +15046,13 @@ outcome = "failed"
 why = 'its member reported that the release failed: Step 1, check next: DT-ARKIV-TASK-0222 has no changelog entry, neither changelog.d/DT-ARKIV-TASK-0222.md nor a commit of the task with the trailer "Changelog: none, REASON". The entry for its work is in changelog.d/DT-ARKIV-TASK-0019.md, the task whose work 0222 restored. The fix is a commit on next, under DT-ARKIV-TASK-0222, that renames that fragment to changelog.d/DT-ARKIV-TASK-0222.md. Nothing was changed or pushed.'
 at = 2026-12-08T10:54:54Z
 
+[[release_closed]]
+key = "01M9AMMMHTCNX7DCJ59WBTF2E6"
+outcome = "released"
+tag = "v0.4.0"
+tip = "6fc9ceca7206178055f179f3d1c66e2a6a6bda9f"
+at = 2026-12-08T10:55:52Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
