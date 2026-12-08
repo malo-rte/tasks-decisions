@@ -14757,6 +14757,12 @@ tag = "v0.2.0"
 tip = "f3e3c42b6d45979095f225b48ab436422cd071d2"
 at = 2026-12-08T02:53:06Z
 
+[[release_closed]]
+key = "01M99T2KY3YKKQ12DE89SHJSC5"
+outcome = "failed"
+why = "its member reported that the release failed: verify (fix on next): ./run-all-tests.sh exited 1, with 3 of 71 checks failed on the candidate 0.11.0 after the three reverts. (1) rust: deny: serde_json 1.0.155 has two new advisories, RUSTSEC-2026-0649 and RUSTSEC-2026-0650. (2) tests: a failure names the test: 362 test helpers panic without #[track_caller], over the recorded 360; the reverts removed helpers that carried #[track_caller]. (3) doc-gate: devtools-bundle-cli changed since the last release and no document naming it was touched; the revert of 2328b7a removed the manual change that covered it. Nothing was pushed. The developer decides on a fix on next and sends the request again."
+at = 2026-12-08T03:25:10Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
