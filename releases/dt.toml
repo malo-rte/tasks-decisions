@@ -49316,6 +49316,14 @@ dependency = "dt-secrets"
 member = "dt-net"
 dependency = "skills"
 
+[[plan_decision]]
+proposal = "dt-office:01M9BFT8NGXC1020JZ1DNGQFAW"
+number = 6
+outcome = "approved"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-08T20:15:59Z
+seq = 2233
+
 [[train]]
 event = "stopped"
 plan = 1946
