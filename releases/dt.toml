@@ -13508,6 +13508,17 @@ postponed = []
 removed = []
 at = 2026-12-07T04:14:20Z
 
+[[release_started]]
+key = "01M99S292HKC5B19HKSVZ8GG9H"
+member = "dt-config"
+main = "f7d0fcac9c36f41f16da556253f9bc6619927cd5"
+approved = ["9de3d2856019547e814aee80df5e6b6b3521a759", "83273c914e764724ee0b4a404ffe78e41105b019", "699c7b658a9a89d65a0dbd8a49c413d4a72ea2f3", "1530c0ed1ee2c8338059817c183e644c03bf3f66", "8f4dce529d1dda0a65dc304b189fcb243f150625", "1530c0ed1ee2c8338059817c183e644c03bf3f66"]
+revert = ["b19c407b1eda5ea25147467b1b18e57fd5d158e4", "35361f4d8bb4ca4194f0a7da298f18fc8275adcc", "95f59eb7e7507da01b5c90b95cb8881f06f3d157", "25cc014298e6860b155fe6a20d75c0bc68a60c84"]
+untasked = ["35a3a36a1e20e307cf212f005dd087e4443ca1e8"]
+postponed = ["DT-CONFIG-TASK-0006"]
+removed = []
+at = 2026-12-08T02:52:30Z
+
 [[release_closed]]
 key = "01M68PP9QXF9ZHQ990RJ7HHGN5"
 outcome = "refused"
