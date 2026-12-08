@@ -15178,6 +15178,12 @@ accepted = "The release check could not start the pair tests: ~/.local/bin/wsctl
 tell = ["dt-desktop"]
 at = 2026-12-08T11:23:03Z
 
+[[release_closed]]
+key = "01M9B2ADZW5C21Z14X4VTX5C31"
+outcome = "failed"
+why = """its member reported that the release failed: release-request: verify (fix on next): ./run-all-tests.sh exited 1. Two checks failed. docs: index rendered: the version bump of step 6 set the manuals' versions in docs/_index.yaml, but docs/INDEX.adoc was not rendered again, because dt-desktop has no .claude/skill-config/release/config.toml with render = [["docs-librarian", "render"]]. The fix is a commit on next that adds that setting, which needs a task chosen for the release. rust: test: all 4415 tests passed, and 112 went over the CPU budget of a unit test under a load of about 13; a run under low load passes. Nothing was committed or pushed; the prepared release commit is staged in the checkout."""
+at = 2026-12-08T15:01:57Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
