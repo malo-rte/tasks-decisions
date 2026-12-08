@@ -44383,6 +44383,14 @@ reason = "the developer made a new decision on the plan of the release"
 at = 2026-12-08T08:27:38Z
 seq = 2188
 
+[[train]]
+event = "stopped"
+plan = 2194
+member = "dt-secrets"
+reason = "the release of dt-secrets failed; the daemon refused its request: not-approved: the developer's repository does not record these decisions for dt: DT-SECRETS-TASK-0072 is not approved; DT-SECRETS-TASK-0398 is not approved; DT-SECRETS-TASK-0399 is not approved; DT-SECRETS-TASK-0315 is not approved; DT-SECRETS-TASK-0400 is not approved; DT-SECRETS-TASK-0401 is not approved; DT-SECRETS-TASK-0404 is not approved; DT-SECRETS-TASK-0007 is not approved; DT-SECRETS-TASK-0407 is not approved; DT-SECRETS-TASK-0080 is not approved; DT-SECRETS-TASK-0006 is not approved; DT-SECRETS-TASK-0406 is not approved; DT-SECRETS-TASK-0041 is not postponed to a future release; DT-SECRETS-TASK-0045 is not postponed to a future release; DT-SECRETS-TASK-0048 is not postponed to a future release; DT-SECRETS-TASK-0370 is not postponed to a future release; DT-SECRETS-TASK-0402 is not postponed to a future release; DT-SECRETS-TASK-0408 is not removed from the queue"
+at = 2026-12-08T08:32:23Z
+seq = 2197
+
 [[placed]]
 id = "SKILLS-TASK-0236"
 from = 1
