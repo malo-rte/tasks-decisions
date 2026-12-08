@@ -38869,3 +38869,10 @@ criteria = ["A plan whose task waits for a release of the same run, or for the d
 tasks = ["SKILLS-TASK-0250", "SKILLS-TASK-0251", "DT-WORKSPACE-TASK-0626", "DT-WORKSPACE-TASK-0629", "DT-WORKSPACE-TASK-0630", "DT-WORKSPACE-TASK-0631", "DT-WORKSPACE-TASK-0632", "DT-WORKSPACE-TASK-0633", "DT-WORKSPACE-TASK-0634", "DT-WORKSPACE-TASK-0638", "DT-WORKSPACE-TASK-0639", "DT-WORKSPACE-TASK-0640"]
 at = 2026-12-06T01:14:18Z
 seq = 1995
+
+[[confirmed]]
+story = "DT-STORY-0002"
+criteria = ["A plan whose task waits for a release of the same run, or for the developer's input, is reported before approval.", "The preflight reports an empty commit to revert, a release with no changelog entry, and that an approved plan changes on the host.", "The release train states what it waits for, and a release during the train suggests no adoption.", "release-request reverts an empty commit, and a hook refuses a commit on next that refers to no chosen task.", "The release numbers of postpone and plan show agree."]
+tasks = []
+at = 2026-12-08T08:13:36Z
+seq = 2182
