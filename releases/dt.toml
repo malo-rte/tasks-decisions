@@ -14891,6 +14891,12 @@ key = "01M9ACGPFYGV6QGZVGW2BQ2MDH"
 outcome = "refused"
 at = 2026-12-08T08:32:26Z
 
+[[release_closed]]
+key = "01M9AD11JK1T7ETA2WWNQ922SZ"
+outcome = "failed"
+why = 'its member reported that the release failed: verify (fix on next): the full test run ran for 1040 s, over its budget of 600 s. All 71 checks passed ("GATE PASSED -- 71 checks clean"); only the time budget of the test report failed. The budget is the default full-run-seconds of test-writing-rules, as dt-secrets sets none. The runs of 2026-12-07 and 2026-12-08 took 871 s, 665 s and 1040 s. The fix is a task on next: set full-run-seconds for dt-secrets with its reason, or make the run faster. Nothing was pushed; the release changes are staged on the local next only.'
+at = 2026-12-08T08:59:29Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
