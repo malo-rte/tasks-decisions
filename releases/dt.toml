@@ -30640,6 +30640,14 @@ reason = "the developer stopped the release train"
 at = 2026-12-08T02:52:28Z
 seq = 2153
 
+[[train]]
+event = "stopped"
+plan = 2166
+member = "dt-secrets"
+reason = "the release of dt-secrets failed; its member reported that the release failed: verify (fix on next): ./run-all-tests.sh exited 1, with 3 of 71 checks failed on the candidate 0.11.0 after the three reverts. (1) rust: deny: serde_json 1.0.155 has two new advisories, RUSTSEC-2026-0649 and RUSTSEC-2026-0650. (2) tests: a failure names the test: 362 test helpers panic without #[track_caller], over the recorded 360; the reverts removed helpers that carried #[track_caller]. (3) doc-gate: devtools-bundle-cli changed since the last release and no document naming it was touched; the revert of 2328b7a removed the manual change that covered it. Nothing was pushed. The developer decides on a fix on next and sends the request again."
+at = 2026-12-08T03:10:08Z
+seq = 2167
+
 [[placed]]
 id = "SKILLS-TASK-0236"
 from = 1
