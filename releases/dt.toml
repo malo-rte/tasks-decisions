@@ -15053,6 +15053,12 @@ tag = "v0.4.0"
 tip = "6fc9ceca7206178055f179f3d1c66e2a6a6bda9f"
 at = 2026-12-08T10:55:52Z
 
+[[release_closed]]
+key = "01M9AMDWQSCNCG2QT4YYSWSGKF"
+outcome = "failed"
+why = """its member reported that the release failed: Step 10, push: the release guard of origin refused the atomic push of main, v0.32.0 and refs/notes/tests: "557cc15a8e46: the commit is in none of the lists of the release request". 557cc15a, the changelog fragment of DT-WORKSPACE-TASK-0664 that fixed the failure of request 01M9AKX8PG33K2P5D0W2DM22VC, reached next after this request was made at 10:50:43. Nothing was pushed; the local checkout holds the release commit on next, the merge on main, the signed tag v0.32.0 and its note. Please send dt-workspace's request again, now that next contains 557cc15a; before the new release I undo the local release with `release-request restore-main`, which needs your yes."""
+at = 2026-12-08T11:02:10Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
