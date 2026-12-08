@@ -13835,6 +13835,18 @@ postponed = ["DT-WORKSPACE-TASK-0598"]
 removed = []
 at = 2026-12-08T11:05:11Z
 
+[[release_started]]
+key = "01M9AN8DNPCFNP4RMA5H685HHF"
+member = "dt-arkiv"
+main = "78a4bb51b988f7337883c34e9064965b1144f73b"
+approved = ["65137e3ea5e051c3ffa5f518a73f00c297d962da", "1ac0cae236591e5b47359908f5f86f66c84b8495", "9cbdc2d6e2e2f1645c66f708d6b86dbd5641cd28", "39d34ef9f14720201b97a5b088b9bed18e1f301e", "b3d0f5999d49ca998b14f0e4b1e75273123de9ef", "1112b5edc4fe2ef0c581319dd3b46c05e847d917", "92c886f5ff787fcd35449c04af9e08831db74c35", "a085b772d2cee5148169f3bcaecee7a972b4f83d", "851eb8c9f011eaafb97b8f131d2b471ee5b6f0e4", "c6fd900fcdef285e7e2465f1f7d87ebd2518c466", "9d24f2a79818de3a5e800fd7ec8d723d8f89aa18", "af917536837e2f07a195ffb0a94c226db353c84f"]
+revert = []
+untasked = ["c2220c9adee4ab5ff1b5fd51db43c177dac24c79"]
+assigned = ["a085b772d2cee5148169f3bcaecee7a972b4f83d"]
+postponed = ["DT-ARKIV-TASK-0017", "DT-ARKIV-TASK-0018"]
+removed = []
+at = 2026-12-08T11:05:12Z
+
 [[release_closed]]
 key = "01M68PP9QXF9ZHQ990RJ7HHGN5"
 outcome = "refused"
