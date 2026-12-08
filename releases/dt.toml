@@ -14951,6 +14951,14 @@ outcome = "failed"
 why = "its member reported that the release failed: not run: the request does not approve DT-SECRETS-TASK-0411, which sets full-run-seconds for dt-secrets, so verify would fail again on the 600 s budget that failed request 01M9AD12SRT24ND2846CHB6P41 (1040 s, all 71 checks passed). Agreed with dt-office (message 01M9AGBJ10NQJ4VYWWBZ9WF2GD): the developer chooses 0411, dt-secrets commits it on next after a full test run, and the train sends a new request that approves it. Nothing was changed on next by this request and nothing was pushed."
 at = 2026-12-08T09:39:38Z
 
+[[release_closed]]
+key = "01M9AJ4Z3QX5ZX5CT33BC73V5Y"
+outcome = "released"
+tag = "v0.11.0"
+tip = "60472ff1d64b17a873422281ee86908dd38adbf1"
+tell = ["dt-arkiv", "dt-desktop", "dt-net"]
+at = 2026-12-08T10:41:37Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
