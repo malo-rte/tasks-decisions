@@ -14874,6 +14874,11 @@ outcome = "failed"
 why = 'its member reported that the release failed: verify (fix on next): prepare passed and reverted 0c140f2, 12ca679 and 2328b7a again, though the developer answered in the session on 2026-12-08 that these three commits stay in the release. On that candidate the check of the full test run "tests: a failure names the test" fails: 362 test helpers panic without #[track_caller], over the recorded 360. doc-gate failed on the same reverts in the first request (devtools-bundle-cli changed with no document touched). The full test run was not run again, as these failures come from the reverts and DT-SECRETS-TASK-0407 fixed only serde_json. Either keep the three commits (approve or assign them, with an empty revert) or choose a task that fixes both checks on a next with them reverted. Nothing was pushed.'
 at = 2026-12-08T07:46:40Z
 
+[[release_closed]]
+key = "01M9ACGPFYGV6QGZVGW2BQ2MDH"
+outcome = "refused"
+at = 2026-12-08T08:32:26Z
+
 [[release_told]]
 key = "01M7ER9SZR0CE41YZZYG7YHJGN"
 to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded"]
