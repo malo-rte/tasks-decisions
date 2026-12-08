@@ -47677,6 +47677,14 @@ plan = 2204
 at = 2026-12-08T11:05:09Z
 seq = 2215
 
+[[train]]
+event = "stopped"
+plan = 2204
+member = "dt-arkiv"
+reason = "the release of dt-arkiv failed; its member reported that the release failed: Step 1, check next: DT-ARKIV-TASK-0222 still has no changelog entry, because next is unchanged since request 01M9AMMMR0WJ6BD5QE2RXXNHE5 at 9d24f2a. The fix, a commit on next under DT-ARKIV-TASK-0222 that renames changelog.d/DT-ARKIV-TASK-0019.md to changelog.d/DT-ARKIV-TASK-0222.md, waits for the developer's yes in dt-arkiv's session. Nothing was changed or pushed."
+at = 2026-12-08T11:05:09Z
+seq = 2216
+
 [[placed]]
 id = "SKILLS-TASK-0236"
 from = 1
