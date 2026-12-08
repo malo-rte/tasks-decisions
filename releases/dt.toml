@@ -47642,6 +47642,12 @@ reason = 'the release of dt-arkiv failed; its member reported that the release f
 at = 2026-12-08T10:50:39Z
 seq = 2214
 
+[[train]]
+event = "started"
+plan = 2204
+at = 2026-12-08T11:05:09Z
+seq = 2215
+
 [[placed]]
 id = "SKILLS-TASK-0236"
 from = 1
