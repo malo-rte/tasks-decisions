@@ -13901,6 +13901,17 @@ postponed = ["DT-ARKIV-TASK-0017", "DT-ARKIV-TASK-0018"]
 removed = []
 at = 2026-12-08T11:11:00Z
 
+[[release_started]]
+key = "01M9B2ADZW5C21Z14X4VTX5C31"
+member = "dt-desktop"
+main = "4417cbe4d6816bde6825f981a1b014dd5e17c002"
+approved = ["5d9c73f1894772e25618a8730c5fb615e7a145d0", "fae4e44c10e374ef1505213bacd1afe30f2a98ec", "43a6f63ae8221a6f64c3e5f531e099d7c91c3131", "5f833cbbb1af669db257efd3c7025d9bede76512", "b0af61e1489faf662b3ec47e165fdb1c2f824637", "6e88c458c2a43f7a6b1d7a876b582f56a8d92c74", "41eb04f7945be21e67a5cceee95647d186695477", "6e88c458c2a43f7a6b1d7a876b582f56a8d92c74", "6e88c458c2a43f7a6b1d7a876b582f56a8d92c74"]
+revert = []
+untasked = ["7d45c0c9d7021240ffe87d417a0805887f11c0fd"]
+postponed = ["DT-DESKTOP-TASK-0039", "DT-DESKTOP-TASK-0056", "DT-DESKTOP-TASK-0378"]
+removed = []
+at = 2026-12-08T14:53:29Z
+
 [[release_closed]]
 key = "01M68PP9QXF9ZHQ990RJ7HHGN5"
 outcome = "refused"
