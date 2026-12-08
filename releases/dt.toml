@@ -13813,6 +13813,17 @@ postponed = ["DT-ARKIV-TASK-0017", "DT-ARKIV-TASK-0018"]
 removed = []
 at = 2026-12-08T10:54:23Z
 
+[[release_started]]
+key = "01M9AMMMHTCNX7DCJ59WBTF2E6"
+member = "dt-net"
+main = "6834137a092ff0101b877204e390088af64c6237"
+approved = ["7bffda9285ad3c6e4c4a19547987e6d9aa56db8b", "ffb2c59fb90cd5db518ff48ec8e9f915c6cb2218", "bd7054474d04f46a967cbec4733a46075561c475", "ca3b209d23f9be28c629cf2f4d908821f358123e", "0d18ec70598ff5d0b301d3def241b9eda3ac9350", "90b0aebc60fd0b624282fa8ec2197092ec232531", "cbae2b1b5840e4359af86e351085ed7d93a3de6b", "33127bdf354d723c9f9ffb9cc8b12dd291f73cf2", "5f1713f866b5d3c20d7ac5ecfa1820c186e064d9", "8ebff39e4c86dbe1f7e7d83dd9a7e4adbb46b6cb", "48d4917dcbc9dac7eff51f0ebaf2789fbcb68989", "0d18ec70598ff5d0b301d3def241b9eda3ac9350", "194161d6e173dcff1979e4bad7cb186c65b73331", "b9aee1759a2310152e76ba48d38177ceebdc4f76", "a17845890383a880509ddf5bbf030fed52139cc2", "767b5a3f23b5a256d821c3308509d5794f623237", "ffb2c59fb90cd5db518ff48ec8e9f915c6cb2218"]
+revert = []
+untasked = ["3cb4eb3fc36a5d997b07116217842829df26e80c"]
+postponed = ["DT-NET-TASK-0004", "DT-NET-TASK-0005"]
+removed = []
+at = 2026-12-08T10:54:23Z
+
 [[release_closed]]
 key = "01M68PP9QXF9ZHQ990RJ7HHGN5"
 outcome = "refused"
