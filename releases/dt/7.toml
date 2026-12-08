@@ -1,8 +1,14 @@
 number = 7
-tasks = ["DT-ARKIV-TASK-0017"]
+tasks = ["DT-ARKIV-TASK-0017", "DT-ARKIV-TASK-0018"]
 
 [[placed]]
 id = "DT-ARKIV-TASK-0017"
 from = 6
 at = 2026-12-08T08:48:47Z
 seq = 1
+
+[[placed]]
+id = "DT-ARKIV-TASK-0018"
+from = 6
+at = 2026-12-08T08:49:21Z
+seq = 2
