@@ -11647,6 +11647,11 @@ task = "DT-SECRETS-TASK-0304"
 at = 2026-11-22T06:21:56Z
 seq = 1164
 
+[[removed]]
+task = "DT-WORKSPACE-TASK-0628"
+at = 2026-12-08T20:20:02Z
+seq = 2234
+
 [[assigned]]
 commit = "aecc96ece0174add215654fb27af760a15a4de88"
 task = "DT-DESKTOP-TASK-0203"
@@ -49347,6 +49352,294 @@ outcome = "approved"
 by = "Mats Loman <mats.loman@rte.se>"
 at = 2026-12-08T20:15:59Z
 seq = 2233
+
+[[plan_decision]]
+proposal = "dt-office:01M9BFT8NGXC1020JZ1DNGQFAW"
+number = 6
+outcome = "edited"
+reason = "Remove DT-WORKSPACE-TASK-0628 from the queue of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-08T20:20:02Z
+seq = 2235
+
+[plan_decision.plan]
+product = "dt"
+number = 6
+by = "dt-office"
+at = 2026-12-08T20:20:01Z
+stories = []
+order = ["skills", "dt-workspace"]
+cycle = ["skills", "dt-workspace"]
+critical_path = ["task:DT-WORKSPACE-TASK-0429", "task:DT-WORKSPACE-TASK-0431", "task:DT-WORKSPACE-TASK-0499"]
+revert = []
+adoption = []
+
+[plan_decision.plan.base]
+dt-workspace = "258f99107c1a3c81b27d4f30f3ce06a99b3111c4"
+skills = "371ac9cab6cbe3ab3d3ac6ab9f8530f7039b5b90"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0261"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
+id = "SKILLS-TASK-0132"
+member = "skills"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0433"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
+id = "SKILLS-TASK-0193"
+member = "skills"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0429"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0431"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0499"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0621"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
+id = "SKILLS-TASK-0248"
+member = "skills"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0675"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
+id = "SKILLS-TASK-0256"
+member = "skills"
+
+[[plan_decision.plan.task]]
+id = "SKILLS-TASK-0258"
+member = "skills"
+
+[[plan_decision.plan.task]]
+id = "SKILLS-TASK-0259"
+member = "skills"
+
+[[plan_decision.plan.task]]
+id = "SKILLS-TASK-0261"
+member = "skills"
+
+[[plan_decision.plan.task]]
+id = "SKILLS-TASK-0262"
+member = "skills"
+
+[[plan_decision.plan.task]]
+id = "SKILLS-TASK-0264"
+member = "skills"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0674"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0615"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0637"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0641"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0667"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0685"
+member = "dt-workspace"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0261"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:SKILLS-TASK-0132"
+after = "release:skills"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0433"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:SKILLS-TASK-0193"
+after = "release:skills"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0429"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0429"
+after = "task:DT-WORKSPACE-TASK-0431"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0431"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0431"
+after = "task:DT-WORKSPACE-TASK-0499"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0499"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0621"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0621"
+after = "task:SKILLS-TASK-0248"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "release:dt-workspace"
+after = "release:skills"
+kind = "work"
+
+[[plan_decision.plan.wait]]
+before = "task:SKILLS-TASK-0248"
+after = "release:skills"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0675"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:SKILLS-TASK-0256"
+after = "release:skills"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:SKILLS-TASK-0258"
+after = "release:skills"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:SKILLS-TASK-0259"
+after = "release:skills"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:SKILLS-TASK-0261"
+after = "release:skills"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:SKILLS-TASK-0262"
+after = "release:skills"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:SKILLS-TASK-0264"
+after = "release:skills"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0674"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0615"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0637"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0641"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0667"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0685"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "release:skills"
+after = "release:dt-workspace"
+kind = "dependency"
+
+[[plan_decision.plan.wait]]
+before = "release:skills"
+after = "adoption:dt-workspace:skills"
+kind = "adoption"
+
+[[plan_decision.plan.wait]]
+before = "adoption:dt-workspace:skills"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "release:skills"
+after = "task:DT-WORKSPACE-TASK-0615"
+kind = "adoption"
+
+[[plan_decision.plan.wait]]
+before = "release:skills"
+after = "task:DT-WORKSPACE-TASK-0637"
+kind = "adoption"
+
+[[plan_decision.plan.wait]]
+before = "release:skills"
+after = "task:DT-WORKSPACE-TASK-0641"
+kind = "adoption"
+
+[[plan_decision.plan.wait]]
+before = "release:skills"
+after = "task:DT-WORKSPACE-TASK-0667"
+kind = "adoption"
+
+[[plan_decision.plan.wait]]
+before = "release:skills"
+after = "task:DT-WORKSPACE-TASK-0685"
+kind = "adoption"
+
+[[plan_decision.plan.outside]]
+task = "DT-WORKSPACE-TASK-0431"
+waits_for = "The developer's test on the host with two YubiKeys 1050:0407 and a grant of one port, from a build of next at dbe5aea or later: the session container lists the nodes of the key at that port alone, its new nodes after it is put back at the same port without a restart, and no node of the key at the other port. The mutation check passed at e9a6dc1, and the steps are in the session's message of 2026-11-23"
+why = "mark"
 
 [[train]]
 event = "stopped"
