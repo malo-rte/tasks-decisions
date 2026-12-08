@@ -47537,6 +47537,14 @@ reason = "the release of dt-secrets failed; its member reported that the release
 at = 2026-12-08T09:26:19Z
 seq = 2203
 
+[[train]]
+event = "stopped"
+plan = 2204
+member = "dt-workspace"
+reason = 'the release of dt-workspace failed; its member reported that the release failed: Step 1, check next: DT-WORKSPACE-TASK-0664 has no changelog.d/DT-WORKSPACE-TASK-0664.md and no commit with the trailer "Changelog: none, REASON"; its entry was in the fragment of DT-WORKSPACE-TASK-0635. Nothing was changed or pushed by the release. The fix is commit 557cc15a on next, which moves the entry "dt-workspace builds with dt-shared v0.24.0 in place of v0.23.0" unchanged into a fragment of 0664, with Refs: DT-WORKSPACE-TASK-0664; please review it and send the request again once its push to next has passed the full test run.'
+at = 2026-12-08T10:07:27Z
+seq = 2207
+
 [[placed]]
 id = "SKILLS-TASK-0236"
 from = 1
