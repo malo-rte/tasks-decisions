@@ -1,0 +1,8 @@
+number = 9
+tasks = ["DT-WORKSPACE-TASK-0598"]
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0598"
+from = 8
+at = 2026-12-09T11:52:08Z
+seq = 1
