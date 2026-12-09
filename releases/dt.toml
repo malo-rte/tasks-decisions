@@ -13975,6 +13975,17 @@ postponed = []
 removed = ["DT-WORKSPACE-TASK-0628"]
 at = 2026-12-08T20:26:45Z
 
+[[release_started]]
+key = "01M9C4VJFR417TGD1ERRZJQ0A4"
+member = "skills"
+main = "a9c5e73005fbe4d24bfc5d85739ffcffc43773e5"
+approved = ["7c5298178cf36b74aebcea095c9ace9f47b1e230", "ad49fef1fbc0ad5eb19c09f75eba6079a58b7200", "20730cac48056de9f94e754c1c88b6359c4664da", "4d9fafdffca2d0afc8d8ec5d7e535949d320be93", "d8fe834c03005ebc52fde658207255a425e0690d", "5b89b3d79751f87b11429945738debaadc372f2b", "ad49fef1fbc0ad5eb19c09f75eba6079a58b7200", "9839b687b08d751b988be330d01d9857171e3aa8", "d8fe834c03005ebc52fde658207255a425e0690d", "299c360c9938dfd06915522d1eaad7968ddf3b6f"]
+revert = []
+untasked = ["371ac9cab6cbe3ab3d3ac6ab9f8530f7039b5b90"]
+postponed = []
+removed = []
+at = 2026-12-09T00:57:02Z
+
 [[release_closed]]
 key = "01M68PP9QXF9ZHQ990RJ7HHGN5"
 outcome = "refused"
