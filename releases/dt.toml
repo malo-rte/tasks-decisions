@@ -11973,6 +11973,12 @@ to = 9
 at = 2026-12-09T11:52:08Z
 seq = 2263
 
+[[postponed]]
+task = "DT-WORKSPACE-TASK-0340"
+to = 9
+at = 2026-12-10T01:39:27Z
+seq = 2314
+
 [[removed]]
 task = "SKILLS-TASK-0108"
 at = 2026-11-15T04:43:05Z
@@ -16414,11 +16420,20 @@ by = "Mats Loman <mats.loman@rte.se>"
 at = 2026-12-09T23:35:12Z
 seq = 2301
 
+[[plan_decision]]
+proposal = "dt-office:01M9DAB8RTT5YNMGJ3QG4B20EN"
+number = 8
+outcome = "edited"
+reason = "Postpone DT-WORKSPACE-TASK-0340 to a future release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-10T01:39:27Z
+seq = 2315
+
 [plan_decision.plan]
 product = "dt"
 number = 8
 by = "dt-office"
-at = 2026-12-09T23:35:10Z
+at = 2026-12-10T01:39:24Z
 stories = []
 order = ["dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-config", "dt-net"]
 critical_path = ["task:DT-SECRETS-TASK-0148", "task:DT-SECRETS-TASK-0150", "task:DT-SECRETS-TASK-0403", "task:DT-SECRETS-TASK-0048", "release:dt-secrets", "task:DT-ARKIV-TASK-0209", "task:DT-ARKIV-TASK-0208", "release:dt-arkiv", "task:DT-DESKTOP-TASK-0372", "task:DT-DESKTOP-TASK-0365", "task:DT-DESKTOP-TASK-0364", "task:DT-DESKTOP-TASK-0363", "release:dt-desktop"]
@@ -16431,7 +16446,7 @@ dt-desktop = "b194cac2008796f4ff71ab4b0961e0f85f568f51"
 dt-net = "9125f499a54b41e0c25ddbed8a1bae0db40b6e74"
 dt-secrets = "092b4eee0abd3545ba6fc4333016b5b960b1cbf5"
 dt-shared = "27a4db9ae22969b36808bb46915d45b59e4cf863"
-dt-workspace = "b21ca38764a479e1ac76ff2df3e611a5f330bbb9"
+dt-workspace = "b4209c540b666c2938ed4af85f3d72e27c77f76d"
 
 [[plan_decision.plan.task]]
 id = "DT-DESKTOP-TASK-0125"
@@ -16520,10 +16535,6 @@ member = "dt-config"
 [[plan_decision.plan.task]]
 id = "DT-CONFIG-TASK-0006"
 member = "dt-config"
-
-[[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0340"
-member = "dt-workspace"
 
 [[plan_decision.plan.task]]
 id = "DT-WORKSPACE-TASK-0341"
@@ -17137,11 +17148,6 @@ kind = "task"
 [[plan_decision.plan.wait]]
 before = "task:DT-CONFIG-TASK-0006"
 after = "release:dt-config"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0340"
-after = "release:dt-workspace"
 kind = "release"
 
 [[plan_decision.plan.wait]]
@@ -18237,11 +18243,6 @@ why = "mark"
 [[plan_decision.plan.outside]]
 task = "DT-CONFIG-TASK-0006"
 waits_for = "dt-workspace's change under handoff 01M97ABC4ZT1H0BAFH2T5KW55G, which lets dt-config's container run its host tests on the host through the workspace daemon; then this session runs wsctl project run-host-test packages with commits 1133598, f9abc7c and 009f331 on next"
-why = "mark"
-
-[[plan_decision.plan.outside]]
-task = "DT-WORKSPACE-TASK-0340"
-waits_for = "the developer runs wsctl project tier with claude-podman-smoke on a host with SELinux and on one without; this session's container has no podman"
 why = "mark"
 
 [[plan_decision.plan.outside]]
