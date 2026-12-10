@@ -1,0 +1,8 @@
+number = 10
+stories = ["DT-STORY-0005"]
+
+[[placed]]
+id = "DT-STORY-0005"
+from = 9
+at = 2026-12-10T03:28:54Z
+seq = 1

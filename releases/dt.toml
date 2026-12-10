@@ -16603,11 +16603,20 @@ by = "Mats Loman <mats.loman@rte.se>"
 at = 2026-12-10T03:28:29Z
 seq = 2342
 
+[[plan_decision]]
+proposal = "dt-office:01M9DAB8RTT5YNMGJ3QG4B20EN"
+number = 8
+outcome = "edited"
+reason = "Postpone the story DT-STORY-0005 to release 10 of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-10T03:28:54Z
+seq = 2344
+
 [plan_decision.plan]
 product = "dt"
 number = 8
 by = "dt-office"
-at = 2026-12-10T03:28:27Z
+at = 2026-12-10T03:28:52Z
 stories = []
 order = ["dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-config", "dt-net"]
 critical_path = ["task:DT-SHARED-TASK-0197", "release:dt-shared", "task:DT-SECRETS-TASK-0400", "task:DT-SECRETS-TASK-0370", "release:dt-secrets", "task:DT-ARKIV-TASK-0209", "task:DT-ARKIV-TASK-0208", "release:dt-arkiv", "task:DT-DESKTOP-TASK-0372", "task:DT-DESKTOP-TASK-0365", "task:DT-DESKTOP-TASK-0364", "task:DT-DESKTOP-TASK-0363", "release:dt-desktop"]
@@ -18202,6 +18211,11 @@ kind = "adoption"
 before = "adoption:dt-desktop:skills"
 after = "task:DT-DESKTOP-TASK-0385"
 kind = "adoption"
+
+[[plan_decision.plan.outside]]
+task = "DT-SECRETS-TASK-0045"
+waits_for = "the developer's answer: the hardware scripts replace a test key's web floor with set --yes, or a new piv web-floor clear verb"
+why = "mark"
 
 [[plan_decision.plan.outside]]
 task = "DT-SECRETS-TASK-0370"
