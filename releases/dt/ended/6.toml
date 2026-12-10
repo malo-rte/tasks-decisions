@@ -1,0 +1,235 @@
+number = 6
+tasks = []
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0675"
+commits = ["258f99107c1a3c81b27d4f30f3ce06a99b3111c4", "e1e6ff5395d184a7b7f055526c686c0c14d60453", "7f2b5827dc197a996473a24a7275e4d8dbdf3d22"]
+at = 2026-12-08T20:14:22Z
+seq = 2231
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0674"
+commits = ["d176038a60f06336b3192f9f9413febde7aa1944", "df487b5bf9eec9b2dac5aabdcae7f59506b93be2"]
+at = 2026-12-08T20:14:23Z
+seq = 2232
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0685"
+commits = ["440374f6ca5a5c78d14fd56e2ba9cf813460a315"]
+at = 2026-12-08T20:26:01Z
+seq = 2238
+
+[[release_started]]
+key = "01M9BMSF7XY3K8H89BKDFRFHVH"
+member = "skills"
+main = "aa01b98c52366c172eb08b043ef9cf937d4698a0"
+approved = ["7c37c284b94c25c6912887172c4bf70be7e40c73", "52d7551557b20ec2de83339793769e8073a28d76", "a5fa6ac5bfe08e96f1d34afa01a2a14823933893", "97b9ec4103298e42cfe3bbac7ba9c616916c41e5", "83cf7d92f050c8f3c05bbee7b273074e40782fc2", "295d3aea57eb0e3fb3ebcf127f7e5abaff63259e"]
+revert = []
+untasked = ["8ac9730f000a0f09bd3140d77c099cf0ab30397a"]
+postponed = []
+removed = []
+at = 2026-12-08T20:16:16Z
+
+[[release_started]]
+key = "01M9BNCMXVFM89X8AQ1GAWSQ7A"
+member = "dt-workspace"
+main = "da872e38932778f0de64b0bb75eec326719aabd0"
+approved = ["258f99107c1a3c81b27d4f30f3ce06a99b3111c4", "e1e6ff5395d184a7b7f055526c686c0c14d60453", "7f2b5827dc197a996473a24a7275e4d8dbdf3d22", "d176038a60f06336b3192f9f9413febde7aa1944", "df487b5bf9eec9b2dac5aabdcae7f59506b93be2", "440374f6ca5a5c78d14fd56e2ba9cf813460a315"]
+revert = []
+untasked = ["cb3bc1d808f9a495d1650646fb9b81677878c4f6"]
+postponed = []
+removed = ["DT-WORKSPACE-TASK-0628"]
+at = 2026-12-08T20:26:45Z
+
+[[release_closed]]
+key = "01M9BMSF7XY3K8H89BKDFRFHVH"
+outcome = "released"
+tag = "v0.33.0"
+tip = "a9c5e73005fbe4d24bfc5d85739ffcffc43773e5"
+tell = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded", "dt-lab", "dt-config", "dt-net"]
+at = 2026-12-08T20:19:14Z
+
+[[release_closed]]
+key = "01M9BNCMXVFM89X8AQ1GAWSQ7A"
+outcome = "released"
+tag = "v0.33.0"
+tip = "4a8e3ac781217f7e761dd8e0d4ea94862600444a"
+tell = ["dt-desktop"]
+at = 2026-12-08T20:30:33Z
+
+[[release_told]]
+key = "01M9BMSF7XY3K8H89BKDFRFHVH"
+to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded", "dt-lab", "dt-config", "dt-net"]
+at = 2026-12-08T20:19:15Z
+
+[[plan_decision]]
+proposal = "dt-office:01M9BFT8NGXC1020JZ1DNGQFAW"
+number = 6
+outcome = "approved"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-08T20:15:59Z
+seq = 2233
+
+[[plan_decision]]
+proposal = "dt-office:01M9BFT8NGXC1020JZ1DNGQFAW"
+number = 6
+outcome = "edited"
+reason = "Remove DT-WORKSPACE-TASK-0628 from the queue of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-08T20:20:02Z
+seq = 2235
+
+[[plan_decision]]
+proposal = "dt-office:01M9BFT8NGXC1020JZ1DNGQFAW"
+number = 6
+outcome = "edited"
+reason = "Choose DT-WORKSPACE-TASK-0685 for the next release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-08T20:22:04Z
+seq = 2237
+
+[[train]]
+event = "stopped"
+plan = 2233
+reason = "the developer made a new decision on the plan of the release"
+at = 2026-12-08T20:20:18Z
+seq = 2236
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0684"
+at = 2026-12-08T19:14:32Z
+seq = 38
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0686"
+at = 2026-12-08T20:21:23Z
+seq = 39
+
+[[placed]]
+id = "DT-ARKIV-TASK-0017"
+from = 7
+at = 2026-12-08T12:11:56Z
+seq = 1
+
+[[placed]]
+id = "DT-ARKIV-TASK-0018"
+from = 7
+at = 2026-12-08T12:11:59Z
+seq = 2
+
+[[placed]]
+id = "DT-ARKIV-TASK-0227"
+from = 7
+at = 2026-12-08T12:12:03Z
+seq = 3
+
+[[placed]]
+id = "DT-NET-TASK-0004"
+from = 7
+at = 2026-12-08T12:12:06Z
+seq = 4
+
+[[placed]]
+id = "DT-NET-TASK-0005"
+from = 7
+at = 2026-12-08T12:12:09Z
+seq = 5
+
+[[placed]]
+id = "DT-NET-TASK-0026"
+from = 7
+at = 2026-12-08T12:12:12Z
+seq = 6
+
+[[placed]]
+id = "DT-NET-TASK-0027"
+from = 7
+at = 2026-12-08T12:12:15Z
+seq = 7
+
+[[placed]]
+id = "DT-DESKTOP-TASK-0039"
+from = 7
+at = 2026-12-08T12:12:18Z
+seq = 8
+
+[[placed]]
+id = "DT-DESKTOP-TASK-0056"
+from = 7
+at = 2026-12-08T12:12:21Z
+seq = 9
+
+[[placed]]
+id = "DT-SECRETS-TASK-0041"
+from = 7
+at = 2026-12-08T12:12:24Z
+seq = 10
+
+[[placed]]
+id = "DT-SECRETS-TASK-0045"
+from = 7
+at = 2026-12-08T12:12:27Z
+seq = 11
+
+[[placed]]
+id = "DT-SECRETS-TASK-0048"
+from = 7
+at = 2026-12-08T12:12:30Z
+seq = 12
+
+[[placed]]
+id = "DT-SECRETS-TASK-0370"
+from = 7
+at = 2026-12-08T12:12:33Z
+seq = 13
+
+[[placed]]
+id = "DT-SECRETS-TASK-0381"
+from = 7
+at = 2026-12-08T12:12:35Z
+seq = 14
+
+[[placed]]
+id = "DT-SECRETS-TASK-0402"
+from = 7
+at = 2026-12-08T12:12:38Z
+seq = 15
+
+[[placed]]
+id = "DT-SECRETS-TASK-0412"
+from = 7
+at = 2026-12-08T12:12:41Z
+seq = 16
+
+[[placed]]
+id = "DT-CONFIG-TASK-0006"
+from = 7
+at = 2026-12-08T12:12:44Z
+seq = 17
+
+[[placed]]
+id = "DT-SHARED-TASK-0525"
+from = 7
+at = 2026-12-08T12:12:47Z
+seq = 18
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0598"
+from = 7
+at = 2026-12-08T12:12:50Z
+seq = 19
+
+[[placed]]
+id = "DT-DESKTOP-TASK-0378"
+from = 6
+at = 2026-12-08T12:14:03Z
+seq = 20
+
+[[placed]]
+id = "DT-OFFICE-TASK-0100"
+at = 2026-12-08T14:01:03Z
+seq = 21
+
+[[ended]]
+number = 6
+at = 2026-12-08T20:30:33Z
