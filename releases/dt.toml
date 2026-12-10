@@ -12099,6 +12099,12 @@ to = 9
 at = 2026-12-10T15:38:16Z
 seq = 2354
 
+[[postponed]]
+task = "DT-SECRETS-TASK-0402"
+to = 9
+at = 2026-12-10T15:39:35Z
+seq = 2356
+
 [[removed]]
 task = "SKILLS-TASK-0108"
 at = 2026-11-15T04:43:05Z
@@ -16681,11 +16687,20 @@ by = "Mats Loman <mats.loman@rte.se>"
 at = 2026-12-10T15:38:16Z
 seq = 2355
 
+[[plan_decision]]
+proposal = "dt-office:01M9DAB8RTT5YNMGJ3QG4B20EN"
+number = 8
+outcome = "edited"
+reason = "Postpone DT-SECRETS-TASK-0402 to a future release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-10T15:39:35Z
+seq = 2357
+
 [plan_decision.plan]
 product = "dt"
 number = 8
 by = "dt-office"
-at = 2026-12-10T15:38:13Z
+at = 2026-12-10T15:39:32Z
 stories = []
 order = ["dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-config", "dt-net"]
 critical_path = ["task:DT-SECRETS-TASK-0148", "task:DT-SECRETS-TASK-0150", "task:DT-SECRETS-TASK-0403", "release:dt-secrets", "task:DT-ARKIV-TASK-0209", "task:DT-ARKIV-TASK-0208", "release:dt-arkiv", "task:DT-DESKTOP-TASK-0372", "task:DT-DESKTOP-TASK-0365", "task:DT-DESKTOP-TASK-0364", "task:DT-DESKTOP-TASK-0363", "release:dt-desktop"]
@@ -16698,10 +16713,6 @@ dt-net = "9125f499a54b41e0c25ddbed8a1bae0db40b6e74"
 dt-secrets = "21661129b76dc5d130ad5e8ceec1716d9262deb8"
 dt-shared = "a7dcb5c22d05bb4356a46273c86309687a72221f"
 dt-workspace = "45f62cffbd4653642102401a3a0824a7478b1633"
-
-[[plan_decision.plan.task]]
-id = "DT-SECRETS-TASK-0402"
-member = "dt-secrets"
 
 [[plan_decision.plan.task]]
 id = "DT-WORKSPACE-TASK-0664"
@@ -17134,11 +17145,6 @@ member = "dt-workspace"
 [[plan_decision.plan.task]]
 id = "DT-WORKSPACE-TASK-0700"
 member = "dt-workspace"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-SECRETS-TASK-0402"
-after = "release:dt-secrets"
-kind = "release"
 
 [[plan_decision.plan.wait]]
 before = "task:DT-WORKSPACE-TASK-0664"
@@ -18232,11 +18238,6 @@ commit = "20714936dca73535b4c1d41c4760475047077619"
 task = "DT-SECRETS-TASK-0381"
 conflict = []
 pack_files = []
-
-[[plan_decision.plan.outside]]
-task = "DT-SECRETS-TASK-0402"
-waits_for = "the nixos-cfg checkout mounted in dt-secrets' workspace container"
-why = "mark"
 
 [[plan_decision.plan.outside]]
 task = "DT-WORKSPACE-TASK-0598"
