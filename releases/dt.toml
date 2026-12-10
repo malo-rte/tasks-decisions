@@ -14354,6 +14354,17 @@ postponed = ["DT-WORKSPACE-TASK-0598", "DT-WORKSPACE-TASK-0340", "DT-WORKSPACE-T
 removed = []
 at = 2026-12-10T01:41:17Z
 
+[[release_started]]
+key = "01M9EV7F6WS4Y75NVHVT5QHAVC"
+member = "dt-config"
+main = "f3e3c42b6d45979095f225b48ab436422cd071d2"
+approved = ["af91f4f38064f146433f412f129328d06f6027f9", "162f7ff4a71c050dcbaf40d237bbac01f6377316", "009f3316b2207c185a07546276b2c4d18d6053e9", "f9abc7c50c82c558c15de61bab2be8e12b703528", "113359811e24da6b3493482399590e004ab0091d", "a05f0e860e36d175bffaf3e226cfe190464074b5"]
+revert = []
+untasked = ["68d0aad853943236837b066379d051d22cc66aa7"]
+postponed = ["DT-CONFIG-TASK-0026"]
+removed = []
+at = 2026-12-10T02:06:30Z
+
 [[release_closed]]
 key = "01M68PP9QXF9ZHQ990RJ7HHGN5"
 outcome = "refused"
