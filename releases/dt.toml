@@ -11997,6 +11997,12 @@ to = 9
 at = 2026-12-10T01:40:13Z
 seq = 2321
 
+[[postponed]]
+task = "DT-WORKSPACE-TASK-0622"
+to = 9
+at = 2026-12-10T01:40:29Z
+seq = 2323
+
 [[removed]]
 task = "SKILLS-TASK-0108"
 at = 2026-11-15T04:43:05Z
@@ -16474,11 +16480,20 @@ by = "Mats Loman <mats.loman@rte.se>"
 at = 2026-12-10T01:40:13Z
 seq = 2322
 
+[[plan_decision]]
+proposal = "dt-office:01M9DAB8RTT5YNMGJ3QG4B20EN"
+number = 8
+outcome = "edited"
+reason = "Postpone DT-WORKSPACE-TASK-0622 to a future release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-10T01:40:29Z
+seq = 2324
+
 [plan_decision.plan]
 product = "dt"
 number = 8
 by = "dt-office"
-at = 2026-12-10T01:40:11Z
+at = 2026-12-10T01:40:26Z
 stories = []
 order = ["dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-config", "dt-net"]
 critical_path = ["task:DT-SECRETS-TASK-0148", "task:DT-SECRETS-TASK-0150", "task:DT-SECRETS-TASK-0403", "task:DT-SECRETS-TASK-0048", "release:dt-secrets", "task:DT-ARKIV-TASK-0209", "task:DT-ARKIV-TASK-0208", "release:dt-arkiv", "task:DT-DESKTOP-TASK-0372", "task:DT-DESKTOP-TASK-0365", "task:DT-DESKTOP-TASK-0364", "task:DT-DESKTOP-TASK-0363", "release:dt-desktop"]
@@ -16752,10 +16767,6 @@ member = "dt-workspace"
 [[plan_decision.plan.task]]
 id = "DT-CONFIG-TASK-0026"
 member = "dt-config"
-
-[[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0622"
-member = "dt-workspace"
 
 [[plan_decision.plan.task]]
 id = "DT-SHARED-TASK-0531"
@@ -17481,11 +17492,6 @@ kind = "task"
 [[plan_decision.plan.wait]]
 before = "task:DT-CONFIG-TASK-0026"
 after = "release:dt-config"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0622"
-after = "release:dt-workspace"
 kind = "release"
 
 [[plan_decision.plan.wait]]
@@ -18266,11 +18272,6 @@ why = "mark"
 [[plan_decision.plan.outside]]
 task = "DT-WORKSPACE-TASK-0431"
 waits_for = "The developer's test on the host with two YubiKeys 1050:0407 and a grant of one port, from a build of next at dbe5aea or later: the session container lists the nodes of the key at that port alone, its new nodes after it is put back at the same port without a restart, and no node of the key at the other port. The mutation check passed at e9a6dc1, and the steps are in the session's message of 2026-11-23"
-why = "mark"
-
-[[plan_decision.plan.outside]]
-task = "DT-WORKSPACE-TASK-0622"
-waits_for = "the developer postponed the measurement on 2026-12-05; later the developer installs v0.30.2 or later on the host, replaces the running workspaced with wsctl daemon ensure, and measures its CPU with top -H while nine members wait and nothing changes"
 why = "mark"
 
 [[plan_decision.plan.outside]]
