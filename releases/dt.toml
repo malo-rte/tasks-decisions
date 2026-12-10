@@ -11979,6 +11979,12 @@ to = 9
 at = 2026-12-10T01:39:27Z
 seq = 2314
 
+[[postponed]]
+task = "DT-WORKSPACE-TASK-0341"
+to = 9
+at = 2026-12-10T01:39:37Z
+seq = 2317
+
 [[removed]]
 task = "SKILLS-TASK-0108"
 at = 2026-11-15T04:43:05Z
@@ -16429,11 +16435,20 @@ by = "Mats Loman <mats.loman@rte.se>"
 at = 2026-12-10T01:39:27Z
 seq = 2315
 
+[[plan_decision]]
+proposal = "dt-office:01M9DAB8RTT5YNMGJ3QG4B20EN"
+number = 8
+outcome = "edited"
+reason = "Postpone DT-WORKSPACE-TASK-0341 to a future release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-10T01:39:37Z
+seq = 2318
+
 [plan_decision.plan]
 product = "dt"
 number = 8
 by = "dt-office"
-at = 2026-12-10T01:39:24Z
+at = 2026-12-10T01:39:34Z
 stories = []
 order = ["dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-config", "dt-net"]
 critical_path = ["task:DT-SECRETS-TASK-0148", "task:DT-SECRETS-TASK-0150", "task:DT-SECRETS-TASK-0403", "task:DT-SECRETS-TASK-0048", "release:dt-secrets", "task:DT-ARKIV-TASK-0209", "task:DT-ARKIV-TASK-0208", "release:dt-arkiv", "task:DT-DESKTOP-TASK-0372", "task:DT-DESKTOP-TASK-0365", "task:DT-DESKTOP-TASK-0364", "task:DT-DESKTOP-TASK-0363", "release:dt-desktop"]
@@ -16535,10 +16550,6 @@ member = "dt-config"
 [[plan_decision.plan.task]]
 id = "DT-CONFIG-TASK-0006"
 member = "dt-config"
-
-[[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0341"
-member = "dt-workspace"
 
 [[plan_decision.plan.task]]
 id = "DT-WORKSPACE-TASK-0561"
@@ -17148,11 +17159,6 @@ kind = "task"
 [[plan_decision.plan.wait]]
 before = "task:DT-CONFIG-TASK-0006"
 after = "release:dt-config"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0341"
-after = "release:dt-workspace"
 kind = "release"
 
 [[plan_decision.plan.wait]]
@@ -18243,11 +18249,6 @@ why = "mark"
 [[plan_decision.plan.outside]]
 task = "DT-CONFIG-TASK-0006"
 waits_for = "dt-workspace's change under handoff 01M97ABC4ZT1H0BAFH2T5KW55G, which lets dt-config's container run its host tests on the host through the workspace daemon; then this session runs wsctl project run-host-test packages with commits 1133598, f9abc7c and 009f331 on next"
-why = "mark"
-
-[[plan_decision.plan.outside]]
-task = "DT-WORKSPACE-TASK-0341"
-waits_for = "the developer sets perf_event_paranoid to 1 on a host and starts a project that needs rr there; this session's container has no rr and the host value is 2"
 why = "mark"
 
 [[plan_decision.plan.outside]]
