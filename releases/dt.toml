@@ -456,6 +456,14 @@ tag = "v0.3.0"
 tip = "0670294bc72cc11811eca81c94102210a1cebc7c"
 at = 2026-12-10T02:07:05Z
 
+[[release_closed]]
+key = "01M9GHJT6GXVR1VNWKPNS6P6B5"
+outcome = "released"
+tag = "v0.12.0"
+tip = "490373463d12d2515757cc8f31e2bdfa035a1a49"
+tell = ["dt-arkiv", "dt-desktop", "dt-net"]
+at = 2026-12-10T18:24:19Z
+
 [[release_told]]
 key = "01M9DVN2JPG66JXMFAP6SCF8BE"
 to = ["dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-lab", "dt-net"]
