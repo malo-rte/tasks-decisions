@@ -1999,6 +1999,13 @@ plan = 2369
 at = 2026-12-10T17:41:11Z
 seq = 2377
 
+[[train]]
+event = "stopped"
+plan = 2369
+reason = "the developer made a new decision on the plan of the release"
+at = 2026-12-10T17:43:56Z
+seq = 2381
+
 [[bug_fix]]
 task = "DT-DESKTOP-TASK-0388"
 member = "dt-desktop"
