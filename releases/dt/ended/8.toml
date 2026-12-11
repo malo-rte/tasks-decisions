@@ -320,16 +320,6 @@ at = 2026-12-10T01:41:01Z
 seq = 2327
 
 [[removed]]
-task = "DT-WORKSPACE-TASK-0340"
-at = 2026-12-10T16:03:56Z
-seq = 2363
-
-[[removed]]
-task = "DT-WORKSPACE-TASK-0341"
-at = 2026-12-10T16:04:08Z
-seq = 2366
-
-[[removed]]
 task = "DT-CONFIG-TASK-0026"
 at = 2026-12-10T16:04:27Z
 seq = 2368
@@ -1001,6 +991,30 @@ seq = 21
 id = "DT-WORKSPACE-TASK-0715"
 at = 2026-12-10T20:01:47Z
 seq = 22
+
+[[placed]]
+id = "DT-STORY-0005"
+from = 9
+at = 2026-12-10T03:28:54Z
+seq = 1
+
+[[placed]]
+id = "DT-SECRETS-TASK-0416"
+from = 9
+at = 2026-12-10T15:59:38Z
+seq = 2
+
+[[placed]]
+id = "DT-ARKIV-TASK-0227"
+from = 9
+at = 2026-12-10T15:59:48Z
+seq = 3
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0598"
+from = 9
+at = 2026-12-10T17:43:42Z
+seq = 4
 
 [[ended]]
 number = 8
