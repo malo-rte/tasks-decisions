@@ -44,6 +44,17 @@ commits = ["b922daf63f55beab1c95cd084df68ccabdc79115", "29f681e732adfd76414a57fc
 at = 2026-12-11T09:33:57Z
 seq = 2401
 
+[[release_started]]
+key = "01M9J7FRY2BJ3JKBAM3B9QFTM1"
+member = "skills"
+main = "59bb122832b4463df4488a1785dddb766a09df49"
+approved = ["8be8d382e859203871d100fc14cacaa482fd078e", "47f84343141d6a789e82e2a41d8a780c3b30b5c5"]
+revert = []
+untasked = ["f474f2a2dfaa061cf73f200103d3fad623f790b9"]
+postponed = []
+removed = []
+at = 2026-12-11T09:38:28Z
+
 [[plan_decision]]
 proposal = "dt-office:01M9J7BA7M7M7TF7SHCS1BPWN1"
 number = 9
