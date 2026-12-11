@@ -178,6 +178,17 @@ postponed = []
 removed = []
 at = 2026-12-11T18:55:53Z
 
+[[release_started]]
+key = "01M9KB3F16JWACBR7H4XQQ9JAV"
+member = "dt-desktop"
+main = "a35adf07c06f9e0685c7f7b0e4c59d143309126d"
+approved = ["efe7e7dab362a759f42fd7a84a13b2580bcdb62a", "530d676242d94604387c46f54f61b9f17c94b625"]
+revert = []
+untasked = ["8f7b2214f6ff19b243ee227ff65009ccb4493765"]
+postponed = ["DT-DESKTOP-TASK-0393"]
+removed = []
+at = 2026-12-11T20:00:53Z
+
 [[release_closed]]
 key = "01M9J7FRY2BJ3JKBAM3B9QFTM1"
 outcome = "released"
