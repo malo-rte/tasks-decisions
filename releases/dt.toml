@@ -43,3 +43,11 @@ task = "DT-SECRETS-TASK-0415"
 commits = ["b922daf63f55beab1c95cd084df68ccabdc79115", "29f681e732adfd76414a57fc4fc675f766fb7da0"]
 at = 2026-12-11T09:33:57Z
 seq = 2401
+
+[[plan_decision]]
+proposal = "dt-office:01M9J7BA7M7M7TF7SHCS1BPWN1"
+number = 9
+outcome = "approved"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-11T09:38:26Z
+seq = 2402
