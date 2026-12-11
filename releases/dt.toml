@@ -55,6 +55,14 @@ postponed = []
 removed = []
 at = 2026-12-11T09:38:28Z
 
+[[release_closed]]
+key = "01M9J7FRY2BJ3JKBAM3B9QFTM1"
+outcome = "released"
+tag = "v0.35.0"
+tip = "60554569e5a031123d7a70120d1d4c696bdc5702"
+tell = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded", "dt-lab", "dt-config", "dt-net"]
+at = 2026-12-11T09:41:18Z
+
 [[plan_decision]]
 proposal = "dt-office:01M9J7BA7M7M7TF7SHCS1BPWN1"
 number = 9
