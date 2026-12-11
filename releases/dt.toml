@@ -1014,3 +1014,10 @@ owner = "dt-shared"
 crates = ["dt-civil", "dt-cli", "dt-clock", "dt-filetype", "dt-kdl", "dt-plugin", "dt-preview-data", "dt-secure", "dt-source", "dt-source-kinds", "dt-spawn", "dt-subst", "dt-timing", "dt-wayland", "dt-wire", "dt-words"]
 through = ["dt-arkiv", "dt-secrets", "dt-shared", "dt-workspace"]
 unreleased = ["dt-arkiv"]
+
+[[train]]
+event = "stopped"
+plan = 2402
+reason = "the developer made a new decision on the plan of the release"
+at = 2026-12-11T19:18:48Z
+seq = 2417
