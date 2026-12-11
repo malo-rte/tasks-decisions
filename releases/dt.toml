@@ -207,6 +207,11 @@ key = "01M9K7CE257R7KJKHHK1T77H9G"
 to = ["dt-arkiv", "dt-desktop", "dt-net"]
 at = 2026-12-11T19:05:06Z
 
+[[release_told]]
+key = "01M9K7CBXEK3X2GR55P1K8765C"
+to = ["dt-desktop"]
+at = 2026-12-11T19:18:16Z
+
 [[plan_decision]]
 proposal = "dt-office:01M9J7BA7M7M7TF7SHCS1BPWN1"
 number = 9
