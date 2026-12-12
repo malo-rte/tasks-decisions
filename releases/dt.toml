@@ -13,3 +13,11 @@ task = "DT-SECRETS-TASK-0429"
 to = 13
 at = 2026-12-12T18:00:44Z
 seq = 2423
+
+[[plan_decision]]
+proposal = "dt-office:01M9NPMGZ7HSJ1Y7DKZ6DYCTN3"
+number = 10
+outcome = "approved"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-12T18:02:18Z
+seq = 2424
