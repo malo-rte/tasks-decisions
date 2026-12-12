@@ -50,6 +50,17 @@ to = 13
 at = 2026-12-12T18:00:44Z
 seq = 2423
 
+[[release_started]]
+key = "01M9NPRTBXR99KD22Z97ZEXRGJ"
+member = "dt-office"
+main = "229cdd0603c71b9885f4b51971f83b298439d126"
+approved = ["9eceec301703fe7c239e0f58c3824c4aff005ec2", "cef488cc4728ef70a39c58a9b283ac2a2cfbe4a6", "4e027e068f6433f3c7fc013dd2c9ccc0b222be17", "9ddf4072caead2fba337938a1b10ffb9d942534a", "3d3432e507fbbf4145f58112a4ff94d6d231d7e5"]
+revert = []
+untasked = ["8dc103e231972b56222b3859f26858e749779169"]
+postponed = []
+removed = []
+at = 2026-12-12T18:03:16Z
+
 [[plan_decision]]
 proposal = "dt-office:01M9NPMGZ7HSJ1Y7DKZ6DYCTN3"
 number = 10
