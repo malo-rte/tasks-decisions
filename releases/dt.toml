@@ -129,6 +129,11 @@ tip = "2f248f76a7795303d859d242bf41f3762ebc9ce1"
 tell = ["dt-desktop"]
 at = 2026-12-12T18:35:21Z
 
+[[release_told]]
+key = "01M9NR2T1HFXTFTYXFNV81Q6CN"
+to = ["dt-desktop"]
+at = 2026-12-12T18:35:22Z
+
 [[plan_decision]]
 proposal = "dt-office:01M9NPMGZ7HSJ1Y7DKZ6DYCTN3"
 number = 10
