@@ -171,6 +171,14 @@ tip = "3395d1cd49828c19bbbf1a9019e00e8da9900a81"
 tell = ["dt-arkiv", "dt-desktop", "dt-net"]
 at = 2026-12-12T19:57:22Z
 
+[[release_closed]]
+key = "01M9P4KHEFYTC727EK2AB5ESGM"
+outcome = "released"
+tag = "v0.10.0"
+tip = "5e3ff0f387189a8bee38ee687f337235e20a891e"
+tell = ["dt-desktop"]
+at = 2026-12-12T22:07:37Z
+
 [[release_told]]
 key = "01M9NR2T1HFXTFTYXFNV81Q6CN"
 to = ["dt-desktop"]
