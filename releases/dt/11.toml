@@ -1,5 +1,4 @@
 number = 11
-stories = ["DT-STORY-0007"]
 tasks = ["DT-OFFICE-TASK-0106", "SKILLS-TASK-0274", "DT-WORKSPACE-TASK-0725", "SKILLS-TASK-0275"]
 
 [[placed]]

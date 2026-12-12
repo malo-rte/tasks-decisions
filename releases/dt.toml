@@ -138,11 +138,20 @@ by = "Mats Loman <mats.loman@rte.se>"
 at = 2026-12-12T18:26:05Z
 seq = 2438
 
+[[plan_decision]]
+proposal = "dt-office:01M9NPMGZ7HSJ1Y7DKZ6DYCTN3"
+number = 10
+outcome = "edited"
+reason = "Postpone the story DT-STORY-0007 to release 12 of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-12T18:26:24Z
+seq = 2440
+
 [plan_decision.plan]
 product = "dt"
 number = 10
 by = "dt-office"
-at = 2026-12-12T18:26:03Z
+at = 2026-12-12T18:26:23Z
 stories = []
 order = ["dt-office", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop"]
 critical_path = ["task:DT-SECRETS-TASK-0148", "task:DT-SECRETS-TASK-0150", "release:dt-secrets", "task:DT-ARKIV-TASK-0234", "release:dt-arkiv", "adoption:dt-desktop:dt-shared", "task:DT-DESKTOP-TASK-0396", "task:DT-DESKTOP-TASK-0393", "task:DT-DESKTOP-TASK-0391", "task:DT-DESKTOP-TASK-0392", "release:dt-desktop"]
@@ -162,6 +171,30 @@ member = "dt-desktop"
 [[plan_decision.plan.task]]
 id = "DT-DESKTOP-TASK-0393"
 member = "dt-desktop"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0561"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0563"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0622"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0720"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0721"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0724"
+member = "dt-workspace"
 
 [[plan_decision.plan.task]]
 id = "DT-SECRETS-TASK-0221"
@@ -316,6 +349,36 @@ kind = "task"
 [[plan_decision.plan.wait]]
 before = "task:DT-DESKTOP-TASK-0393"
 after = "release:dt-desktop"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0561"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0563"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0622"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0720"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0721"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0724"
+after = "release:dt-workspace"
 kind = "release"
 
 [[plan_decision.plan.wait]]
@@ -727,6 +790,36 @@ kind = "crate"
 before = "release:dt-workspace"
 after = "adoption:dt-desktop:dt-shared"
 kind = "crate"
+
+[[plan_decision.plan.outside]]
+task = "DT-WORKSPACE-TASK-0561"
+waits_for = "the developer runs the test of a dongle as a macvtap device on the host"
+why = "mark"
+
+[[plan_decision.plan.outside]]
+task = "DT-WORKSPACE-TASK-0563"
+waits_for = "the developer runs the test of a pasted and dropped image in kitty on the host"
+why = "mark"
+
+[[plan_decision.plan.outside]]
+task = "DT-WORKSPACE-TASK-0622"
+waits_for = "the developer postponed the measurement on 2026-12-05; later the developer installs v0.30.2 or later on the host, replaces the running workspaced with wsctl daemon ensure, and measures its CPU with top -H while nine members wait and nothing changes"
+why = "mark"
+
+[[plan_decision.plan.outside]]
+task = "DT-WORKSPACE-TASK-0720"
+waits_for = "the developer's run of the checklist on the Arch host, with dt-workspace v0.36.0 installed, in manual test round 3"
+why = "mark"
+
+[[plan_decision.plan.outside]]
+task = "DT-WORKSPACE-TASK-0721"
+waits_for = "the developer's run of the checklist on the Arch host, with dt-workspace v0.36.0 installed, in manual test round 3"
+why = "mark"
+
+[[plan_decision.plan.outside]]
+task = "DT-WORKSPACE-TASK-0724"
+waits_for = "the developer's run of the checklist on the Arch host, with dt-workspace v0.36.0 installed, in manual test round 3"
+why = "mark"
 
 [[plan_decision.plan.outside]]
 task = "DT-WORKSPACE-TASK-0431"
