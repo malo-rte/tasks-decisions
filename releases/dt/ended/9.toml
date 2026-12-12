@@ -115,12 +115,6 @@ commits = ["687242eff2b1447b2baa906e1b5a0754628f4960"]
 at = 2026-12-11T18:55:52Z
 seq = 2414
 
-[[postponed]]
-task = "DT-DESKTOP-TASK-0392"
-to = 10
-at = 2026-12-11T19:18:56Z
-seq = 2418
-
 [[release_started]]
 key = "01M9J7FRY2BJ3JKBAM3B9QFTM1"
 member = "skills"
