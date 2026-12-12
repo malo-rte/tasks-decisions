@@ -1,5 +1,5 @@
 number = 14
-stories = ["DT-STORY-0005", "DT-STORY-0006"]
+stories = ["DT-STORY-0005", "DT-STORY-0006", "DT-STORY-0007"]
 
 [[placed]]
 id = "DT-STORY-0008"
@@ -17,3 +17,9 @@ id = "DT-STORY-0006"
 from = 13
 at = 2026-12-12T22:42:00Z
 seq = 3
+
+[[placed]]
+id = "DT-STORY-0007"
+from = 13
+at = 2026-12-12T22:42:06Z
+seq = 4
