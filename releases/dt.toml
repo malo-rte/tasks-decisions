@@ -61,6 +61,13 @@ postponed = []
 removed = []
 at = 2026-12-12T18:03:16Z
 
+[[release_closed]]
+key = "01M9NPRTBXR99KD22Z97ZEXRGJ"
+outcome = "released"
+tag = "v0.6.0"
+tip = "aa101ce6753ec072ac9b13dea156b7eec018550f"
+at = 2026-12-12T18:04:28Z
+
 [[plan_decision]]
 proposal = "dt-office:01M9NPMGZ7HSJ1Y7DKZ6DYCTN3"
 number = 10
