@@ -770,3 +770,10 @@ member = "dt-desktop"
 owner = "dt-shared"
 crates = ["dt-civil", "dt-cli", "dt-clock", "dt-filetype", "dt-kdl", "dt-plugin", "dt-preview-data", "dt-secure", "dt-source", "dt-source-kinds", "dt-spawn", "dt-subst", "dt-timing", "dt-wayland", "dt-wire", "dt-words"]
 through = ["dt-arkiv", "dt-secrets", "dt-shared", "dt-workspace"]
+
+[[train]]
+event = "stopped"
+plan = 2424
+reason = "the developer made a new decision on the plan of the release"
+at = 2026-12-12T18:26:11Z
+seq = 2439
