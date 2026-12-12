@@ -56,6 +56,42 @@ to = 13
 at = 2026-12-12T18:00:44Z
 seq = 2423
 
+[[postponed]]
+task = "DT-WORKSPACE-TASK-0561"
+to = 11
+at = 2026-12-12T18:26:05Z
+seq = 2432
+
+[[postponed]]
+task = "DT-WORKSPACE-TASK-0563"
+to = 11
+at = 2026-12-12T18:26:05Z
+seq = 2433
+
+[[postponed]]
+task = "DT-WORKSPACE-TASK-0622"
+to = 11
+at = 2026-12-12T18:26:05Z
+seq = 2434
+
+[[postponed]]
+task = "DT-WORKSPACE-TASK-0720"
+to = 11
+at = 2026-12-12T18:26:05Z
+seq = 2435
+
+[[postponed]]
+task = "DT-WORKSPACE-TASK-0721"
+to = 11
+at = 2026-12-12T18:26:05Z
+seq = 2436
+
+[[postponed]]
+task = "DT-WORKSPACE-TASK-0724"
+to = 11
+at = 2026-12-12T18:26:05Z
+seq = 2437
+
 [[release_started]]
 key = "01M9NPRTBXR99KD22Z97ZEXRGJ"
 member = "dt-office"
@@ -81,3 +117,656 @@ outcome = "approved"
 by = "Mats Loman <mats.loman@rte.se>"
 at = 2026-12-12T18:02:18Z
 seq = 2424
+
+[[plan_decision]]
+proposal = "dt-office:01M9NPMGZ7HSJ1Y7DKZ6DYCTN3"
+number = 10
+outcome = "edited"
+reason = "Postpone the story DT-STORY-0007 and its 6 chosen tasks to release 11 of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-12T18:26:05Z
+seq = 2438
+
+[plan_decision.plan]
+product = "dt"
+number = 10
+by = "dt-office"
+at = 2026-12-12T18:26:03Z
+stories = []
+order = ["dt-office", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop"]
+critical_path = ["task:DT-SECRETS-TASK-0148", "task:DT-SECRETS-TASK-0150", "release:dt-secrets", "task:DT-ARKIV-TASK-0234", "release:dt-arkiv", "adoption:dt-desktop:dt-shared", "task:DT-DESKTOP-TASK-0396", "task:DT-DESKTOP-TASK-0393", "task:DT-DESKTOP-TASK-0391", "task:DT-DESKTOP-TASK-0392", "release:dt-desktop"]
+revert = []
+
+[plan_decision.plan.base]
+dt-arkiv = "1f82e182adc7265021762cdd9dee7f2511e32711"
+dt-desktop = "0b3ca6b2e9b67dcfd8e37dfba802b33c06cb1f02"
+dt-office = "ae2efe3441ecf3ca919a7b5ab7d3d96d1a7e35e2"
+dt-secrets = "9f143f3d37528359393fefbebc52f3d0cad4e98c"
+dt-workspace = "5d1456871f9ef545fc60a183a5d3aaded9c242a2"
+
+[[plan_decision.plan.task]]
+id = "DT-DESKTOP-TASK-0396"
+member = "dt-desktop"
+
+[[plan_decision.plan.task]]
+id = "DT-DESKTOP-TASK-0393"
+member = "dt-desktop"
+
+[[plan_decision.plan.task]]
+id = "DT-SECRETS-TASK-0221"
+member = "dt-secrets"
+
+[[plan_decision.plan.task]]
+id = "DT-SECRETS-TASK-0220"
+member = "dt-secrets"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0261"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0433"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0429"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0431"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0499"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
+id = "DT-ARKIV-TASK-0019"
+member = "dt-arkiv"
+
+[[plan_decision.plan.task]]
+id = "DT-DESKTOP-TASK-0013"
+member = "dt-desktop"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0621"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
+id = "DT-DESKTOP-TASK-0125"
+member = "dt-desktop"
+
+[[plan_decision.plan.task]]
+id = "DT-DESKTOP-TASK-0126"
+member = "dt-desktop"
+
+[[plan_decision.plan.task]]
+id = "DT-DESKTOP-TASK-0127"
+member = "dt-desktop"
+
+[[plan_decision.plan.task]]
+id = "DT-DESKTOP-TASK-0129"
+member = "dt-desktop"
+
+[[plan_decision.plan.task]]
+id = "DT-SECRETS-TASK-0125"
+member = "dt-secrets"
+
+[[plan_decision.plan.task]]
+id = "DT-SECRETS-TASK-0148"
+member = "dt-secrets"
+
+[[plan_decision.plan.task]]
+id = "DT-SECRETS-TASK-0144"
+member = "dt-secrets"
+
+[[plan_decision.plan.task]]
+id = "DT-SECRETS-TASK-0150"
+member = "dt-secrets"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0710"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
+id = "DT-SECRETS-TASK-0415"
+member = "dt-secrets"
+
+[[plan_decision.plan.task]]
+id = "DT-SECRETS-TASK-0416"
+member = "dt-secrets"
+
+[[plan_decision.plan.task]]
+id = "DT-SECRETS-TASK-0427"
+member = "dt-secrets"
+
+[[plan_decision.plan.task]]
+id = "DT-SECRETS-TASK-0381"
+member = "dt-secrets"
+
+[[plan_decision.plan.task]]
+id = "DT-ARKIV-TASK-0227"
+member = "dt-arkiv"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0664"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0598"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0716"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
+id = "DT-DESKTOP-TASK-0391"
+member = "dt-desktop"
+
+[[plan_decision.plan.task]]
+id = "DT-DESKTOP-TASK-0392"
+member = "dt-desktop"
+
+[[plan_decision.plan.task]]
+id = "DT-SECRETS-TASK-0426"
+member = "dt-secrets"
+
+[[plan_decision.plan.task]]
+id = "DT-SECRETS-TASK-0430"
+member = "dt-secrets"
+
+[[plan_decision.plan.task]]
+id = "DT-OFFICE-TASK-0105"
+member = "dt-office"
+
+[[plan_decision.plan.task]]
+id = "DT-ARKIV-TASK-0234"
+member = "dt-arkiv"
+
+[[plan_decision.plan.task]]
+id = "DT-ARKIV-TASK-0235"
+member = "dt-arkiv"
+
+[[plan_decision.plan.task]]
+id = "DT-OFFICE-TASK-0107"
+member = "dt-office"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-DESKTOP-TASK-0396"
+after = "release:dt-desktop"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-DESKTOP-TASK-0396"
+after = "task:DT-DESKTOP-TASK-0393"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-DESKTOP-TASK-0393"
+after = "release:dt-desktop"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-SECRETS-TASK-0221"
+after = "release:dt-secrets"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-SECRETS-TASK-0220"
+after = "release:dt-secrets"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0261"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0433"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0429"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0429"
+after = "task:DT-WORKSPACE-TASK-0431"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0431"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0431"
+after = "task:DT-WORKSPACE-TASK-0499"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0499"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-ARKIV-TASK-0019"
+after = "release:dt-arkiv"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-DESKTOP-TASK-0013"
+after = "release:dt-desktop"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0621"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-DESKTOP-TASK-0125"
+after = "release:dt-desktop"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-DESKTOP-TASK-0125"
+after = "task:DT-DESKTOP-TASK-0126"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-DESKTOP-TASK-0126"
+after = "release:dt-desktop"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-DESKTOP-TASK-0126"
+after = "task:DT-DESKTOP-TASK-0127"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-DESKTOP-TASK-0127"
+after = "release:dt-desktop"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-DESKTOP-TASK-0125"
+after = "task:DT-DESKTOP-TASK-0129"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-DESKTOP-TASK-0126"
+after = "task:DT-DESKTOP-TASK-0129"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-DESKTOP-TASK-0129"
+after = "release:dt-desktop"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-SECRETS-TASK-0125"
+after = "release:dt-secrets"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-SECRETS-TASK-0148"
+after = "release:dt-secrets"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-SECRETS-TASK-0144"
+after = "release:dt-secrets"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-SECRETS-TASK-0148"
+after = "task:DT-SECRETS-TASK-0150"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-SECRETS-TASK-0150"
+after = "release:dt-secrets"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0710"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-SECRETS-TASK-0415"
+after = "release:dt-secrets"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-SECRETS-TASK-0415"
+after = "task:DT-SECRETS-TASK-0416"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-SECRETS-TASK-0416"
+after = "release:dt-secrets"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-SECRETS-TASK-0427"
+after = "release:dt-secrets"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-SECRETS-TASK-0427"
+after = "task:DT-SECRETS-TASK-0381"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-SECRETS-TASK-0381"
+after = "release:dt-secrets"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-SECRETS-TASK-0381"
+after = "task:DT-ARKIV-TASK-0227"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "release:dt-secrets"
+after = "release:dt-arkiv"
+kind = "work"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-ARKIV-TASK-0227"
+after = "release:dt-arkiv"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0664"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0664"
+after = "task:DT-WORKSPACE-TASK-0598"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0598"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0716"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-DESKTOP-TASK-0393"
+after = "task:DT-DESKTOP-TASK-0391"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-DESKTOP-TASK-0391"
+after = "release:dt-desktop"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-DESKTOP-TASK-0391"
+after = "task:DT-DESKTOP-TASK-0392"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-DESKTOP-TASK-0392"
+after = "release:dt-desktop"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-SECRETS-TASK-0426"
+after = "release:dt-secrets"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-SECRETS-TASK-0430"
+after = "release:dt-secrets"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-OFFICE-TASK-0105"
+after = "release:dt-office"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-ARKIV-TASK-0234"
+after = "release:dt-arkiv"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-ARKIV-TASK-0235"
+after = "release:dt-arkiv"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-OFFICE-TASK-0107"
+after = "release:dt-office"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "release:dt-workspace"
+after = "release:dt-desktop"
+kind = "dependency"
+
+[[plan_decision.plan.wait]]
+before = "release:dt-secrets"
+after = "release:dt-desktop"
+kind = "dependency"
+
+[[plan_decision.plan.wait]]
+before = "release:dt-arkiv"
+after = "release:dt-desktop"
+kind = "dependency"
+
+[[plan_decision.plan.wait]]
+before = "release:dt-secrets"
+after = "adoption:dt-arkiv:dt-secrets"
+kind = "adoption"
+
+[[plan_decision.plan.wait]]
+before = "adoption:dt-arkiv:dt-secrets"
+after = "release:dt-arkiv"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "release:dt-secrets"
+after = "task:DT-ARKIV-TASK-0234"
+kind = "adoption"
+
+[[plan_decision.plan.wait]]
+before = "release:dt-workspace"
+after = "adoption:dt-desktop:dt-workspace"
+kind = "adoption"
+
+[[plan_decision.plan.wait]]
+before = "adoption:dt-desktop:dt-workspace"
+after = "release:dt-desktop"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "release:dt-workspace"
+after = "task:DT-DESKTOP-TASK-0392"
+kind = "adoption"
+
+[[plan_decision.plan.wait]]
+before = "release:dt-secrets"
+after = "adoption:dt-desktop:dt-secrets"
+kind = "adoption"
+
+[[plan_decision.plan.wait]]
+before = "adoption:dt-desktop:dt-secrets"
+after = "release:dt-desktop"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "release:dt-secrets"
+after = "task:DT-DESKTOP-TASK-0393"
+kind = "adoption"
+
+[[plan_decision.plan.wait]]
+before = "release:dt-arkiv"
+after = "adoption:dt-desktop:dt-arkiv"
+kind = "adoption"
+
+[[plan_decision.plan.wait]]
+before = "adoption:dt-desktop:dt-arkiv"
+after = "release:dt-desktop"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "release:dt-arkiv"
+after = "task:DT-DESKTOP-TASK-0396"
+kind = "adoption"
+
+[[plan_decision.plan.wait]]
+before = "adoption:dt-desktop:dt-shared"
+after = "release:dt-desktop"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "adoption:dt-desktop:dt-shared"
+after = "task:DT-DESKTOP-TASK-0396"
+kind = "adoption"
+
+[[plan_decision.plan.wait]]
+before = "adoption:dt-desktop:dt-shared"
+after = "task:DT-DESKTOP-TASK-0393"
+kind = "adoption"
+
+[[plan_decision.plan.wait]]
+before = "adoption:dt-desktop:dt-shared"
+after = "task:DT-DESKTOP-TASK-0013"
+kind = "adoption"
+
+[[plan_decision.plan.wait]]
+before = "adoption:dt-desktop:dt-shared"
+after = "task:DT-DESKTOP-TASK-0125"
+kind = "adoption"
+
+[[plan_decision.plan.wait]]
+before = "adoption:dt-desktop:dt-shared"
+after = "task:DT-DESKTOP-TASK-0126"
+kind = "adoption"
+
+[[plan_decision.plan.wait]]
+before = "adoption:dt-desktop:dt-shared"
+after = "task:DT-DESKTOP-TASK-0127"
+kind = "adoption"
+
+[[plan_decision.plan.wait]]
+before = "adoption:dt-desktop:dt-shared"
+after = "task:DT-DESKTOP-TASK-0129"
+kind = "adoption"
+
+[[plan_decision.plan.wait]]
+before = "adoption:dt-desktop:dt-shared"
+after = "task:DT-DESKTOP-TASK-0392"
+kind = "adoption"
+
+[[plan_decision.plan.wait]]
+before = "release:dt-arkiv"
+after = "adoption:dt-desktop:dt-workspace"
+kind = "crate"
+
+[[plan_decision.plan.wait]]
+before = "release:dt-secrets"
+after = "adoption:dt-desktop:dt-workspace"
+kind = "crate"
+
+[[plan_decision.plan.wait]]
+before = "release:dt-arkiv"
+after = "adoption:dt-desktop:dt-secrets"
+kind = "crate"
+
+[[plan_decision.plan.wait]]
+before = "release:dt-workspace"
+after = "adoption:dt-desktop:dt-secrets"
+kind = "crate"
+
+[[plan_decision.plan.wait]]
+before = "release:dt-secrets"
+after = "adoption:dt-desktop:dt-arkiv"
+kind = "crate"
+
+[[plan_decision.plan.wait]]
+before = "release:dt-workspace"
+after = "adoption:dt-desktop:dt-arkiv"
+kind = "crate"
+
+[[plan_decision.plan.wait]]
+before = "release:dt-arkiv"
+after = "adoption:dt-desktop:dt-shared"
+kind = "crate"
+
+[[plan_decision.plan.wait]]
+before = "release:dt-secrets"
+after = "adoption:dt-desktop:dt-shared"
+kind = "crate"
+
+[[plan_decision.plan.wait]]
+before = "release:dt-workspace"
+after = "adoption:dt-desktop:dt-shared"
+kind = "crate"
+
+[[plan_decision.plan.outside]]
+task = "DT-WORKSPACE-TASK-0431"
+waits_for = "The developer's test on the host with two YubiKeys 1050:0407 and a grant of one port, from a build of next at dbe5aea or later: the session container lists the nodes of the key at that port alone, its new nodes after it is put back at the same port without a restart, and no node of the key at the other port. The mutation check passed at e9a6dc1, and the steps are in the session's message of 2026-11-23"
+why = "mark"
+
+[[plan_decision.plan.outside]]
+task = "DT-SECRETS-TASK-0381"
+waits_for = "DT-SHARED-TASK-0532"
+why = "outside-scope"
+project = "dt-shared"
+
+[[plan_decision.plan.adoption]]
+member = "dt-arkiv"
+dependency = "dt-secrets"
+
+[[plan_decision.plan.adoption]]
+member = "dt-desktop"
+dependency = "dt-workspace"
+
+[[plan_decision.plan.adoption]]
+member = "dt-desktop"
+dependency = "dt-secrets"
+
+[[plan_decision.plan.adoption]]
+member = "dt-desktop"
+dependency = "dt-arkiv"
+
+[[plan_decision.plan.adoption]]
+member = "dt-office"
+dependency = "skills"
+tag = "v0.35.0"
+
+[[plan_decision.plan.adoption]]
+member = "dt-arkiv"
+dependency = "skills"
+tag = "v0.35.0"
+
+[[plan_decision.plan.adoption]]
+member = "dt-desktop"
+dependency = "dt-shared"
+tag = "v0.25.0"
+
+[[plan_decision.plan.shared_crate]]
+member = "dt-arkiv"
+owner = "dt-shared"
+crates = ["dt-kdl", "dt-secure", "dt-timing", "dt-wire"]
+through = ["dt-secrets", "dt-shared"]
+
+[[plan_decision.plan.shared_crate]]
+member = "dt-desktop"
+owner = "dt-shared"
+crates = ["dt-civil", "dt-cli", "dt-clock", "dt-filetype", "dt-kdl", "dt-plugin", "dt-preview-data", "dt-secure", "dt-source", "dt-source-kinds", "dt-spawn", "dt-subst", "dt-timing", "dt-wayland", "dt-wire", "dt-words"]
+through = ["dt-arkiv", "dt-secrets", "dt-shared", "dt-workspace"]
