@@ -1,5 +1,5 @@
 number = 13
-stories = ["DT-STORY-0006", "DT-STORY-0007"]
+stories = ["DT-STORY-0007"]
 
 [[placed]]
 id = "DT-STORY-0006"
