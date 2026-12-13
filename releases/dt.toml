@@ -20,6 +20,17 @@ commits = ["a02100c5c7c0122db5258df870f4f7fe564cd628"]
 at = 2026-12-13T02:11:12Z
 seq = 2451
 
+[[release_started]]
+key = "01M9PJPEP9V7G8ZV75GYFRTKY6"
+member = "dt-config"
+main = "0670294bc72cc11811eca81c94102210a1cebc7c"
+approved = ["a02100c5c7c0122db5258df870f4f7fe564cd628", "fe00ef46444364fae96fc11e4631caf3f6a4c0c5"]
+revert = []
+untasked = ["83d2401d0e0b5d2058a3f9bfa724cfc59b780aa1"]
+postponed = []
+removed = ["DT-CONFIG-TASK-0026"]
+at = 2026-12-13T02:11:19Z
+
 [[plan_decision]]
 proposal = "dt-office:01M9P7AAZAKMSS36Q81TGEKM5B"
 number = 11
