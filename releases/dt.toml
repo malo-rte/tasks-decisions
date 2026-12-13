@@ -289,6 +289,17 @@ postponed = ["SKILLS-TASK-0276"]
 removed = []
 at = 2026-12-13T11:56:04Z
 
+[[release_started]]
+key = "01M9RDBYA2S6PNX9P3TG32FD8T"
+member = "dt-shared"
+main = "cff694f4346986f565f740f6dbe5d9b711937952"
+approved = ["ffe5f459360a4293b5f823751cafd0b42e07012b", "bf3b690cd621a2b570b56f036a1459958a552818", "da804f106b960acaa9cba731f783964a40901a6f", "ab26109d37a27f7767b4644e1b04de6a0943c3a5"]
+revert = []
+untasked = ["bdea9b5bd9c5442d7bd8aba8c64c808b6b0f1c5e"]
+postponed = []
+removed = []
+at = 2026-12-13T19:16:40Z
+
 [[release_closed]]
 key = "01M9QM55W1BSG1ZBVXHVNMJVN0"
 outcome = "released"
