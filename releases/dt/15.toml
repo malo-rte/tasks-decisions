@@ -1,8 +1,24 @@
 number = 15
 stories = ["DT-STORY-0008"]
+tasks = ["SKILLS-TASK-0288", "DT-DESKTOP-TASK-0403", "DT-SECRETS-TASK-0442"]
 
 [[placed]]
 id = "DT-STORY-0008"
 from = 14
 at = 2026-12-12T22:41:42Z
 seq = 1
+
+[[placed]]
+id = "SKILLS-TASK-0288"
+at = 2026-12-13T03:13:15Z
+seq = 2
+
+[[placed]]
+id = "DT-DESKTOP-TASK-0403"
+at = 2026-12-13T03:13:15Z
+seq = 3
+
+[[placed]]
+id = "DT-SECRETS-TASK-0442"
+at = 2026-12-13T03:13:15Z
+seq = 4
