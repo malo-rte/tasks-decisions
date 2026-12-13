@@ -1,5 +1,5 @@
 number = 12
-tasks = ["SKILLS-TASK-0282", "SKILLS-TASK-0283", "SKILLS-TASK-0284"]
+tasks = ["SKILLS-TASK-0282", "SKILLS-TASK-0283", "SKILLS-TASK-0284", "DT-SECRETS-TASK-0437"]
 
 [[placed]]
 id = "DT-WORKSPACE-TASK-0727"
@@ -26,3 +26,8 @@ seq = 4
 id = "SKILLS-TASK-0284"
 at = 2026-12-13T00:12:30Z
 seq = 5
+
+[[placed]]
+id = "DT-SECRETS-TASK-0437"
+at = 2026-12-13T00:29:02Z
+seq = 6
