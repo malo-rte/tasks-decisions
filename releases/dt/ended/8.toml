@@ -319,11 +319,6 @@ to = 9
 at = 2026-12-10T01:41:01Z
 seq = 2327
 
-[[removed]]
-task = "DT-CONFIG-TASK-0026"
-at = 2026-12-10T16:04:27Z
-seq = 2368
-
 [[release_started]]
 key = "01M9DVN2JPG66JXMFAP6SCF8BE"
 member = "dt-shared"

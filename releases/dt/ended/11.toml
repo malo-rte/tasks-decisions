@@ -1,0 +1,85 @@
+number = 11
+tasks = []
+
+[[approved]]
+task = "DT-CONFIG-TASK-0031"
+commits = ["fe00ef46444364fae96fc11e4631caf3f6a4c0c5"]
+at = 2026-12-13T01:42:54Z
+seq = 2449
+
+[[approved]]
+task = "DT-OFFICE-TASK-0110"
+commits = ["3527f68df7caaf66711e3336127e3ac5853ea392"]
+at = 2026-12-13T02:11:11Z
+seq = 2450
+
+[[approved]]
+task = "DT-CONFIG-TASK-0030"
+commits = ["a02100c5c7c0122db5258df870f4f7fe564cd628"]
+at = 2026-12-13T02:11:12Z
+seq = 2451
+
+[[release_started]]
+key = "01M9PJPEP9V7G8ZV75GYFRTKY6"
+member = "dt-config"
+main = "0670294bc72cc11811eca81c94102210a1cebc7c"
+approved = ["a02100c5c7c0122db5258df870f4f7fe564cd628", "fe00ef46444364fae96fc11e4631caf3f6a4c0c5"]
+revert = []
+untasked = ["83d2401d0e0b5d2058a3f9bfa724cfc59b780aa1"]
+postponed = []
+removed = ["DT-CONFIG-TASK-0026"]
+at = 2026-12-13T02:11:19Z
+
+[[release_closed]]
+key = "01M9PJPEP9V7G8ZV75GYFRTKY6"
+outcome = "released"
+tag = "v0.4.0"
+tip = "2f0a3e80242f3334766de2b71702a2abf39ecf3f"
+at = 2026-12-13T02:16:56Z
+
+[[plan_decision]]
+proposal = "dt-office:01M9P7AAZAKMSS36Q81TGEKM5B"
+number = 11
+outcome = "approved"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-12T22:52:45Z
+seq = 2448
+
+[[placed]]
+id = "SKILLS-TASK-0282"
+at = 2026-12-13T00:12:30Z
+seq = 3
+
+[[placed]]
+id = "SKILLS-TASK-0283"
+at = 2026-12-13T00:12:30Z
+seq = 4
+
+[[placed]]
+id = "SKILLS-TASK-0284"
+at = 2026-12-13T00:12:30Z
+seq = 5
+
+[[placed]]
+id = "DT-SECRETS-TASK-0437"
+at = 2026-12-13T00:29:02Z
+seq = 6
+
+[[placed]]
+id = "DT-SECRETS-TASK-0438"
+at = 2026-12-13T01:29:16Z
+seq = 7
+
+[[placed]]
+id = "DT-SECRETS-TASK-0439"
+at = 2026-12-13T01:29:16Z
+seq = 8
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0739"
+at = 2026-12-13T02:13:42Z
+seq = 9
+
+[[ended]]
+number = 11
+at = 2026-12-13T02:16:56Z
