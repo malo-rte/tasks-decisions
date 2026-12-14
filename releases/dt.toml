@@ -406,6 +406,17 @@ postponed = []
 removed = []
 at = 2026-12-13T20:33:40Z
 
+[[release_started]]
+key = "01M9S19BRQ0GTX833R6R54PPG8"
+member = "dt-config"
+main = "2f0a3e80242f3334766de2b71702a2abf39ecf3f"
+approved = ["ae219b7af02c66af2751343a88c0de7332020d07", "c8ebca174538c348e8b814e895d22b10a09aaa1e", "781d25e935363e1aed6b3f131ed52270e1e03736"]
+revert = []
+untasked = ["6dab18bb3c8b8775e89a174b0a5651909b721d59"]
+postponed = []
+removed = []
+at = 2026-12-14T01:04:47Z
+
 [[release_closed]]
 key = "01M9QM55W1BSG1ZBVXHVNMJVN0"
 outcome = "released"
