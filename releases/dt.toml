@@ -182,6 +182,12 @@ commits = ["4417696edbb940f705848733182dd397b76b6da6"]
 at = 2026-12-14T16:39:32Z
 seq = 2560
 
+[[postponed]]
+task = "DT-DESKTOP-TASK-0400"
+to = 14
+at = 2026-12-14T17:27:12Z
+seq = 2561
+
 [[release_started]]
 key = "01M9SA72EXJQZKCJ9AE8BPB6ZS"
 member = "skills"
@@ -355,25 +361,34 @@ by = "Mats Loman <mats.loman@rte.se>"
 at = 2026-12-14T08:47:42Z
 seq = 2549
 
+[[plan_decision]]
+proposal = "dt-office:01M9SA07YSKQ14H6480MVGAV1S"
+number = 13
+outcome = "edited"
+reason = "Postpone DT-DESKTOP-TASK-0400 to a future release of dt."
+keeps_train = true
+by = "dt-office"
+at = 2026-12-14T17:27:12Z
+seq = 2562
+
 [plan_decision.plan]
 product = "dt"
 number = 13
 by = "dt-office"
-at = 2026-12-14T08:47:42Z
+at = 2026-12-14T17:27:05Z
 stories = []
 order = ["skills", "dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-net"]
 cycle = ["skills", "dt-shared", "dt-workspace"]
 critical_path = ["task:DT-WORKSPACE-TASK-0429", "task:DT-WORKSPACE-TASK-0431", "task:DT-WORKSPACE-TASK-0499"]
-revert = []
 
 [plan_decision.plan.base]
-dt-arkiv = "26e2c31a7ca5a0118418fcbf2f145ba5f0c52a24"
+dt-arkiv = "bcf6109d72f98fae07a0c52c93fe836744585120"
 dt-desktop = "8cb82bee1254bbcceaef1b0364387325263aa29a"
-dt-net = "bfd00f044eff8cff7da4fd151faeb26cbbb4bf91"
+dt-net = "d43f86da258d98aa4ff91ed764cdd89fe0c76519"
 dt-office = "4fbe8a23cd9d38c02945b694bd5709cf4e58f5ea"
-dt-secrets = "643ef54bd91dab6eb44c38e0c358764bc7b8a6d7"
-dt-shared = "e22fb72f98f50e9190a94a7c8bea9ae27895df4a"
-dt-workspace = "0cdf34b7b159c4ae03dbabef3a4995701c468ef5"
+dt-secrets = "983087a4102d623371729c3e5fdf0f32b9a02ce8"
+dt-shared = "2d36562a71e9feb7a1922fffc5329d58cb86fab2"
+dt-workspace = "2996ad2bf92a95f8460e78f43e04f598c6684d9d"
 skills = "6167015945b2569c0d92703f9d36930b9011c3d6"
 
 [[plan_decision.plan.task]]
@@ -495,10 +510,6 @@ member = "skills"
 [[plan_decision.plan.task]]
 id = "DT-WORKSPACE-TASK-0727"
 member = "dt-workspace"
-
-[[plan_decision.plan.task]]
-id = "DT-DESKTOP-TASK-0400"
-member = "dt-desktop"
 
 [[plan_decision.plan.task]]
 id = "DT-OFFICE-TASK-0116"
@@ -830,11 +841,6 @@ kind = "release"
 [[plan_decision.plan.wait]]
 before = "task:DT-WORKSPACE-TASK-0727"
 after = "release:dt-workspace"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-DESKTOP-TASK-0400"
-after = "release:dt-desktop"
 kind = "release"
 
 [[plan_decision.plan.wait]]
@@ -1436,6 +1442,34 @@ kind = "crate"
 before = "release:dt-workspace"
 after = "adoption:dt-desktop:dt-arkiv"
 kind = "crate"
+
+[[plan_decision.plan.revert]]
+member = "dt-desktop"
+commit = "8cb82bee1254bbcceaef1b0364387325263aa29a"
+task = "DT-DESKTOP-TASK-0400"
+conflict = []
+pack_files = []
+
+[[plan_decision.plan.revert]]
+member = "dt-desktop"
+commit = "4cab95c8eb42428aee9c965127b5158dd1eeeeb5"
+task = "DT-DESKTOP-TASK-0400"
+conflict = []
+pack_files = []
+
+[[plan_decision.plan.revert]]
+member = "dt-desktop"
+commit = "00b78156f8f862b0c5512706fb0fffe6efb6c528"
+task = "DT-DESKTOP-TASK-0400"
+conflict = []
+pack_files = []
+
+[[plan_decision.plan.revert]]
+member = "dt-desktop"
+commit = "95273029e6e59bab9b77bf39ec6e87f9fb8e8b9d"
+task = "DT-DESKTOP-TASK-0400"
+conflict = []
+pack_files = []
 
 [[plan_decision.plan.outside]]
 task = "DT-WORKSPACE-TASK-0431"
