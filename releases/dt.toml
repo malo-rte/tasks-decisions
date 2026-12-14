@@ -69,6 +69,11 @@ tip = "37b4db9ce75f65204491d73d36aa3e549bb69792"
 tell = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded", "dt-lab", "dt-config", "dt-net"]
 at = 2026-12-14T03:52:57Z
 
+[[release_told]]
+key = "01M9SA72EXJQZKCJ9AE8BPB6ZS"
+to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded", "dt-lab", "dt-config", "dt-net"]
+at = 2026-12-14T03:52:57Z
+
 [[plan_decision]]
 proposal = "dt-office:01M9SA07YSKQ14H6480MVGAV1S"
 number = 13
