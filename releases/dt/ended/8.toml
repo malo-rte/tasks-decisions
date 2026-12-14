@@ -313,12 +313,6 @@ commits = ["a3a0802b1df0f4acb8692f37b5d1cd1b4190176e"]
 at = 2026-12-10T20:17:44Z
 seq = 2394
 
-[[postponed]]
-task = "DT-SECRETS-TASK-0048"
-to = 9
-at = 2026-12-10T01:41:01Z
-seq = 2327
-
 [[release_started]]
 key = "01M9DVN2JPG66JXMFAP6SCF8BE"
 member = "dt-shared"
