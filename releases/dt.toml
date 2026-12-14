@@ -202,6 +202,17 @@ postponed = []
 removed = []
 at = 2026-12-14T11:11:28Z
 
+[[release_started]]
+key = "01M9T87JJ65KXNDF1A3PKWZ7A1"
+member = "dt-net"
+main = "62f32e2f9bdb287d91eecb354e9be4c1b6ffef52"
+approved = ["bfd00f044eff8cff7da4fd151faeb26cbbb4bf91", "eb020c05e2f04243c254d50cf0a0e566e3cf95a8", "8816aa883f3f4e94bb0acb236c33e8400680a2a4", "b4a384f60f617d48b105a6295913c62ce7974fe7"]
+revert = []
+untasked = ["f6a17282072547981a70bdc91c0119c60db05972"]
+postponed = []
+removed = []
+at = 2026-12-14T12:25:23Z
+
 [[release_closed]]
 key = "01M9SA72EXJQZKCJ9AE8BPB6ZS"
 outcome = "released"
