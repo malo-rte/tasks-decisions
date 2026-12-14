@@ -1,6 +1,6 @@
 number = 16
 stories = ["DT-STORY-0005", "DT-STORY-0006"]
-tasks = ["DT-SECRETS-TASK-0446", "DT-SECRETS-TASK-0447", "DT-SECRETS-TASK-0448", "DT-SECRETS-TASK-0449", "DT-SECRETS-TASK-0403", "DT-SECRETS-TASK-0402"]
+tasks = ["DT-SECRETS-TASK-0446", "DT-SECRETS-TASK-0447", "DT-SECRETS-TASK-0448", "DT-SECRETS-TASK-0449", "DT-SECRETS-TASK-0403", "DT-SECRETS-TASK-0402", "DT-INSTALL-TASK-0003", "DT-INSTALL-TASK-0004", "DT-INSTALL-TASK-0005", "DT-INSTALL-TASK-0006", "DT-INSTALL-TASK-0007", "DT-INSTALL-TASK-0008", "DT-INSTALL-TASK-0009"]
 
 [[placed]]
 id = "DT-SECRETS-TASK-0446"
@@ -54,3 +54,45 @@ from = 14
 by = "dt-office"
 at = 2026-12-14T22:30:10Z
 seq = 9
+
+[[placed]]
+id = "DT-INSTALL-TASK-0003"
+by = "dt-office"
+at = 2026-12-14T22:40:12Z
+seq = 10
+
+[[placed]]
+id = "DT-INSTALL-TASK-0004"
+by = "dt-office"
+at = 2026-12-14T22:40:12Z
+seq = 11
+
+[[placed]]
+id = "DT-INSTALL-TASK-0005"
+by = "dt-office"
+at = 2026-12-14T22:40:12Z
+seq = 12
+
+[[placed]]
+id = "DT-INSTALL-TASK-0006"
+by = "dt-office"
+at = 2026-12-14T22:40:12Z
+seq = 13
+
+[[placed]]
+id = "DT-INSTALL-TASK-0007"
+by = "dt-office"
+at = 2026-12-14T22:40:12Z
+seq = 14
+
+[[placed]]
+id = "DT-INSTALL-TASK-0008"
+by = "dt-office"
+at = 2026-12-14T22:40:12Z
+seq = 15
+
+[[placed]]
+id = "DT-INSTALL-TASK-0009"
+by = "dt-office"
+at = 2026-12-14T22:40:12Z
+seq = 16
