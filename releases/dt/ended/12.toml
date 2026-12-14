@@ -716,6 +716,44 @@ id = "DT-SECRETS-TASK-0453"
 at = 2026-12-14T01:57:31Z
 seq = 19
 
+[[placed]]
+id = "DT-STORY-0008"
+at = 2026-12-12T22:06:59Z
+seq = 1
+
+[[placed]]
+id = "DT-STORY-0005"
+from = 13
+at = 2026-12-12T22:41:52Z
+seq = 2
+
+[[placed]]
+id = "DT-STORY-0006"
+from = 13
+at = 2026-12-12T22:42:00Z
+seq = 3
+
+[[placed]]
+id = "DT-STORY-0007"
+from = 13
+at = 2026-12-12T22:42:06Z
+seq = 4
+
+[[placed]]
+id = "SKILLS-TASK-0291"
+at = 2026-12-13T11:56:07Z
+seq = 5
+
+[[placed]]
+id = "SKILLS-TASK-0292"
+at = 2026-12-13T11:56:07Z
+seq = 6
+
+[[placed]]
+id = "SKILLS-TASK-0293"
+at = 2026-12-13T11:56:07Z
+seq = 7
+
 [[ended]]
 number = 12
 at = 2026-12-14T01:59:18Z
