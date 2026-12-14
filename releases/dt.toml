@@ -3,6 +3,12 @@ tasks = ["DT-EMBEDDED-TASK-0001", "DT-EMBEDDED-TASK-0003", "DT-EMBEDDED-TASK-000
 stories = ["DT-STORY-0007"]
 scope = ["dt-office", "skills", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-config", "dt-net", "dt-install"]
 
+[[approved]]
+task = "DT-OFFICE-TASK-0122"
+commits = ["e92285801998c9cf0835e31da9ec7886065899fb"]
+at = 2026-12-14T22:49:56Z
+seq = 2592
+
 [[postponed]]
 task = "DT-SECRETS-TASK-0041"
 to = 16
