@@ -80,6 +80,29 @@ id = "DT-WORKSPACE-TASK-0739"
 at = 2026-12-13T02:13:42Z
 seq = 9
 
+[[placed]]
+id = "DT-STORY-0006"
+at = 2026-12-10T16:05:18Z
+seq = 1
+
+[[placed]]
+id = "DT-STORY-0005"
+from = 10
+at = 2026-12-12T18:00:44Z
+seq = 2
+
+[[placed]]
+id = "DT-STORY-0007"
+from = 12
+at = 2026-12-12T18:26:30Z
+seq = 3
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0727"
+from = 12
+at = 2026-12-12T22:42:13Z
+seq = 4
+
 [[ended]]
 number = 11
 at = 2026-12-13T02:16:56Z
