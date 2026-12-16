@@ -5149,3 +5149,11 @@ event = "started"
 plan = 2689
 at = 2026-12-16T18:29:21Z
 seq = 2690
+
+[[train]]
+event = "stopped"
+plan = 2689
+member = "dt-embedded"
+reason = "the release of dt-embedded failed; its member reported that the release failed: Step 6, the release commit: release-commit-check refused the version bump 0.0.0 -> 0.1.0, because bump-version also changed the manual DT-EMBEDDED-MAN-0001 (:doc-version: 0.1 -> 0.1.0, line 4) and its entry in docs/_index.yaml (version '0.1', line 178). The release skill requires a user manual to carry the product version, and the manual has 0.1, not 0.0.0. The fix is a commit on next that sets the manual's :doc-version: and its index entry to 0.0.0, for the developer to review before sending the request again. Nothing was committed or pushed: next is at 2a29314, as on origin."
+at = 2026-12-16T20:25:19Z
+seq = 2790
