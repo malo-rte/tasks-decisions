@@ -434,6 +434,16 @@ postponed = ["DT-NET-TASK-0004", "DT-NET-TASK-0005"]
 removed = []
 at = 2026-12-16T08:35:30Z
 
+[[release_started]]
+key = "01M9Z1D4PMFYJ1E8JG4HCX3D7A"
+member = "dt-install"
+main = "0bcd4e6885e70458b8033b1eb42843ec8477a6a9"
+approved = ["5a101e6f41500ac9877b283b32c84a18821d4b31", "58ce8ad1f534fcbc7868648c88b72cb61bd5d71e"]
+revert = []
+postponed = []
+removed = []
+at = 2026-12-16T09:02:18Z
+
 [[release_closed]]
 key = "01M9YC5W2XJS1ZXE6E6Y1FX7P7"
 outcome = "released"
