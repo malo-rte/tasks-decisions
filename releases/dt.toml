@@ -2635,3 +2635,10 @@ event = "started"
 plan = 2663
 at = 2026-12-16T10:09:46Z
 seq = 2670
+
+[[train]]
+event = "second-release"
+plan = 2663
+member = "dt-shared"
+at = 2026-12-16T11:06:29Z
+seq = 2671
