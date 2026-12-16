@@ -1,5 +1,5 @@
 number = 14
-tasks = ["DT-EMBEDDED-TASK-0001", "DT-EMBEDDED-TASK-0003", "DT-EMBEDDED-TASK-0004", "DT-EMBEDDED-TASK-0005", "DT-EMBEDDED-TASK-0006", "DT-EMBEDDED-TASK-0007", "DT-EMBEDDED-TASK-0040", "DT-EMBEDDED-TASK-0008", "DT-EMBEDDED-TASK-0009", "DT-EMBEDDED-TASK-0010", "DT-EMBEDDED-TASK-0012", "DT-EMBEDDED-TASK-0013", "DT-EMBEDDED-TASK-0014", "DT-EMBEDDED-TASK-0015", "DT-EMBEDDED-TASK-0016", "DT-EMBEDDED-TASK-0017", "DT-EMBEDDED-TASK-0002", "DT-EMBEDDED-TASK-0018", "DT-EMBEDDED-TASK-0019", "DT-EMBEDDED-TASK-0020", "DT-EMBEDDED-TASK-0021", "DT-EMBEDDED-TASK-0022", "DT-EMBEDDED-TASK-0023", "DT-EMBEDDED-TASK-0024", "DT-EMBEDDED-TASK-0025", "DT-EMBEDDED-TASK-0026", "DT-EMBEDDED-TASK-0027", "DT-EMBEDDED-TASK-0038", "DT-EMBEDDED-TASK-0041", "DT-EMBEDDED-TASK-0011", "DT-EMBEDDED-TASK-0043", "DT-EMBEDDED-TASK-0044", "DT-EMBEDDED-TASK-0049", "DT-EMBEDDED-TASK-0045", "DT-EMBEDDED-TASK-0046", "DT-EMBEDDED-TASK-0047", "DT-EMBEDDED-TASK-0050", "DT-EMBEDDED-TASK-0051", "DT-EMBEDDED-TASK-0052", "DT-EMBEDDED-TASK-0053", "DT-EMBEDDED-TASK-0054", "DT-EMBEDDED-TASK-0055", "DT-EMBEDDED-TASK-0056", "DT-EMBEDDED-TASK-0057", "DT-EMBEDDED-TASK-0063", "DT-EMBEDDED-TASK-0042", "DT-EMBEDDED-TASK-0077", "DT-EMBEDDED-TASK-0079", "DT-EMBEDDED-TASK-0085", "DT-LAB-TASK-0001", "DT-LAB-TASK-0004", "DT-EMBEDDED-TASK-0103", "DT-EMBEDDED-TASK-0058", "DT-EMBEDDED-TASK-0059", "DT-EMBEDDED-TASK-0060", "DT-EMBEDDED-TASK-0061", "DT-EMBEDDED-TASK-0062", "DT-EMBEDDED-TASK-0081", "DT-EMBEDDED-TASK-0087", "DT-EMBEDDED-TASK-0100", "DT-EMBEDDED-TASK-0104", "DT-LAB-TASK-0007", "DT-LAB-TASK-0008", "DT-EMBEDDED-TASK-0105", "DT-EMBEDDED-TASK-0078", "DT-EMBEDDED-TASK-0109", "DT-EMBEDDED-TASK-0110", "DT-EMBEDDED-TASK-0113", "DT-LAB-TASK-0009", "DT-EMBEDDED-TASK-0114", "DT-EMBEDDED-TASK-0065", "DT-EMBEDDED-TASK-0066", "DT-EMBEDDED-TASK-0068", "DT-EMBEDDED-TASK-0069", "DT-EMBEDDED-TASK-0071", "DT-EMBEDDED-TASK-0072", "DT-EMBEDDED-TASK-0073", "DT-EMBEDDED-TASK-0076", "DT-EMBEDDED-TASK-0075", "DT-EMBEDDED-TASK-0082", "DT-EMBEDDED-TASK-0083", "DT-EMBEDDED-TASK-0084", "DT-EMBEDDED-TASK-0086", "DT-EMBEDDED-TASK-0089", "DT-EMBEDDED-TASK-0090", "DT-EMBEDDED-TASK-0091", "DT-EMBEDDED-TASK-0095", "DT-EMBEDDED-TASK-0096", "DT-EMBEDDED-TASK-0092", "DT-EMBEDDED-TASK-0102", "DT-EMBEDDED-TASK-0106", "DT-LAB-TASK-0010", "DT-EMBEDDED-TASK-0118", "DT-EMBEDDED-TASK-0121", "DT-EMBEDDED-TASK-0122", "DT-EMBEDDED-TASK-0124", "DT-LAB-TASK-0005", "DT-EMBEDDED-TASK-0125", "DT-EMBEDDED-TASK-0133", "DT-EMBEDDED-TASK-0134", "DT-LAB-TASK-0003", "DT-LAB-TASK-0002", "DT-LAB-TASK-0012", "DT-LAB-TASK-0013", "DT-LAB-TASK-0014", "DT-LAB-TASK-0016", "DT-EMBEDDED-TASK-0139", "DT-LAB-TASK-0017", "DT-EMBEDDED-TASK-0140", "DT-LAB-TASK-0015", "DT-LAB-TASK-0018", "DT-LAB-TASK-0019", "DT-LAB-TASK-0020", "DT-LAB-TASK-0021", "DT-LAB-TASK-0023", "DT-EMBEDDED-TASK-0144", "DT-ARKIV-TASK-0019", "DT-DESKTOP-TASK-0013", "DT-EMBEDDED-TASK-0141", "DT-DESKTOP-TASK-0125", "DT-DESKTOP-TASK-0126", "DT-DESKTOP-TASK-0127", "DT-DESKTOP-TASK-0129", "DT-SECRETS-TASK-0125", "DT-SECRETS-TASK-0148", "DT-SECRETS-TASK-0144", "DT-SECRETS-TASK-0150", "DT-CONFIG-TASK-0034", "SKILLS-TASK-0291", "SKILLS-TASK-0292", "SKILLS-TASK-0293", "DT-WORKSPACE-TASK-0777", "DT-WORKSPACE-TASK-0776", "DT-CONFIG-TASK-0036", "DT-OFFICE-TASK-0122", "DT-OFFICE-TASK-0125", "DT-SHARED-TASK-0544", "DT-WORKSPACE-TASK-0780", "DT-DESKTOP-TASK-0415", "DT-WORKSPACE-TASK-0781", "DT-CONFIG-TASK-0037", "DT-SECRETS-TASK-0041", "DT-SECRETS-TASK-0429", "DT-WORKSPACE-TASK-0340", "DT-WORKSPACE-TASK-0341", "DT-DESKTOP-TASK-0039", "DT-DESKTOP-TASK-0056", "DT-SECRETS-TASK-0048", "DT-NET-TASK-0004", "DT-NET-TASK-0005", "DT-CONFIG-TASK-0026", "DT-WORKSPACE-TASK-0561", "DT-WORKSPACE-TASK-0563", "DT-WORKSPACE-TASK-0622", "DT-WORKSPACE-TASK-0720", "DT-WORKSPACE-TASK-0721", "DT-WORKSPACE-TASK-0724", "DT-WORKSPACE-TASK-0754", "DT-WORKSPACE-TASK-0755", "SKILLS-TASK-0296", "DT-DESKTOP-TASK-0399", "DT-OFFICE-TASK-0103", "DT-OFFICE-TASK-0109", "DT-OFFICE-TASK-0126", "DT-WORKSPACE-TASK-0783", "DT-WORKSPACE-TASK-0782", "DT-INSTALL-TASK-0001", "DT-SECRETS-TASK-0402", "DT-SHARED-TASK-0549", "DT-WORKSPACE-TASK-0788", "DT-WORKSPACE-TASK-0789", "DT-WORKSPACE-TASK-0790", "DT-WORKSPACE-TASK-0791", "DT-WORKSPACE-TASK-0792", "DT-WORKSPACE-TASK-0794", "DT-SHARED-TASK-0550", "DT-DESKTOP-TASK-0400", "DT-SHARED-TASK-0551", "DT-ARKIV-TASK-0249", "DT-SECRETS-TASK-0459", "DT-EMBEDDED-TASK-0148", "DT-EMBEDDED-TASK-0149", "DT-EMBEDDED-TASK-0145"]
+tasks = ["DT-EMBEDDED-TASK-0001", "DT-EMBEDDED-TASK-0003", "DT-EMBEDDED-TASK-0004", "DT-EMBEDDED-TASK-0005", "DT-EMBEDDED-TASK-0006", "DT-EMBEDDED-TASK-0007", "DT-EMBEDDED-TASK-0040", "DT-EMBEDDED-TASK-0008", "DT-EMBEDDED-TASK-0009", "DT-EMBEDDED-TASK-0010", "DT-EMBEDDED-TASK-0012", "DT-EMBEDDED-TASK-0013", "DT-EMBEDDED-TASK-0014", "DT-EMBEDDED-TASK-0015", "DT-EMBEDDED-TASK-0016", "DT-EMBEDDED-TASK-0017", "DT-EMBEDDED-TASK-0002", "DT-EMBEDDED-TASK-0018", "DT-EMBEDDED-TASK-0019", "DT-EMBEDDED-TASK-0020", "DT-EMBEDDED-TASK-0021", "DT-EMBEDDED-TASK-0022", "DT-EMBEDDED-TASK-0023", "DT-EMBEDDED-TASK-0024", "DT-EMBEDDED-TASK-0025", "DT-EMBEDDED-TASK-0026", "DT-EMBEDDED-TASK-0027", "DT-EMBEDDED-TASK-0038", "DT-EMBEDDED-TASK-0041", "DT-EMBEDDED-TASK-0011", "DT-EMBEDDED-TASK-0043", "DT-EMBEDDED-TASK-0044", "DT-EMBEDDED-TASK-0049", "DT-EMBEDDED-TASK-0045", "DT-EMBEDDED-TASK-0046", "DT-EMBEDDED-TASK-0047", "DT-EMBEDDED-TASK-0050", "DT-EMBEDDED-TASK-0051", "DT-EMBEDDED-TASK-0052", "DT-EMBEDDED-TASK-0053", "DT-EMBEDDED-TASK-0054", "DT-EMBEDDED-TASK-0055", "DT-EMBEDDED-TASK-0056", "DT-EMBEDDED-TASK-0057", "DT-EMBEDDED-TASK-0063", "DT-EMBEDDED-TASK-0042", "DT-EMBEDDED-TASK-0077", "DT-EMBEDDED-TASK-0079", "DT-EMBEDDED-TASK-0085", "DT-LAB-TASK-0001", "DT-LAB-TASK-0004", "DT-EMBEDDED-TASK-0103", "DT-EMBEDDED-TASK-0058", "DT-EMBEDDED-TASK-0059", "DT-EMBEDDED-TASK-0060", "DT-EMBEDDED-TASK-0061", "DT-EMBEDDED-TASK-0062", "DT-EMBEDDED-TASK-0081", "DT-EMBEDDED-TASK-0087", "DT-EMBEDDED-TASK-0100", "DT-EMBEDDED-TASK-0104", "DT-LAB-TASK-0007", "DT-LAB-TASK-0008", "DT-EMBEDDED-TASK-0105", "DT-EMBEDDED-TASK-0078", "DT-EMBEDDED-TASK-0109", "DT-EMBEDDED-TASK-0110", "DT-EMBEDDED-TASK-0113", "DT-LAB-TASK-0009", "DT-EMBEDDED-TASK-0114", "DT-EMBEDDED-TASK-0065", "DT-EMBEDDED-TASK-0066", "DT-EMBEDDED-TASK-0068", "DT-EMBEDDED-TASK-0069", "DT-EMBEDDED-TASK-0071", "DT-EMBEDDED-TASK-0072", "DT-EMBEDDED-TASK-0073", "DT-EMBEDDED-TASK-0076", "DT-EMBEDDED-TASK-0075", "DT-EMBEDDED-TASK-0082", "DT-EMBEDDED-TASK-0083", "DT-EMBEDDED-TASK-0084", "DT-EMBEDDED-TASK-0086", "DT-EMBEDDED-TASK-0089", "DT-EMBEDDED-TASK-0090", "DT-EMBEDDED-TASK-0091", "DT-EMBEDDED-TASK-0095", "DT-EMBEDDED-TASK-0096", "DT-EMBEDDED-TASK-0092", "DT-EMBEDDED-TASK-0102", "DT-EMBEDDED-TASK-0106", "DT-LAB-TASK-0010", "DT-EMBEDDED-TASK-0118", "DT-EMBEDDED-TASK-0121", "DT-EMBEDDED-TASK-0122", "DT-EMBEDDED-TASK-0124", "DT-LAB-TASK-0005", "DT-EMBEDDED-TASK-0125", "DT-EMBEDDED-TASK-0133", "DT-EMBEDDED-TASK-0134", "DT-LAB-TASK-0003", "DT-LAB-TASK-0002", "DT-LAB-TASK-0012", "DT-LAB-TASK-0013", "DT-LAB-TASK-0014", "DT-LAB-TASK-0016", "DT-EMBEDDED-TASK-0139", "DT-LAB-TASK-0017", "DT-EMBEDDED-TASK-0140", "DT-LAB-TASK-0015", "DT-LAB-TASK-0018", "DT-LAB-TASK-0019", "DT-LAB-TASK-0020", "DT-LAB-TASK-0021", "DT-LAB-TASK-0023", "DT-EMBEDDED-TASK-0144", "DT-ARKIV-TASK-0019", "DT-DESKTOP-TASK-0013", "DT-EMBEDDED-TASK-0141", "DT-DESKTOP-TASK-0125", "DT-DESKTOP-TASK-0126", "DT-DESKTOP-TASK-0127", "DT-DESKTOP-TASK-0129", "DT-SECRETS-TASK-0125", "DT-SECRETS-TASK-0148", "DT-SECRETS-TASK-0144", "DT-SECRETS-TASK-0150", "DT-CONFIG-TASK-0034", "SKILLS-TASK-0291", "SKILLS-TASK-0292", "SKILLS-TASK-0293", "DT-WORKSPACE-TASK-0777", "DT-WORKSPACE-TASK-0776", "DT-CONFIG-TASK-0036", "DT-OFFICE-TASK-0122", "DT-OFFICE-TASK-0125", "DT-SHARED-TASK-0544", "DT-WORKSPACE-TASK-0780", "DT-DESKTOP-TASK-0415", "DT-WORKSPACE-TASK-0781", "DT-CONFIG-TASK-0037", "DT-SECRETS-TASK-0041", "DT-SECRETS-TASK-0429", "DT-WORKSPACE-TASK-0340", "DT-WORKSPACE-TASK-0341", "DT-DESKTOP-TASK-0039", "DT-DESKTOP-TASK-0056", "DT-SECRETS-TASK-0048", "DT-NET-TASK-0004", "DT-NET-TASK-0005", "DT-CONFIG-TASK-0026", "DT-WORKSPACE-TASK-0561", "DT-WORKSPACE-TASK-0563", "DT-WORKSPACE-TASK-0622", "DT-WORKSPACE-TASK-0720", "DT-WORKSPACE-TASK-0721", "DT-WORKSPACE-TASK-0724", "DT-WORKSPACE-TASK-0754", "DT-WORKSPACE-TASK-0755", "SKILLS-TASK-0296", "DT-DESKTOP-TASK-0399", "DT-OFFICE-TASK-0103", "DT-OFFICE-TASK-0109", "DT-OFFICE-TASK-0126", "DT-WORKSPACE-TASK-0783", "DT-WORKSPACE-TASK-0782", "DT-INSTALL-TASK-0001", "DT-SECRETS-TASK-0402", "DT-SHARED-TASK-0549", "DT-WORKSPACE-TASK-0788", "DT-WORKSPACE-TASK-0789", "DT-WORKSPACE-TASK-0790", "DT-WORKSPACE-TASK-0791", "DT-WORKSPACE-TASK-0792", "DT-WORKSPACE-TASK-0794", "DT-SHARED-TASK-0550", "DT-DESKTOP-TASK-0400", "DT-SHARED-TASK-0551", "DT-ARKIV-TASK-0249", "DT-SECRETS-TASK-0459", "DT-EMBEDDED-TASK-0148", "DT-EMBEDDED-TASK-0149", "DT-EMBEDDED-TASK-0145", "DT-EMBEDDED-TASK-0064", "DT-EMBEDDED-TASK-0067", "DT-EMBEDDED-TASK-0098", "DT-EMBEDDED-TASK-0116", "DT-EMBEDDED-TASK-0117", "DT-EMBEDDED-TASK-0120", "DT-EMBEDDED-TASK-0123", "DT-EMBEDDED-TASK-0128", "DT-EMBEDDED-TASK-0129", "DT-EMBEDDED-TASK-0130", "DT-EMBEDDED-TASK-0131", "DT-EMBEDDED-TASK-0132"]
 stories = ["DT-STORY-0007"]
 scope = ["dt-office", "skills", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded", "dt-config", "dt-net", "dt-install"]
 
@@ -931,14 +931,23 @@ by = "Mats Loman <mats.loman@rte.se>"
 at = 2026-12-16T18:27:58Z
 seq = 2688
 
+[[plan_decision]]
+proposal = "dt-office:01M9V46KHNC30VMGXHNWC7NQ9Z"
+number = 14
+outcome = "edited"
+reason = "Choose DT-EMBEDDED-TASK-0064, DT-EMBEDDED-TASK-0067, DT-EMBEDDED-TASK-0098, DT-EMBEDDED-TASK-0116, DT-EMBEDDED-TASK-0117, DT-EMBEDDED-TASK-0120, DT-EMBEDDED-TASK-0123, DT-EMBEDDED-TASK-0128, DT-EMBEDDED-TASK-0129, DT-EMBEDDED-TASK-0130, DT-EMBEDDED-TASK-0131 and DT-EMBEDDED-TASK-0132 for the next release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-16T18:29:00Z
+seq = 2689
+
 [plan_decision.plan]
 product = "dt"
 number = 14
 by = "dt-office"
-at = 2026-12-16T18:27:57Z
+at = 2026-12-16T18:28:59Z
 stories = []
 order = ["skills", "dt-shared", "dt-workspace", "dt-secrets", "dt-office", "dt-arkiv", "dt-desktop", "dt-embedded", "dt-config", "dt-net", "dt-install"]
-critical_path = ["task:SKILLS-TASK-0193", "release:skills", "task:DT-SHARED-TASK-0545", "release:dt-shared", "task:DT-SECRETS-TASK-0459", "release:dt-secrets", "task:DT-ARKIV-TASK-0247", "release:dt-arkiv", "task:DT-DESKTOP-TASK-0420", "task:DT-DESKTOP-TASK-0417", "task:DT-DESKTOP-TASK-0400", "release:dt-desktop"]
+critical_path = ["task:DT-EMBEDDED-TASK-0005", "task:DT-EMBEDDED-TASK-0022", "task:DT-EMBEDDED-TASK-0058", "task:DT-EMBEDDED-TASK-0024", "task:DT-EMBEDDED-TASK-0061", "task:DT-EMBEDDED-TASK-0073", "task:DT-EMBEDDED-TASK-0125", "task:DT-EMBEDDED-TASK-0121", "task:DT-EMBEDDED-TASK-0122", "task:DT-EMBEDDED-TASK-0123", "task:DT-EMBEDDED-TASK-0116", "task:DT-EMBEDDED-TASK-0117", "release:dt-embedded"]
 
 [plan_decision.plan.base]
 dt-arkiv = "6f960e9ead9a3a8e7eaca0bf48e3693d30302a61"
@@ -1671,6 +1680,54 @@ member = "dt-embedded"
 
 [[plan_decision.plan.task]]
 id = "DT-EMBEDDED-TASK-0145"
+member = "dt-embedded"
+
+[[plan_decision.plan.task]]
+id = "DT-EMBEDDED-TASK-0064"
+member = "dt-embedded"
+
+[[plan_decision.plan.task]]
+id = "DT-EMBEDDED-TASK-0067"
+member = "dt-embedded"
+
+[[plan_decision.plan.task]]
+id = "DT-EMBEDDED-TASK-0098"
+member = "dt-embedded"
+
+[[plan_decision.plan.task]]
+id = "DT-EMBEDDED-TASK-0123"
+member = "dt-embedded"
+
+[[plan_decision.plan.task]]
+id = "DT-EMBEDDED-TASK-0128"
+member = "dt-embedded"
+
+[[plan_decision.plan.task]]
+id = "DT-EMBEDDED-TASK-0116"
+member = "dt-embedded"
+
+[[plan_decision.plan.task]]
+id = "DT-EMBEDDED-TASK-0117"
+member = "dt-embedded"
+
+[[plan_decision.plan.task]]
+id = "DT-EMBEDDED-TASK-0120"
+member = "dt-embedded"
+
+[[plan_decision.plan.task]]
+id = "DT-EMBEDDED-TASK-0129"
+member = "dt-embedded"
+
+[[plan_decision.plan.task]]
+id = "DT-EMBEDDED-TASK-0130"
+member = "dt-embedded"
+
+[[plan_decision.plan.task]]
+id = "DT-EMBEDDED-TASK-0131"
+member = "dt-embedded"
+
+[[plan_decision.plan.task]]
+id = "DT-EMBEDDED-TASK-0132"
 member = "dt-embedded"
 
 [[plan_decision.plan.task]]
@@ -3349,6 +3406,191 @@ after = "release:dt-embedded"
 kind = "release"
 
 [[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0064"
+after = "release:dt-embedded"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0065"
+after = "task:DT-EMBEDDED-TASK-0067"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0072"
+after = "task:DT-EMBEDDED-TASK-0067"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0067"
+after = "release:dt-embedded"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0068"
+after = "task:DT-EMBEDDED-TASK-0098"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0065"
+after = "task:DT-EMBEDDED-TASK-0098"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0118"
+after = "task:DT-EMBEDDED-TASK-0098"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0098"
+after = "release:dt-embedded"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0122"
+after = "task:DT-EMBEDDED-TASK-0123"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0123"
+after = "release:dt-embedded"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0102"
+after = "task:DT-EMBEDDED-TASK-0128"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0128"
+after = "release:dt-embedded"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0069"
+after = "task:DT-EMBEDDED-TASK-0116"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0072"
+after = "task:DT-EMBEDDED-TASK-0116"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0122"
+after = "task:DT-EMBEDDED-TASK-0116"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0090"
+after = "task:DT-EMBEDDED-TASK-0116"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0067"
+after = "task:DT-EMBEDDED-TASK-0116"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0123"
+after = "task:DT-EMBEDDED-TASK-0116"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0128"
+after = "task:DT-EMBEDDED-TASK-0116"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0116"
+after = "release:dt-embedded"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0116"
+after = "task:DT-EMBEDDED-TASK-0117"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0117"
+after = "release:dt-embedded"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0072"
+after = "task:DT-EMBEDDED-TASK-0120"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0067"
+after = "task:DT-EMBEDDED-TASK-0120"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0120"
+after = "release:dt-embedded"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0128"
+after = "task:DT-EMBEDDED-TASK-0129"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0091"
+after = "task:DT-EMBEDDED-TASK-0129"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0129"
+after = "release:dt-embedded"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0128"
+after = "task:DT-EMBEDDED-TASK-0130"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0130"
+after = "release:dt-embedded"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0130"
+after = "task:DT-EMBEDDED-TASK-0131"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0131"
+after = "release:dt-embedded"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0095"
+after = "task:DT-EMBEDDED-TASK-0132"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0128"
+after = "task:DT-EMBEDDED-TASK-0132"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0129"
+after = "task:DT-EMBEDDED-TASK-0132"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0130"
+after = "task:DT-EMBEDDED-TASK-0132"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-EMBEDDED-TASK-0132"
+after = "release:dt-embedded"
+kind = "release"
+
+[[plan_decision.plan.wait]]
 before = "task:DT-ARKIV-TASK-0246"
 after = "release:dt-arkiv"
 kind = "release"
@@ -3960,78 +4202,6 @@ pack_files = []
 member = "dt-desktop"
 commit = "9ed25fdce801dc0819bace15dc76b69776b37b7a"
 conflict = ["changelog.d/DT-DESKTOP-TASK-0400.md", "docs/manuals/DT-DESKTOP-MAN-0002-treemenu/DT-DESKTOP-MAN-0002-treemenu.adoc", "gui-components/treemenu-ui/src/render.rs", "gui/treemenu/src/drawn_tests.rs"]
-pack_files = []
-
-[[plan_decision.plan.revert]]
-member = "dt-embedded"
-commit = "19b63820f89f3e310d51463f88c6ba27dc6c31a8"
-conflict = []
-pack_files = []
-
-[[plan_decision.plan.revert]]
-member = "dt-embedded"
-commit = "8f9bcb1bf6d6f425625c78773089c5be16bbd043"
-conflict = [".claude/skill-config/test-writing-rules/config.toml", "lib/emblocks/core/tests/check_coverage.py", "lib/emblocks/core/tests/requirements.toml", "lib/emblocks/exec/tests/requirements.toml", "lib/emblocks/io/tests/requirements.toml", "lib/emblocks/net/tests/requirements.toml", "lib/emblocks/posix/tests/requirements.toml", "lib/emblocks/storage/tests/requirements.toml", "lib/emblocks/supervision/tests/requirements.toml", "lib/emblocks/tls-mbedtls/tests/requirements.toml", "lib/emblocks/tls-openssl/tests/requirements.toml", "lib/emblocks/value/tests/requirements.toml", "lib/emblocks/zephyr/tests/requirements.toml", "protocol/emblocks/framing/tests/requirements.toml", "protocol/emblocks/modbus/tests/check_inspection.py", "protocol/emblocks/modbus/tests/requirements.toml", "tools/requirement_coverage.py"]
-pack_files = []
-
-[[plan_decision.plan.revert]]
-member = "dt-embedded"
-commit = "6a503258fdffdb4488baec6b77890f3d17d787ac"
-conflict = ["docs/INDEX.adoc", "docs/_index.yaml", "docs/requirements/DT-EMBEDDED-REQ-0001-embedded-blocks-software-requirements/DT-EMBEDDED-REQ-0001-embedded-blocks-software-requirements.adoc", "protocol/emblocks/modbus/tests/check_inspection.py", "protocol/emblocks/modbus/tests/requirements.toml"]
-pack_files = []
-
-[[plan_decision.plan.revert]]
-member = "dt-embedded"
-commit = "87e26d23efe757db9da686b039f5b730614746d7"
-conflict = [".claude/skill-config/test-writing-rules/config.toml", "lib/emblocks/core/tests/check_inspection.py", "lib/emblocks/exec/tests/check_inspection.py", "lib/emblocks/io/tests/check_inspection.py", "lib/emblocks/net/tests/check_inspection.py", "lib/emblocks/storage/tests/check_inspection.py", "lib/emblocks/supervision/tests/check_inspection.py", "protocol/emblocks/modbus/tests/check_inspection.py"]
-pack_files = []
-
-[[plan_decision.plan.revert]]
-member = "dt-embedded"
-commit = "1e2b8f10d2867b57aae3fe0c849368b4abffdcb1"
-conflict = ["docs/INDEX.adoc", "docs/_index.yaml", "docs/design/DT-EMBEDDED-DES-0002-emblocks-core/DT-EMBEDDED-DES-0002-emblocks-core.adoc", "docs/design/DT-EMBEDDED-DES-0012-emblocks-modbus-server/DT-EMBEDDED-DES-0012-emblocks-modbus-server.adoc", "docs/requirements/DT-EMBEDDED-REQ-0001-embedded-blocks-software-requirements/DT-EMBEDDED-REQ-0001-embedded-blocks-software-requirements.adoc", "protocol/emblocks/modbus/CMakeLists.txt", "protocol/emblocks/modbus/tests/CMakeLists.txt", "protocol/emblocks/modbus/tests/check_headers.py", "protocol/emblocks/modbus/tests/check_inspection.py", "protocol/emblocks/modbus/tests/host/CMakeLists.txt", "protocol/emblocks/modbus/tests/requirements.toml", "protocol/emblocks/modbus/tests/run-fuzz", "protocol/emblocks/modbus/tests/test-sources.cmake"]
-pack_files = []
-
-[[plan_decision.plan.revert]]
-member = "dt-embedded"
-commit = "009c58279901dc9f0e581f5ec5f49de2ecb6fe47"
-conflict = ["docs/INDEX.adoc", "docs/_index.yaml", "docs/design/DT-EMBEDDED-DES-0012-emblocks-modbus-server/DT-EMBEDDED-DES-0012-emblocks-modbus-server.adoc", "docs/requirements/DT-EMBEDDED-REQ-0001-embedded-blocks-software-requirements/DT-EMBEDDED-REQ-0001-embedded-blocks-software-requirements.adoc", "protocol/emblocks/modbus/CMakeLists.txt", "protocol/emblocks/modbus/tests/check_headers.py", "protocol/emblocks/modbus/tests/check_inspection.py", "protocol/emblocks/modbus/tests/requirements.toml", "protocol/emblocks/modbus/tests/run-fuzz"]
-pack_files = []
-
-[[plan_decision.plan.revert]]
-member = "dt-embedded"
-commit = "f755f4eec8a2ef4616aab72cc44c61a122c6cfa7"
-conflict = [".claude/skill-config/test-writing-rules/config.toml", "docs/INDEX.adoc", "docs/_index.yaml", "docs/architecture/DT-EMBEDDED-ARCH-0001-embedded-blocks-architecture/DT-EMBEDDED-ARCH-0001-embedded-blocks-architecture.adoc", "docs/requirements/DT-EMBEDDED-REQ-0001-embedded-blocks-software-requirements/DT-EMBEDDED-REQ-0001-embedded-blocks-software-requirements.adoc", "lib/emblocks/posix/tests/check_headers.py", "lib/emblocks/posix/tests/check_inspection.py", "lib/emblocks/posix/tests/requirements.toml", "lib/emblocks/tls-openssl/tests/check_coverage.py", "lib/emblocks/tls-openssl/tests/check_inspection.py", "lib/emblocks/tls-openssl/tests/requirements.toml", "lib/emblocks/tls-openssl/tests/run-host-tests", "run-all-tests.sh", "tools/check_stack_chains.py"]
-pack_files = []
-
-[[plan_decision.plan.revert]]
-member = "dt-embedded"
-commit = "1f16e8e2b3b6f3c3f9c2be80fe7724b45adbac48"
-conflict = ["docs/INDEX.adoc", "docs/_index.yaml", "docs/requirements/DT-EMBEDDED-REQ-0001-embedded-blocks-software-requirements/DT-EMBEDDED-REQ-0001-embedded-blocks-software-requirements.adoc", "lib/emblocks/core/tests/requirements.toml"]
-pack_files = []
-
-[[plan_decision.plan.revert]]
-member = "dt-embedded"
-commit = "88d482bca28fb967438951f1487abd0cc57a12fb"
-conflict = [".claude/skill-config/test-writing-rules/config.toml", "lib/bench/tests/check_static_analysis.py"]
-pack_files = []
-
-[[plan_decision.plan.revert]]
-member = "dt-embedded"
-commit = "742e4653eaf2936de594b4544747c8a59b1a343d"
-conflict = ["docs/INDEX.adoc", "docs/_index.yaml", "docs/design/DT-EMBEDDED-DES-0012-emblocks-modbus-server/DT-EMBEDDED-DES-0012-emblocks-modbus-server.adoc", "docs/requirements/DT-EMBEDDED-REQ-0001-embedded-blocks-software-requirements/DT-EMBEDDED-REQ-0001-embedded-blocks-software-requirements.adoc", "protocol/emblocks/modbus/CMakeLists.txt", "protocol/emblocks/modbus/tests/check_headers.py", "protocol/emblocks/modbus/tests/check_inspection.py", "protocol/emblocks/modbus/tests/fuzz/fuzz_server.c", "protocol/emblocks/modbus/tests/requirements.toml", "protocol/emblocks/modbus/tests/run-fuzz", "protocol/emblocks/modbus/tests/src/test_server.c", "protocol/emblocks/modbus/tests/test-sources.cmake"]
-pack_files = []
-
-[[plan_decision.plan.revert]]
-member = "dt-embedded"
-commit = "0342165e238d2a70a1cceb66eb437e0b0febf8e4"
-conflict = ["docs/INDEX.adoc", "docs/_index.yaml", "docs/design/DT-EMBEDDED-DES-0002-emblocks-core/DT-EMBEDDED-DES-0002-emblocks-core.adoc", "docs/requirements/DT-EMBEDDED-REQ-0001-embedded-blocks-software-requirements/DT-EMBEDDED-REQ-0001-embedded-blocks-software-requirements.adoc"]
-pack_files = []
-
-[[plan_decision.plan.revert]]
-member = "dt-embedded"
-commit = "a72208c07026b7b70a1a9d5258954761bd3edd8a"
-conflict = []
 pack_files = []
 
 [[plan_decision.plan.outside]]
