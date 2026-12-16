@@ -590,6 +590,11 @@ key = "01M9YXS6AA04W9HKJDJAZQR3P3"
 to = ["dt-net"]
 at = 2026-12-16T08:10:51Z
 
+[[release_told]]
+key = "01M9YZW2CP6PD6NVNDG0E7XCD2"
+to = ["dt-install"]
+at = 2026-12-16T09:02:18Z
+
 [[plan_decision]]
 proposal = "dt-office:01M9V46KHNC30VMGXHNWC7NQ9Z"
 number = 14
