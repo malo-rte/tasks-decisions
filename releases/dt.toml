@@ -490,6 +490,12 @@ tip = "c57b0df1b2c63eb2c26a98874071e4afecb245f6"
 tell = ["dt-install"]
 at = 2026-12-16T09:02:17Z
 
+[[release_closed]]
+key = "01M9Z1D4PMFYJ1E8JG4HCX3D7A"
+outcome = "failed"
+why = "its member reported that the release failed: step 6, version (fix on next): bump-version current exited 1: error: no canonical version source. dt-install has no VERSION file yet, so the first release has no version to step. The fix is a commit on next that adds a VERSION file, which the developer reviews before sending the request again. Step 10 will also fail: the shared repository has no keys/release/dt-install.pub, the signers file of dt-install's release key. Nothing was changed or pushed; next is at 58ce8ad, equal to origin/next."
+at = 2026-12-16T09:02:50Z
+
 [[release_told]]
 key = "01M9YC5W2XJS1ZXE6E6Y1FX7P7"
 to = ["dt-embedded", "dt-lab"]
