@@ -517,6 +517,11 @@ key = "01M9YXS6AA04W9HKJDJAZQR3P3"
 to = ["dt-install"]
 at = 2026-12-16T08:10:49Z
 
+[[release_told]]
+key = "01M9YXS6AA04W9HKJDJAZQR3P3"
+to = ["dt-arkiv"]
+at = 2026-12-16T08:10:50Z
+
 [[plan_decision]]
 proposal = "dt-office:01M9V46KHNC30VMGXHNWC7NQ9Z"
 number = 14
