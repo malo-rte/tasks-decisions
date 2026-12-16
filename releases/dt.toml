@@ -455,6 +455,11 @@ key = "01M9YFQWCAWC11YZDDFSV1ARV5"
 to = ["dt-workspace"]
 at = 2026-12-16T07:35:06Z
 
+[[release_told]]
+key = "01M9YFQWCAWC11YZDDFSV1ARV5"
+to = ["dt-secrets"]
+at = 2026-12-16T07:35:06Z
+
 [[plan_decision]]
 proposal = "dt-office:01M9V46KHNC30VMGXHNWC7NQ9Z"
 number = 14
