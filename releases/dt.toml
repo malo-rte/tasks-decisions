@@ -2585,3 +2585,11 @@ event = "started"
 plan = 2663
 at = 2026-12-16T09:17:32Z
 seq = 2665
+
+[[train]]
+event = "stopped"
+plan = 2663
+member = "dt-install"
+reason = """the release of dt-install failed; its member reported that the release failed: step 7, verify (fix on next): ./run-all-tests.sh exited 1. The full test run calls the changelog check with --require-unreleased, and the release candidate has no Unreleased section until step 12 reopens it: "CHANGELOG.md:1: error unreleased-missing". The fix is a commit on next that removes --require-unreleased from run-all-tests.sh, under DT-INSTALL-TASK-0001. Nothing was committed or pushed; the checkout of dt-install has the staged changes of step 6 in CHANGELOG.md and VERSION, which restore-main would discard after the developer's yes."""
+at = 2026-12-16T09:17:50Z
+seq = 2666
