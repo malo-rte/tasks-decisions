@@ -1191,6 +1191,17 @@ postponed = []
 removed = []
 at = 2026-12-16T22:07:27Z
 
+[[release_started]]
+key = "01MA0GVBRKZFCET1JHA0FZ8YHE"
+member = "dt-arkiv"
+main = "129b1bdf9425583809dce73d28e3411356919770"
+approved = ["97c18b51e419ede1473100600f7da766aca6276b", "6f960e9ead9a3a8e7eaca0bf48e3693d30302a61"]
+revert = []
+untasked = ["966f66eefd1800180eb859bcd0d152c882a021ab"]
+postponed = []
+removed = []
+at = 2026-12-16T22:51:27Z
+
 [[release_closed]]
 key = "01M9YC5W2XJS1ZXE6E6Y1FX7P7"
 outcome = "released"
