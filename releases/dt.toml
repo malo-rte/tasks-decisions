@@ -5321,3 +5321,9 @@ plan = 2794
 member = "dt-arkiv"
 at = 2026-12-16T22:51:04Z
 seq = 2802
+
+[[train]]
+event = "started"
+plan = 2794
+at = 2026-12-16T22:51:27Z
+seq = 2803
