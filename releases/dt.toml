@@ -1234,6 +1234,12 @@ tip = "f0b1cb6158ab92fd87f9c13d5f6d5b8d3ba0e6eb"
 tell = ["dt-desktop"]
 at = 2026-12-16T14:29:45Z
 
+[[release_closed]]
+key = "01MA08DVRZSCM7553PQEGPMM36"
+outcome = "failed"
+why = "its member reported that the release failed: Step 6, the release commit: release-commit-check refused the version bump 0.0.0 -> 0.1.0, because bump-version also changed the manual DT-EMBEDDED-MAN-0001 (:doc-version: 0.1 -> 0.1.0, line 4) and its entry in docs/_index.yaml (version '0.1', line 178). The release skill requires a user manual to carry the product version, and the manual has 0.1, not 0.0.0. The fix is a commit on next that sets the manual's :doc-version: and its index entry to 0.0.0, for the developer to review before sending the request again. Nothing was committed or pushed: next is at 2a29314, as on origin."
+at = 2026-12-16T20:25:19Z
+
 [[release_told]]
 key = "01M9YC5W2XJS1ZXE6E6Y1FX7P7"
 to = ["dt-embedded", "dt-lab"]
