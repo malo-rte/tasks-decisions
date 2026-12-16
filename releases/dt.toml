@@ -1288,6 +1288,12 @@ tip = "f1619303b186dc6f88c20b8c6de535700c2fc444"
 tell = ["dt-arkiv", "dt-desktop", "dt-net", "dt-install"]
 at = 2026-12-16T20:36:48Z
 
+[[release_closed]]
+key = "01MA0EASMH236TVEDTYVN9ESH5"
+outcome = "failed"
+why = "its member reported that the release failed: No step was run: the container of dt-embedded has not been rebuilt since DT-EMBEDDED-TASK-0152 (commit 8e41878 on next) added libssl-dev to the profile dt-embedded-zephyr. /usr/include/openssl/ssl.h is still missing, so step 7, the full test run, would fail at stack-chains and the three tls-openssl checks, after step 6 had already made the release commit on next. The fix is on next already. Please rebuild the dt-embedded container from next, then send the release request again; I then run the full test run with all 97 checks before the release. Nothing was committed or pushed; next is at 8e41878, as on origin."
+at = 2026-12-16T22:07:44Z
+
 [[release_told]]
 key = "01M9YC5W2XJS1ZXE6E6Y1FX7P7"
 to = ["dt-embedded", "dt-lab"]
