@@ -2563,3 +2563,9 @@ member = "dt-install"
 reason = "the release of dt-install failed; its member reported that the release failed: step 6, version (fix on next): bump-version current exited 1: error: no canonical version source. dt-install has no VERSION file yet, so the first release has no version to step. The fix is a commit on next that adds a VERSION file, which the developer reviews before sending the request again. Step 10 will also fail: the shared repository has no keys/release/dt-install.pub, the signers file of dt-install's release key. Nothing was changed or pushed; next is at 58ce8ad, equal to origin/next."
 at = 2026-12-16T09:02:51Z
 seq = 2660
+
+[[train]]
+event = "started"
+plan = 2663
+at = 2026-12-16T09:17:32Z
+seq = 2665
