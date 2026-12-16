@@ -249,6 +249,11 @@ key = "01M9YC5W2XJS1ZXE6E6Y1FX7P7"
 to = ["dt-embedded", "dt-lab"]
 at = 2026-12-16T02:56:17Z
 
+[[release_told]]
+key = "01M9YC5W2XJS1ZXE6E6Y1FX7P7"
+to = ["dt-office"]
+at = 2026-12-16T02:56:17Z
+
 [[plan_decision]]
 proposal = "dt-office:01M9V46KHNC30VMGXHNWC7NQ9Z"
 number = 14
