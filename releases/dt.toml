@@ -532,6 +532,12 @@ tip = "129b1bdf9425583809dce73d28e3411356919770"
 tell = ["dt-desktop"]
 at = 2026-12-16T09:15:23Z
 
+[[release_closed]]
+key = "01M9Z291QQANKYTJ88JXXMGEZ3"
+outcome = "failed"
+why = """its member reported that the release failed: step 7, verify (fix on next): ./run-all-tests.sh exited 1. The full test run calls the changelog check with --require-unreleased, and the release candidate has no Unreleased section until step 12 reopens it: "CHANGELOG.md:1: error unreleased-missing". The fix is a commit on next that removes --require-unreleased from run-all-tests.sh, under DT-INSTALL-TASK-0001. Nothing was committed or pushed; the checkout of dt-install has the staged changes of step 6 in CHANGELOG.md and VERSION, which restore-main would discard after the developer's yes."""
+at = 2026-12-16T09:17:50Z
+
 [[release_told]]
 key = "01M9YC5W2XJS1ZXE6E6Y1FX7P7"
 to = ["dt-embedded", "dt-lab"]
