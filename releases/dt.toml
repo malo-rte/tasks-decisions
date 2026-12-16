@@ -297,6 +297,12 @@ to = 16
 at = 2026-12-14T22:30:10Z
 seq = 2590
 
+[[postponed]]
+task = "DT-DESKTOP-TASK-0400"
+to = 15
+at = 2026-12-16T03:12:23Z
+seq = 2640
+
 [[release_started]]
 key = "01M9YC5W2XJS1ZXE6E6Y1FX7P7"
 member = "skills"
@@ -492,34 +498,56 @@ by = "Mats Loman <mats.loman@rte.se>"
 at = 2026-12-16T01:42:25Z
 seq = 2624
 
+[[plan_decision]]
+proposal = "dt-office:01M9V46KHNC30VMGXHNWC7NQ9Z"
+number = 14
+outcome = "edited"
+reason = "Postpone DT-DESKTOP-TASK-0400 to release 15 of dt."
+keeps_train = true
+by = "dt-office"
+at = 2026-12-16T03:12:23Z
+seq = 2641
+
 [plan_decision.plan]
 product = "dt"
 number = 14
 by = "dt-office"
-at = 2026-12-16T01:42:25Z
+at = 2026-12-16T03:12:22Z
 stories = []
-order = ["skills", "dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-config", "dt-net", "dt-install"]
-critical_path = ["task:SKILLS-TASK-0291", "release:skills", "task:DT-SHARED-TASK-0545", "release:dt-shared", "task:DT-SECRETS-TASK-0456", "release:dt-secrets", "task:DT-ARKIV-TASK-0247", "release:dt-arkiv", "task:DT-DESKTOP-TASK-0420", "release:dt-desktop"]
+order = ["skills", "dt-shared", "dt-workspace", "dt-secrets", "dt-office", "dt-arkiv", "dt-desktop", "dt-config", "dt-net", "dt-install"]
+critical_path = ["task:SKILLS-TASK-0193", "release:skills", "task:DT-SHARED-TASK-0545", "release:dt-shared", "task:DT-SECRETS-TASK-0456", "release:dt-secrets", "task:DT-ARKIV-TASK-0247", "release:dt-arkiv", "task:DT-DESKTOP-TASK-0420", "release:dt-desktop"]
 
 [plan_decision.plan.base]
-dt-arkiv = "bcf6109d72f98fae07a0c52c93fe836744585120"
-dt-config = "67bf1e05915b38a54fdc08a80d94c61de6113cf7"
-dt-desktop = "94cd9c919c5dc987dd96cb18eb9df57d3d162b91"
-dt-install = "5a101e6f41500ac9877b283b32c84a18821d4b31"
-dt-net = "d43f86da258d98aa4ff91ed764cdd89fe0c76519"
-dt-office = "5c54d02887e2ba8ba8398ba8f3eddce1c20a1106"
-dt-secrets = "983087a4102d623371729c3e5fdf0f32b9a02ce8"
-dt-shared = "5c9a2b2fb0f30c53c6660c604f7b777a11074139"
-dt-workspace = "77ad7c0608df7b3f164c4132e3088ce348ed6ad7"
-skills = "a33bd65b98539d3b966a9bd1f1daecd28edd4671"
+dt-arkiv = "6797a2e20da0f414a2909c53e312521674938b50"
+dt-config = "ad39c05609f241ae033cf5f9ed5ec976354fdd11"
+dt-desktop = "aed8264a010cea157b4367828844089be412e952"
+dt-install = "58ce8ad1f534fcbc7868648c88b72cb61bd5d71e"
+dt-net = "611902aaeff791a4b42312bb7552153349df47f0"
+dt-office = "9f8b0d138806710088396001a15c696c01f690fc"
+dt-secrets = "6d79cad72573e344a70393fa00110d083fba411a"
+dt-shared = "c62d6004370e3ba814fdffeb83053aa9e6541ce6"
+dt-workspace = "842999a8653086c633aff0a130d971201fa97ccc"
+skills = "9995037f8db5bce68c8468a619b2d331ee03c5e5"
 
 [[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0561"
-member = "dt-workspace"
+id = "DT-CONFIG-TASK-0001"
+member = "dt-config"
 
 [[plan_decision.plan.task]]
-id = "DT-DESKTOP-TASK-0400"
-member = "dt-desktop"
+id = "DT-CONFIG-TASK-0002"
+member = "dt-config"
+
+[[plan_decision.plan.task]]
+id = "DT-CONFIG-TASK-0006"
+member = "dt-config"
+
+[[plan_decision.plan.task]]
+id = "DT-CONFIG-TASK-0026"
+member = "dt-config"
+
+[[plan_decision.plan.task]]
+id = "SKILLS-TASK-0193"
+member = "skills"
 
 [[plan_decision.plan.task]]
 id = "DT-ARKIV-TASK-0019"
@@ -614,6 +642,10 @@ id = "DT-WORKSPACE-TASK-0780"
 member = "dt-workspace"
 
 [[plan_decision.plan.task]]
+id = "DT-DESKTOP-TASK-0417"
+member = "dt-desktop"
+
+[[plan_decision.plan.task]]
 id = "DT-DESKTOP-TASK-0415"
 member = "dt-desktop"
 
@@ -630,7 +662,35 @@ id = "DT-CONFIG-TASK-0037"
 member = "dt-config"
 
 [[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0561"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0563"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0622"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0720"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
 id = "DT-WORKSPACE-TASK-0721"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0724"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0754"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0755"
 member = "dt-workspace"
 
 [[plan_decision.plan.task]]
@@ -638,12 +698,16 @@ id = "SKILLS-TASK-0296"
 member = "skills"
 
 [[plan_decision.plan.task]]
-id = "DT-DESKTOP-TASK-0417"
+id = "DT-DESKTOP-TASK-0399"
 member = "dt-desktop"
 
 [[plan_decision.plan.task]]
-id = "DT-DESKTOP-TASK-0399"
-member = "dt-desktop"
+id = "DT-SECRETS-TASK-0070"
+member = "dt-secrets"
+
+[[plan_decision.plan.task]]
+id = "DT-SECRETS-TASK-0418"
+member = "dt-secrets"
 
 [[plan_decision.plan.task]]
 id = "DT-OFFICE-TASK-0103"
@@ -686,11 +750,11 @@ id = "DT-WORKSPACE-TASK-0791"
 member = "dt-workspace"
 
 [[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0794"
+id = "DT-WORKSPACE-TASK-0792"
 member = "dt-workspace"
 
 [[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0792"
+id = "DT-WORKSPACE-TASK-0794"
 member = "dt-workspace"
 
 [[plan_decision.plan.task]]
@@ -766,13 +830,48 @@ id = "DT-WORKSPACE-TASK-0785"
 member = "dt-workspace"
 
 [[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0561"
-after = "release:dt-workspace"
+before = "task:DT-CONFIG-TASK-0001"
+after = "release:dt-config"
 kind = "release"
 
 [[plan_decision.plan.wait]]
-before = "task:DT-DESKTOP-TASK-0400"
-after = "release:dt-desktop"
+before = "task:DT-CONFIG-TASK-0001"
+after = "task:DT-CONFIG-TASK-0002"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-CONFIG-TASK-0002"
+after = "release:dt-config"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-CONFIG-TASK-0001"
+after = "task:DT-CONFIG-TASK-0006"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-CONFIG-TASK-0002"
+after = "task:DT-CONFIG-TASK-0006"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-CONFIG-TASK-0006"
+after = "release:dt-config"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-CONFIG-TASK-0006"
+after = "task:DT-CONFIG-TASK-0026"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-CONFIG-TASK-0026"
+after = "release:dt-config"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:SKILLS-TASK-0193"
+after = "release:skills"
 kind = "release"
 
 [[plan_decision.plan.wait]]
@@ -941,6 +1040,16 @@ after = "release:dt-workspace"
 kind = "release"
 
 [[plan_decision.plan.wait]]
+before = "task:DT-DESKTOP-TASK-0417"
+after = "release:dt-desktop"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-DESKTOP-TASK-0417"
+after = "task:DT-DESKTOP-TASK-0415"
+kind = "task"
+
+[[plan_decision.plan.wait]]
 before = "task:DT-DESKTOP-TASK-0415"
 after = "release:dt-desktop"
 kind = "release"
@@ -971,18 +1080,48 @@ after = "release:dt-config"
 kind = "release"
 
 [[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0561"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0563"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0622"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0720"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
 before = "task:DT-WORKSPACE-TASK-0721"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0724"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0754"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0755"
 after = "release:dt-workspace"
 kind = "release"
 
 [[plan_decision.plan.wait]]
 before = "task:SKILLS-TASK-0296"
 after = "release:skills"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-DESKTOP-TASK-0417"
-after = "release:dt-desktop"
 kind = "release"
 
 [[plan_decision.plan.wait]]
@@ -994,6 +1133,31 @@ kind = "task"
 before = "task:DT-DESKTOP-TASK-0399"
 after = "release:dt-desktop"
 kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-SECRETS-TASK-0070"
+after = "release:dt-secrets"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-SECRETS-TASK-0418"
+after = "release:dt-secrets"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-SECRETS-TASK-0070"
+after = "task:DT-OFFICE-TASK-0103"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "release:dt-secrets"
+after = "release:dt-office"
+kind = "work"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-SECRETS-TASK-0418"
+after = "task:DT-OFFICE-TASK-0103"
+kind = "task"
 
 [[plan_decision.plan.wait]]
 before = "task:DT-OFFICE-TASK-0103"
@@ -1046,12 +1210,12 @@ after = "release:dt-workspace"
 kind = "release"
 
 [[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0794"
+before = "task:DT-WORKSPACE-TASK-0792"
 after = "release:dt-workspace"
 kind = "release"
 
 [[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0792"
+before = "task:DT-WORKSPACE-TASK-0794"
 after = "release:dt-workspace"
 kind = "release"
 
@@ -1642,41 +1806,103 @@ kind = "crate"
 
 [[plan_decision.plan.revert]]
 member = "dt-desktop"
+commit = "61d6a145d04acff9a174376ec07a8d5224a77421"
+task = "DT-DESKTOP-TASK-0400"
+conflict = []
+pack_files = []
+
+[[plan_decision.plan.revert]]
+member = "dt-desktop"
+commit = "7e3fc6c6f4803b0f02df0e80f56dcab68b155f37"
+task = "DT-DESKTOP-TASK-0400"
+conflict = []
+pack_files = []
+
+[[plan_decision.plan.revert]]
+member = "dt-desktop"
+commit = "c8b8fb9df854698f11de5c90587b3ca67b110acf"
+task = "DT-DESKTOP-TASK-0400"
+conflict = []
+pack_files = []
+
+[[plan_decision.plan.revert]]
+member = "dt-desktop"
+commit = "45fb9a9ff9223d6bd0c216ed99bad7190fefd84a"
+task = "DT-DESKTOP-TASK-0400"
+conflict = []
+pack_files = []
+
+[[plan_decision.plan.revert]]
+member = "dt-desktop"
+commit = "600d7481516e2df2dbed879c695b05bfc60e6f30"
+task = "DT-DESKTOP-TASK-0400"
+conflict = []
+pack_files = []
+
+[[plan_decision.plan.revert]]
+member = "dt-desktop"
+commit = "94cd9c919c5dc987dd96cb18eb9df57d3d162b91"
+task = "DT-DESKTOP-TASK-0400"
+conflict = []
+pack_files = []
+
+[[plan_decision.plan.revert]]
+member = "dt-desktop"
+commit = "f768e2e87e46cd3c770c120762762367b1ccaf46"
+task = "DT-DESKTOP-TASK-0400"
+conflict = []
+pack_files = []
+
+[[plan_decision.plan.revert]]
+member = "dt-desktop"
+commit = "4a20b465e0fc952251bed97427bb87b23b2fe894"
+task = "DT-DESKTOP-TASK-0400"
+conflict = []
+pack_files = []
+
+[[plan_decision.plan.revert]]
+member = "dt-desktop"
 commit = "39da4d97ec521a24c5dcae057e6cb32ed87a3356"
-conflict = ["docs/manuals/DT-DESKTOP-MAN-0002-treemenu/DT-DESKTOP-MAN-0002-treemenu.adoc", "gui-components/treemenu-ui/src/render.rs", "gui-components/treemenu-ui/src/wayland.rs"]
+conflict = []
 pack_files = []
 
 [[plan_decision.plan.revert]]
 member = "dt-desktop"
 commit = "4fa32955f7045ed8d1951a3f629f917f8bc92dc1"
-conflict = ["changelog.d/DT-DESKTOP-TASK-0400.md", "gui-components/treemenu-ui/src/render.rs", "gui/treemenu/src/drawn_tests.rs"]
+conflict = []
 pack_files = []
 
 [[plan_decision.plan.revert]]
 member = "dt-desktop"
 commit = "e07a09cc32bc53dcbe4d14555e89035f9ef10d67"
-conflict = ["changelog.d/DT-DESKTOP-TASK-0400.md", "gui-components/treemenu-ui/src/render.rs"]
+conflict = []
 pack_files = []
 
 [[plan_decision.plan.revert]]
 member = "dt-desktop"
 commit = "9ed25fdce801dc0819bace15dc76b69776b37b7a"
-conflict = ["changelog.d/DT-DESKTOP-TASK-0400.md", "docs/manuals/DT-DESKTOP-MAN-0002-treemenu/DT-DESKTOP-MAN-0002-treemenu.adoc", "gui-components/treemenu-ui/src/render.rs", "gui/treemenu/src/drawn_tests.rs"]
+conflict = []
 pack_files = []
 
 [[plan_decision.plan.outside]]
-task = "DT-WORKSPACE-TASK-0561"
-waits_for = "the developer runs the test of a dongle as a macvtap device on the host"
+task = "DT-CONFIG-TASK-0006"
+waits_for = "dt-workspace's change under handoff 01M97ABC4ZT1H0BAFH2T5KW55G, which lets dt-config's container run its host tests on the host through the workspace daemon; then this session runs wsctl project run-host-test packages with commits 1133598, f9abc7c and 009f331 on next"
 why = "mark"
 
 [[plan_decision.plan.outside]]
-task = "DT-WORKSPACE-TASK-0794"
-waits_for = "the developer's check on the host with the packages of release 14: text of more than one line pasted into a pane of wsmux in GNOME Terminal keeps its line breaks (point 3); the fix is commit 0a9c6c10e115e7d82facbe8616e812af79cc144f"
+task = "DT-CONFIG-TASK-0026"
+waits_for = "The developer runs the checklist of this task on a desktop with dt-config's packages of the release installed, and records the result as a comment on this task"
 why = "mark"
 
 [[plan_decision.plan.outside]]
-task = "DT-WORKSPACE-TASK-0792"
-waits_for = "the developer's check on the host with the packages of release 14: a PNG file of at least 100 kB dragged onto a pane of wsmux in kitty arrives whole in the drop folder (point 3); the fix is commit 77ad7c0608df7b3f164c4132e3088ce348ed6ad7"
+task = "DT-SECRETS-TASK-0070"
+waits_for = "DT-SECRETS-TASK-0402"
+why = "postponed"
+project = "dt-secrets"
+
+[[plan_decision.plan.outside]]
+task = "DT-SECRETS-TASK-0070"
+waits_for = "the developer's login on the NixOS test VM, by the checklist of 2026-12-06"
 why = "mark"
 
 [[plan_decision.plan.adoption]]
