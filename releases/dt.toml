@@ -700,6 +700,11 @@ key = "01M9Z8JKX9JSKY8PYGYC9BGA84"
 to = ["dt-workspace"]
 at = 2026-12-16T11:09:50Z
 
+[[release_told]]
+key = "01M9Z8JKX9JSKY8PYGYC9BGA84"
+to = ["dt-desktop"]
+at = 2026-12-16T11:09:51Z
+
 [[plan_decision]]
 proposal = "dt-office:01M9V46KHNC30VMGXHNWC7NQ9Z"
 number = 14
