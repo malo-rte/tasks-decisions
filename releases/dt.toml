@@ -5300,3 +5300,11 @@ event = "started"
 plan = 2794
 at = 2026-12-16T22:05:33Z
 seq = 2796
+
+[[train]]
+event = "stopped"
+plan = 2794
+member = "dt-embedded"
+reason = "the release of dt-embedded failed; its member reported that the release failed: No step was run: the container of dt-embedded has not been rebuilt since DT-EMBEDDED-TASK-0152 (commit 8e41878 on next) added libssl-dev to the profile dt-embedded-zephyr. /usr/include/openssl/ssl.h is still missing, so step 7, the full test run, would fail at stack-chains and the three tls-openssl checks, after step 6 had already made the release commit on next. The fix is on next already. Please rebuild the dt-embedded container from next, then send the release request again; I then run the full test run with all 97 checks before the release. Nothing was committed or pushed; next is at 8e41878, as on origin."
+at = 2026-12-16T22:07:44Z
+seq = 2800
