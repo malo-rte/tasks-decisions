@@ -412,6 +412,17 @@ postponed = ["DT-SECRETS-TASK-0041", "DT-SECRETS-TASK-0429", "DT-SECRETS-TASK-00
 removed = []
 at = 2026-12-16T07:58:58Z
 
+[[release_started]]
+key = "01M9YZW28FKPT9SJZ8Z07EMSC8"
+member = "dt-arkiv"
+main = "b32a0f9cba79f5a777660967d5e46bd22eab0182"
+approved = ["169ee3064bb96d03ee8025fba19f7db4ebdbd7d9", "adbe0f107cacd9cb4c11164ece00a22110b56ef9", "6797a2e20da0f414a2909c53e312521674938b50"]
+revert = []
+untasked = ["bcf6109d72f98fae07a0c52c93fe836744585120"]
+postponed = []
+removed = []
+at = 2026-12-16T08:35:30Z
+
 [[release_closed]]
 key = "01M9YC5W2XJS1ZXE6E6Y1FX7P7"
 outcome = "released"
