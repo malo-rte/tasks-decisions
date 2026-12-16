@@ -225,6 +225,17 @@ to = 16
 at = 2026-12-14T22:30:10Z
 seq = 2590
 
+[[release_started]]
+key = "01M9YC5W2XJS1ZXE6E6Y1FX7P7"
+member = "skills"
+main = "37b4db9ce75f65204491d73d36aa3e549bb69792"
+approved = ["702f837412813c6b5c7a351752a96d7fdd875989", "99f43f05398d8484732f038ba9c82b2d08c0ba1e", "d6c533f7835cd6515e58a05f7d093f53621da2cd", "a33bd65b98539d3b966a9bd1f1daecd28edd4671"]
+revert = []
+untasked = ["6167015945b2569c0d92703f9d36930b9011c3d6"]
+postponed = []
+removed = []
+at = 2026-12-16T02:51:20Z
+
 [[plan_decision]]
 proposal = "dt-office:01M9V46KHNC30VMGXHNWC7NQ9Z"
 number = 14
