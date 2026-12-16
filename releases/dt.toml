@@ -2642,3 +2642,10 @@ plan = 2663
 member = "dt-shared"
 at = 2026-12-16T11:06:29Z
 seq = 2671
+
+[[train]]
+event = "stopped"
+plan = 2663
+reason = "the developer stopped the release train"
+at = 2026-12-16T11:07:35Z
+seq = 2672
