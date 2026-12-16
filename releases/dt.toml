@@ -5194,3 +5194,9 @@ plan = 2791
 member = "dt-secrets"
 at = 2026-12-16T20:26:50Z
 seq = 2792
+
+[[train]]
+event = "started"
+plan = 2791
+at = 2026-12-16T20:27:12Z
+seq = 2793
