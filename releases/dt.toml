@@ -567,6 +567,12 @@ commits = ["b8e29abf5db5d1a0a168da176d3e58b20dd9cc6c", "4435c93143f95d0f8bd29b13
 at = 2026-12-16T18:44:41Z
 seq = 2727
 
+[[approved]]
+task = "DT-EMBEDDED-TASK-0025"
+commits = ["b8e29abf5db5d1a0a168da176d3e58b20dd9cc6c", "a33c10917a29eeafdaa2b6ae17f9b31eb9d5874e", "eaf74d7323be2b2a03819d80f51ac52f9bbc3baf"]
+at = 2026-12-16T18:44:43Z
+seq = 2728
+
 [[postponed]]
 task = "DT-SECRETS-TASK-0041"
 to = 16
