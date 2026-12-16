@@ -313,6 +313,17 @@ postponed = ["DT-CONFIG-TASK-0026"]
 removed = []
 at = 2026-12-16T03:07:58Z
 
+[[release_started]]
+key = "01M9YD7Q36ZZ3ZHS5EVK9G3H46"
+member = "dt-office"
+main = "b87c08c3aa8437ceef1761f3161bcc75599c3dd3"
+approved = ["da2ad03d15b0066658cf730a3c9b2a2c46e35d72", "e92285801998c9cf0835e31da9ec7886065899fb", "da2ad03d15b0066658cf730a3c9b2a2c46e35d72", "5c54d02887e2ba8ba8398ba8f3eddce1c20a1106", "da2ad03d15b0066658cf730a3c9b2a2c46e35d72", "1a49f3ab352e0815532f624672dbf72e7f4ed5f6", "da2ad03d15b0066658cf730a3c9b2a2c46e35d72", "60b4a7947f0025150d073781eee380f7bdf9ea08", "06f1f24c9a7ead3f7c28a5bcf4a764bb437ec746", "1661f3d63c98443bba7977c606dcc0609173c0e8", "6e60ee31df1a3ea8242b1ccdf594844ea9bb2856"]
+revert = []
+untasked = ["4fbe8a23cd9d38c02945b694bd5709cf4e58f5ea"]
+postponed = []
+removed = []
+at = 2026-12-16T03:09:49Z
+
 [[release_closed]]
 key = "01M9YC5W2XJS1ZXE6E6Y1FX7P7"
 outcome = "released"
