@@ -1059,6 +1059,12 @@ commits = ["dd0f26b7367387ef09ac856c0f6ea83769f7171b"]
 at = 2026-12-17T08:31:28Z
 seq = 2859
 
+[[approved]]
+task = "DT-DESKTOP-TASK-0425"
+commits = ["0ddf426eb5c45895185e88df3d629067eb03e8f4"]
+at = 2026-12-17T08:31:30Z
+seq = 2860
+
 [[postponed]]
 task = "DT-SECRETS-TASK-0041"
 to = 16
