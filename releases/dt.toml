@@ -5532,6 +5532,12 @@ reason = "the developer stopped the release train"
 at = 2026-12-17T02:54:59Z
 seq = 2833
 
+[[train]]
+event = "started"
+plan = 2831
+at = 2026-12-17T02:55:11Z
+seq = 2834
+
 [[bug_fix]]
 task = "DT-SHARED-TASK-0552"
 member = "dt-shared"
