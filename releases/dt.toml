@@ -255,6 +255,17 @@ to = 16
 at = 2026-12-17T19:40:33Z
 seq = 2886
 
+[[release_started]]
+key = "01MA30CNRGFE4M3PM6NW9C1YBM"
+member = "skills"
+main = "d5983c3052ed538aa88aea4d0d363f17c3a6f711"
+approved = ["8cf20b66359303955b55b509598b6bf8b254af1e", "2b529a0f66a419facc08a7578f8e1fab2751d754", "c6e09ce206ff91d39ae9af8c2eb9570fd4b9cbcc", "2120103ba32587cf65bacd4c763420bc53b8a431", "f81fd2b110a7fe3341a66fd0f77d5d11701d6883", "40eb92692587e4c916fa27450e036d4bb8807569", "ce3951114011ec8da9ffe989c0fb4fc9823443b0", "875e727cbe78f06f6c4b5e99f0c0166ecc13c276", "54af55e06f0aa74bb7490c48f9a922323dcd4e37", "1dd6be312c051257017a251280fe87faf4284766", "cb6bd48b57070cfb22654792e720ff88e1bd8961"]
+revert = []
+untasked = ["9995037f8db5bce68c8468a619b2d331ee03c5e5"]
+postponed = ["SKILLS-TASK-0301"]
+removed = []
+at = 2026-12-17T22:01:32Z
+
 [[plan_decision]]
 proposal = "dt-office:01MA2FK8HN091WWXBJSWV5Z19F"
 number = 15
