@@ -2825,3 +2825,14 @@ outcome = "not-joined"
 reason = "the release of dt-shared has ended"
 at = 2026-12-17T00:59:03Z
 seq = 2806
+
+[[bug_fix]]
+task = "DT-WORKSPACE-TASK-0815"
+member = "dt-workspace"
+handoff = "01MA0YHM5XRM0MX5F1CTQVQ5GF"
+from = "dt-office"
+number = 14
+outcome = "not-joined"
+reason = "the release of dt-workspace has ended"
+at = 2026-12-17T02:52:36Z
+seq = 2828
