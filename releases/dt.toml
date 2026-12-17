@@ -1293,6 +1293,17 @@ postponed = []
 removed = []
 at = 2026-12-17T02:55:25Z
 
+[[release_started]]
+key = "01MA11Q4WC40S3C8SQHZ67K3EG"
+member = "dt-secrets"
+main = "f1619303b186dc6f88c20b8c6de535700c2fc444"
+approved = ["6da1e4cf66556858d2454fcde61059d4a29845c3"]
+revert = ["984ad067e2575cf73a7fad838b471f4792ff9ace", "ccef30c5b110be4a8c7df50ff0d1d202182a5560"]
+untasked = ["c90e5601cd75bf97e8efea33bd1f17a4fca11038"]
+postponed = ["DT-SECRETS-TASK-0041"]
+removed = ["DT-SECRETS-TASK-0402", "DT-SECRETS-TASK-0403", "DT-SECRETS-TASK-0429"]
+at = 2026-12-17T03:46:15Z
+
 [[release_closed]]
 key = "01M9YC5W2XJS1ZXE6E6Y1FX7P7"
 outcome = "released"
