@@ -1,5 +1,5 @@
 number = 14
-tasks = ["DT-EMBEDDED-TASK-0001", "DT-EMBEDDED-TASK-0003", "DT-EMBEDDED-TASK-0004", "DT-EMBEDDED-TASK-0005", "DT-EMBEDDED-TASK-0006", "DT-EMBEDDED-TASK-0007", "DT-EMBEDDED-TASK-0040", "DT-EMBEDDED-TASK-0008", "DT-EMBEDDED-TASK-0009", "DT-EMBEDDED-TASK-0010", "DT-EMBEDDED-TASK-0012", "DT-EMBEDDED-TASK-0013", "DT-EMBEDDED-TASK-0014", "DT-EMBEDDED-TASK-0015", "DT-EMBEDDED-TASK-0016", "DT-EMBEDDED-TASK-0017", "DT-EMBEDDED-TASK-0002", "DT-EMBEDDED-TASK-0018", "DT-EMBEDDED-TASK-0019", "DT-EMBEDDED-TASK-0020", "DT-EMBEDDED-TASK-0021", "DT-EMBEDDED-TASK-0022", "DT-EMBEDDED-TASK-0023", "DT-EMBEDDED-TASK-0024", "DT-EMBEDDED-TASK-0025", "DT-EMBEDDED-TASK-0026", "DT-EMBEDDED-TASK-0027", "DT-EMBEDDED-TASK-0038", "DT-EMBEDDED-TASK-0041", "DT-EMBEDDED-TASK-0011", "DT-EMBEDDED-TASK-0043", "DT-EMBEDDED-TASK-0044", "DT-EMBEDDED-TASK-0049", "DT-EMBEDDED-TASK-0045", "DT-EMBEDDED-TASK-0046", "DT-EMBEDDED-TASK-0047", "DT-EMBEDDED-TASK-0050", "DT-EMBEDDED-TASK-0051", "DT-EMBEDDED-TASK-0052", "DT-EMBEDDED-TASK-0053", "DT-EMBEDDED-TASK-0054", "DT-EMBEDDED-TASK-0055", "DT-EMBEDDED-TASK-0056", "DT-EMBEDDED-TASK-0057", "DT-EMBEDDED-TASK-0063", "DT-EMBEDDED-TASK-0042", "DT-EMBEDDED-TASK-0077", "DT-EMBEDDED-TASK-0079", "DT-EMBEDDED-TASK-0085", "DT-LAB-TASK-0001", "DT-LAB-TASK-0004", "DT-EMBEDDED-TASK-0103", "DT-EMBEDDED-TASK-0058", "DT-EMBEDDED-TASK-0059", "DT-EMBEDDED-TASK-0060", "DT-EMBEDDED-TASK-0061", "DT-EMBEDDED-TASK-0062", "DT-EMBEDDED-TASK-0081", "DT-EMBEDDED-TASK-0087", "DT-EMBEDDED-TASK-0100", "DT-EMBEDDED-TASK-0104", "DT-LAB-TASK-0007", "DT-LAB-TASK-0008", "DT-EMBEDDED-TASK-0105", "DT-EMBEDDED-TASK-0078", "DT-EMBEDDED-TASK-0109", "DT-EMBEDDED-TASK-0110", "DT-EMBEDDED-TASK-0113", "DT-LAB-TASK-0009", "DT-EMBEDDED-TASK-0114", "DT-EMBEDDED-TASK-0065", "DT-EMBEDDED-TASK-0066", "DT-EMBEDDED-TASK-0068", "DT-EMBEDDED-TASK-0069", "DT-EMBEDDED-TASK-0071", "DT-EMBEDDED-TASK-0072", "DT-EMBEDDED-TASK-0073", "DT-EMBEDDED-TASK-0076", "DT-EMBEDDED-TASK-0075", "DT-EMBEDDED-TASK-0082", "DT-EMBEDDED-TASK-0083", "DT-EMBEDDED-TASK-0084", "DT-EMBEDDED-TASK-0086", "DT-EMBEDDED-TASK-0089", "DT-EMBEDDED-TASK-0090", "DT-EMBEDDED-TASK-0091", "DT-EMBEDDED-TASK-0095", "DT-EMBEDDED-TASK-0096", "DT-EMBEDDED-TASK-0092", "DT-EMBEDDED-TASK-0102", "DT-EMBEDDED-TASK-0106", "DT-LAB-TASK-0010", "DT-EMBEDDED-TASK-0118", "DT-EMBEDDED-TASK-0121", "DT-EMBEDDED-TASK-0122", "DT-EMBEDDED-TASK-0124", "DT-LAB-TASK-0005", "DT-EMBEDDED-TASK-0125", "DT-EMBEDDED-TASK-0133", "DT-EMBEDDED-TASK-0134", "DT-LAB-TASK-0003", "DT-LAB-TASK-0002", "DT-LAB-TASK-0012", "DT-LAB-TASK-0013", "DT-LAB-TASK-0014", "DT-LAB-TASK-0016", "DT-EMBEDDED-TASK-0139", "DT-LAB-TASK-0017", "DT-EMBEDDED-TASK-0140", "DT-LAB-TASK-0015", "DT-LAB-TASK-0018", "DT-LAB-TASK-0019", "DT-LAB-TASK-0020", "DT-LAB-TASK-0021", "DT-LAB-TASK-0023", "DT-EMBEDDED-TASK-0144", "DT-ARKIV-TASK-0019", "DT-DESKTOP-TASK-0013", "DT-EMBEDDED-TASK-0141", "DT-DESKTOP-TASK-0125", "DT-DESKTOP-TASK-0126", "DT-DESKTOP-TASK-0127", "DT-DESKTOP-TASK-0129", "DT-SECRETS-TASK-0125", "DT-SECRETS-TASK-0148", "DT-SECRETS-TASK-0144", "DT-SECRETS-TASK-0150", "DT-CONFIG-TASK-0034", "SKILLS-TASK-0291", "SKILLS-TASK-0292", "SKILLS-TASK-0293", "DT-WORKSPACE-TASK-0777", "DT-WORKSPACE-TASK-0776", "DT-CONFIG-TASK-0036", "DT-OFFICE-TASK-0122", "DT-OFFICE-TASK-0125", "DT-SHARED-TASK-0544", "DT-WORKSPACE-TASK-0780", "DT-DESKTOP-TASK-0415", "DT-WORKSPACE-TASK-0781", "DT-CONFIG-TASK-0037", "DT-SECRETS-TASK-0041", "DT-WORKSPACE-TASK-0340", "DT-WORKSPACE-TASK-0341", "DT-DESKTOP-TASK-0039", "DT-DESKTOP-TASK-0056", "DT-NET-TASK-0004", "DT-NET-TASK-0005", "DT-CONFIG-TASK-0026", "DT-WORKSPACE-TASK-0561", "DT-WORKSPACE-TASK-0563", "DT-WORKSPACE-TASK-0622", "DT-WORKSPACE-TASK-0720", "DT-WORKSPACE-TASK-0721", "DT-WORKSPACE-TASK-0724", "DT-WORKSPACE-TASK-0754", "DT-WORKSPACE-TASK-0755", "SKILLS-TASK-0296", "DT-DESKTOP-TASK-0399", "DT-OFFICE-TASK-0103", "DT-OFFICE-TASK-0109", "DT-OFFICE-TASK-0126", "DT-WORKSPACE-TASK-0783", "DT-WORKSPACE-TASK-0782", "DT-INSTALL-TASK-0001", "DT-SHARED-TASK-0549", "DT-WORKSPACE-TASK-0788", "DT-WORKSPACE-TASK-0789", "DT-WORKSPACE-TASK-0790", "DT-WORKSPACE-TASK-0791", "DT-WORKSPACE-TASK-0792", "DT-WORKSPACE-TASK-0794", "DT-SHARED-TASK-0550", "DT-DESKTOP-TASK-0400", "DT-SHARED-TASK-0551", "DT-ARKIV-TASK-0249", "DT-SECRETS-TASK-0459", "DT-EMBEDDED-TASK-0148", "DT-EMBEDDED-TASK-0149", "DT-EMBEDDED-TASK-0145", "DT-EMBEDDED-TASK-0064", "DT-EMBEDDED-TASK-0067", "DT-EMBEDDED-TASK-0098", "DT-EMBEDDED-TASK-0116", "DT-EMBEDDED-TASK-0117", "DT-EMBEDDED-TASK-0120", "DT-EMBEDDED-TASK-0123", "DT-EMBEDDED-TASK-0128", "DT-EMBEDDED-TASK-0129", "DT-EMBEDDED-TASK-0130", "DT-EMBEDDED-TASK-0131", "DT-EMBEDDED-TASK-0132", "DT-EMBEDDED-TASK-0151", "DT-EMBEDDED-TASK-0152", "DT-SHARED-TASK-0552"]
+tasks = ["DT-EMBEDDED-TASK-0001", "DT-EMBEDDED-TASK-0003", "DT-EMBEDDED-TASK-0004", "DT-EMBEDDED-TASK-0005", "DT-EMBEDDED-TASK-0006", "DT-EMBEDDED-TASK-0007", "DT-EMBEDDED-TASK-0040", "DT-EMBEDDED-TASK-0008", "DT-EMBEDDED-TASK-0009", "DT-EMBEDDED-TASK-0010", "DT-EMBEDDED-TASK-0012", "DT-EMBEDDED-TASK-0013", "DT-EMBEDDED-TASK-0014", "DT-EMBEDDED-TASK-0015", "DT-EMBEDDED-TASK-0016", "DT-EMBEDDED-TASK-0017", "DT-EMBEDDED-TASK-0002", "DT-EMBEDDED-TASK-0018", "DT-EMBEDDED-TASK-0019", "DT-EMBEDDED-TASK-0020", "DT-EMBEDDED-TASK-0021", "DT-EMBEDDED-TASK-0022", "DT-EMBEDDED-TASK-0023", "DT-EMBEDDED-TASK-0024", "DT-EMBEDDED-TASK-0025", "DT-EMBEDDED-TASK-0026", "DT-EMBEDDED-TASK-0027", "DT-EMBEDDED-TASK-0038", "DT-EMBEDDED-TASK-0041", "DT-EMBEDDED-TASK-0011", "DT-EMBEDDED-TASK-0043", "DT-EMBEDDED-TASK-0044", "DT-EMBEDDED-TASK-0049", "DT-EMBEDDED-TASK-0045", "DT-EMBEDDED-TASK-0046", "DT-EMBEDDED-TASK-0047", "DT-EMBEDDED-TASK-0050", "DT-EMBEDDED-TASK-0051", "DT-EMBEDDED-TASK-0052", "DT-EMBEDDED-TASK-0053", "DT-EMBEDDED-TASK-0054", "DT-EMBEDDED-TASK-0055", "DT-EMBEDDED-TASK-0056", "DT-EMBEDDED-TASK-0057", "DT-EMBEDDED-TASK-0063", "DT-EMBEDDED-TASK-0042", "DT-EMBEDDED-TASK-0077", "DT-EMBEDDED-TASK-0079", "DT-EMBEDDED-TASK-0085", "DT-LAB-TASK-0001", "DT-LAB-TASK-0004", "DT-EMBEDDED-TASK-0103", "DT-EMBEDDED-TASK-0058", "DT-EMBEDDED-TASK-0059", "DT-EMBEDDED-TASK-0060", "DT-EMBEDDED-TASK-0061", "DT-EMBEDDED-TASK-0062", "DT-EMBEDDED-TASK-0081", "DT-EMBEDDED-TASK-0087", "DT-EMBEDDED-TASK-0100", "DT-EMBEDDED-TASK-0104", "DT-LAB-TASK-0007", "DT-LAB-TASK-0008", "DT-EMBEDDED-TASK-0105", "DT-EMBEDDED-TASK-0078", "DT-EMBEDDED-TASK-0109", "DT-EMBEDDED-TASK-0110", "DT-EMBEDDED-TASK-0113", "DT-LAB-TASK-0009", "DT-EMBEDDED-TASK-0114", "DT-EMBEDDED-TASK-0065", "DT-EMBEDDED-TASK-0066", "DT-EMBEDDED-TASK-0068", "DT-EMBEDDED-TASK-0069", "DT-EMBEDDED-TASK-0071", "DT-EMBEDDED-TASK-0072", "DT-EMBEDDED-TASK-0073", "DT-EMBEDDED-TASK-0076", "DT-EMBEDDED-TASK-0075", "DT-EMBEDDED-TASK-0082", "DT-EMBEDDED-TASK-0083", "DT-EMBEDDED-TASK-0084", "DT-EMBEDDED-TASK-0086", "DT-EMBEDDED-TASK-0089", "DT-EMBEDDED-TASK-0090", "DT-EMBEDDED-TASK-0091", "DT-EMBEDDED-TASK-0095", "DT-EMBEDDED-TASK-0096", "DT-EMBEDDED-TASK-0092", "DT-EMBEDDED-TASK-0102", "DT-EMBEDDED-TASK-0106", "DT-LAB-TASK-0010", "DT-EMBEDDED-TASK-0118", "DT-EMBEDDED-TASK-0121", "DT-EMBEDDED-TASK-0122", "DT-EMBEDDED-TASK-0124", "DT-LAB-TASK-0005", "DT-EMBEDDED-TASK-0125", "DT-EMBEDDED-TASK-0133", "DT-EMBEDDED-TASK-0134", "DT-LAB-TASK-0003", "DT-LAB-TASK-0002", "DT-LAB-TASK-0012", "DT-LAB-TASK-0013", "DT-LAB-TASK-0014", "DT-LAB-TASK-0016", "DT-EMBEDDED-TASK-0139", "DT-LAB-TASK-0017", "DT-EMBEDDED-TASK-0140", "DT-LAB-TASK-0015", "DT-LAB-TASK-0018", "DT-LAB-TASK-0019", "DT-LAB-TASK-0020", "DT-LAB-TASK-0021", "DT-LAB-TASK-0023", "DT-EMBEDDED-TASK-0144", "DT-ARKIV-TASK-0019", "DT-DESKTOP-TASK-0013", "DT-EMBEDDED-TASK-0141", "DT-DESKTOP-TASK-0125", "DT-DESKTOP-TASK-0126", "DT-DESKTOP-TASK-0127", "DT-DESKTOP-TASK-0129", "DT-SECRETS-TASK-0125", "DT-SECRETS-TASK-0148", "DT-SECRETS-TASK-0144", "DT-SECRETS-TASK-0150", "DT-CONFIG-TASK-0034", "SKILLS-TASK-0291", "SKILLS-TASK-0292", "SKILLS-TASK-0293", "DT-WORKSPACE-TASK-0777", "DT-WORKSPACE-TASK-0776", "DT-CONFIG-TASK-0036", "DT-OFFICE-TASK-0122", "DT-OFFICE-TASK-0125", "DT-SHARED-TASK-0544", "DT-WORKSPACE-TASK-0780", "DT-DESKTOP-TASK-0415", "DT-WORKSPACE-TASK-0781", "DT-CONFIG-TASK-0037", "DT-SECRETS-TASK-0041", "DT-WORKSPACE-TASK-0340", "DT-WORKSPACE-TASK-0341", "DT-DESKTOP-TASK-0039", "DT-DESKTOP-TASK-0056", "DT-NET-TASK-0004", "DT-NET-TASK-0005", "DT-CONFIG-TASK-0026", "DT-WORKSPACE-TASK-0561", "DT-WORKSPACE-TASK-0563", "DT-WORKSPACE-TASK-0622", "DT-WORKSPACE-TASK-0720", "DT-WORKSPACE-TASK-0721", "DT-WORKSPACE-TASK-0724", "DT-WORKSPACE-TASK-0754", "DT-WORKSPACE-TASK-0755", "SKILLS-TASK-0296", "DT-DESKTOP-TASK-0399", "DT-OFFICE-TASK-0103", "DT-OFFICE-TASK-0109", "DT-OFFICE-TASK-0126", "DT-WORKSPACE-TASK-0783", "DT-WORKSPACE-TASK-0782", "DT-INSTALL-TASK-0001", "DT-SHARED-TASK-0549", "DT-WORKSPACE-TASK-0788", "DT-WORKSPACE-TASK-0789", "DT-WORKSPACE-TASK-0790", "DT-WORKSPACE-TASK-0791", "DT-WORKSPACE-TASK-0792", "DT-WORKSPACE-TASK-0794", "DT-SHARED-TASK-0550", "DT-DESKTOP-TASK-0400", "DT-SHARED-TASK-0551", "DT-ARKIV-TASK-0249", "DT-SECRETS-TASK-0459", "DT-EMBEDDED-TASK-0148", "DT-EMBEDDED-TASK-0149", "DT-EMBEDDED-TASK-0145", "DT-EMBEDDED-TASK-0064", "DT-EMBEDDED-TASK-0067", "DT-EMBEDDED-TASK-0098", "DT-EMBEDDED-TASK-0116", "DT-EMBEDDED-TASK-0117", "DT-EMBEDDED-TASK-0120", "DT-EMBEDDED-TASK-0123", "DT-EMBEDDED-TASK-0128", "DT-EMBEDDED-TASK-0129", "DT-EMBEDDED-TASK-0130", "DT-EMBEDDED-TASK-0131", "DT-EMBEDDED-TASK-0132", "DT-EMBEDDED-TASK-0151", "DT-EMBEDDED-TASK-0152", "DT-SHARED-TASK-0552", "DT-SHARED-TASK-0546"]
 stories = ["DT-STORY-0007"]
 scope = ["dt-office", "skills", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded", "dt-config", "dt-net", "dt-install"]
 
@@ -1784,14 +1784,23 @@ by = "Mats Loman <mats.loman@rte.se>"
 at = 2026-12-17T02:10:09Z
 seq = 2820
 
+[[plan_decision]]
+proposal = "dt-office:01M9V46KHNC30VMGXHNWC7NQ9Z"
+number = 14
+outcome = "edited"
+reason = "Choose DT-SHARED-TASK-0546 for the next release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-17T02:12:41Z
+seq = 2822
+
 [plan_decision.plan]
 product = "dt"
 number = 14
 by = "dt-office"
-at = 2026-12-17T02:10:08Z
+at = 2026-12-17T02:12:41Z
 stories = []
-order = ["skills", "dt-shared", "dt-workspace", "dt-secrets", "dt-office", "dt-arkiv", "dt-desktop", "dt-embedded", "dt-config", "dt-net", "dt-install"]
-critical_path = ["task:DT-EMBEDDED-TASK-0005", "task:DT-EMBEDDED-TASK-0022", "task:DT-EMBEDDED-TASK-0058", "task:DT-EMBEDDED-TASK-0024", "task:DT-EMBEDDED-TASK-0061", "task:DT-EMBEDDED-TASK-0073", "task:DT-EMBEDDED-TASK-0125", "task:DT-EMBEDDED-TASK-0121", "task:DT-EMBEDDED-TASK-0122", "task:DT-EMBEDDED-TASK-0123", "task:DT-EMBEDDED-TASK-0116", "task:DT-EMBEDDED-TASK-0117", "release:dt-embedded"]
+order = ["dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-config", "dt-net", "dt-install"]
+critical_path = ["task:DT-SHARED-TASK-0552", "release:dt-shared", "adoption:dt-secrets:dt-shared", "release:dt-secrets", "adoption:dt-arkiv:dt-shared", "release:dt-arkiv", "task:DT-DESKTOP-TASK-0420", "task:DT-DESKTOP-TASK-0417", "task:DT-DESKTOP-TASK-0415", "release:dt-desktop"]
 
 [plan_decision.plan.base]
 dt-arkiv = "258cbcf9f04e8dfa837061d1a5b30c09a1371c68"
@@ -1811,27 +1820,7 @@ id = "DT-WORKSPACE-TASK-0340"
 member = "dt-workspace"
 
 [[plan_decision.plan.task]]
-id = "DT-NET-TASK-0001"
-member = "dt-net"
-
-[[plan_decision.plan.task]]
-id = "DT-NET-TASK-0002"
-member = "dt-net"
-
-[[plan_decision.plan.task]]
-id = "DT-NET-TASK-0003"
-member = "dt-net"
-
-[[plan_decision.plan.task]]
-id = "DT-NET-TASK-0020"
-member = "dt-net"
-
-[[plan_decision.plan.task]]
 id = "DT-NET-TASK-0004"
-member = "dt-net"
-
-[[plan_decision.plan.task]]
-id = "DT-NET-TASK-0021"
 member = "dt-net"
 
 [[plan_decision.plan.task]]
@@ -1839,408 +1828,8 @@ id = "DT-NET-TASK-0005"
 member = "dt-net"
 
 [[plan_decision.plan.task]]
-id = "DT-CONFIG-TASK-0001"
-member = "dt-config"
-
-[[plan_decision.plan.task]]
-id = "DT-CONFIG-TASK-0002"
-member = "dt-config"
-
-[[plan_decision.plan.task]]
-id = "DT-CONFIG-TASK-0006"
-member = "dt-config"
-
-[[plan_decision.plan.task]]
 id = "DT-CONFIG-TASK-0026"
 member = "dt-config"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0020"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0001"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0003"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0004"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0005"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0006"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0007"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0040"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0008"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0009"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0010"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0012"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0013"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0014"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0015"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0016"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0060"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0022"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0023"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0024"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0025"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0026"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0058"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0059"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0017"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0011"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0018"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0019"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0002"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0021"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0027"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0038"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0041"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0043"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0044"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0049"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0045"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0046"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0047"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0050"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0051"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0052"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0053"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0054"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0055"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0056"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0057"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0063"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0042"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0077"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0079"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0085"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0103"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0061"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0062"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0081"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0087"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0100"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0104"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0105"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0078"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0109"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0110"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0113"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0114"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0068"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0065"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0066"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0076"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0069"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0071"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0072"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0073"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0075"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0084"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0082"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0083"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0086"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0089"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0091"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0090"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0096"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0095"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0092"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0102"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0106"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0118"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0125"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0121"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0122"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0124"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0133"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0134"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "SKILLS-TASK-0193"
-member = "skills"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0139"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0140"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0144"
-member = "dt-embedded"
 
 [[plan_decision.plan.task]]
 id = "DT-ARKIV-TASK-0019"
@@ -2249,10 +1838,6 @@ member = "dt-arkiv"
 [[plan_decision.plan.task]]
 id = "DT-DESKTOP-TASK-0013"
 member = "dt-desktop"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0141"
-member = "dt-embedded"
 
 [[plan_decision.plan.task]]
 id = "DT-DESKTOP-TASK-0125"
@@ -2287,58 +1872,6 @@ id = "DT-SECRETS-TASK-0150"
 member = "dt-secrets"
 
 [[plan_decision.plan.task]]
-id = "DT-CONFIG-TASK-0034"
-member = "dt-config"
-
-[[plan_decision.plan.task]]
-id = "SKILLS-TASK-0291"
-member = "skills"
-
-[[plan_decision.plan.task]]
-id = "SKILLS-TASK-0292"
-member = "skills"
-
-[[plan_decision.plan.task]]
-id = "SKILLS-TASK-0293"
-member = "skills"
-
-[[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0777"
-member = "dt-workspace"
-
-[[plan_decision.plan.task]]
-id = "DT-SHARED-TASK-0548"
-member = "dt-shared"
-
-[[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0784"
-member = "dt-workspace"
-
-[[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0776"
-member = "dt-workspace"
-
-[[plan_decision.plan.task]]
-id = "DT-CONFIG-TASK-0036"
-member = "dt-config"
-
-[[plan_decision.plan.task]]
-id = "DT-OFFICE-TASK-0122"
-member = "dt-office"
-
-[[plan_decision.plan.task]]
-id = "DT-OFFICE-TASK-0125"
-member = "dt-office"
-
-[[plan_decision.plan.task]]
-id = "DT-SHARED-TASK-0544"
-member = "dt-shared"
-
-[[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0780"
-member = "dt-workspace"
-
-[[plan_decision.plan.task]]
 id = "DT-DESKTOP-TASK-0418"
 member = "dt-desktop"
 
@@ -2359,22 +1892,6 @@ id = "DT-DESKTOP-TASK-0415"
 member = "dt-desktop"
 
 [[plan_decision.plan.task]]
-id = "DT-SHARED-TASK-0549"
-member = "dt-shared"
-
-[[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0781"
-member = "dt-workspace"
-
-[[plan_decision.plan.task]]
-id = "DT-CONFIG-TASK-0037"
-member = "dt-config"
-
-[[plan_decision.plan.task]]
-id = "DT-SECRETS-TASK-0401"
-member = "dt-secrets"
-
-[[plan_decision.plan.task]]
 id = "DT-SECRETS-TASK-0041"
 member = "dt-secrets"
 
@@ -2383,252 +1900,24 @@ id = "DT-WORKSPACE-TASK-0341"
 member = "dt-workspace"
 
 [[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0561"
-member = "dt-workspace"
-
-[[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0563"
-member = "dt-workspace"
-
-[[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0622"
-member = "dt-workspace"
-
-[[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0720"
-member = "dt-workspace"
-
-[[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0721"
-member = "dt-workspace"
-
-[[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0724"
-member = "dt-workspace"
-
-[[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0754"
-member = "dt-workspace"
-
-[[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0755"
-member = "dt-workspace"
-
-[[plan_decision.plan.task]]
-id = "SKILLS-TASK-0296"
-member = "skills"
-
-[[plan_decision.plan.task]]
 id = "DT-SECRETS-TASK-0402"
 member = "dt-secrets"
-
-[[plan_decision.plan.task]]
-id = "DT-SECRETS-TASK-0070"
-member = "dt-secrets"
-
-[[plan_decision.plan.task]]
-id = "DT-SECRETS-TASK-0418"
-member = "dt-secrets"
-
-[[plan_decision.plan.task]]
-id = "DT-OFFICE-TASK-0103"
-member = "dt-office"
-
-[[plan_decision.plan.task]]
-id = "DT-OFFICE-TASK-0109"
-member = "dt-office"
-
-[[plan_decision.plan.task]]
-id = "DT-OFFICE-TASK-0126"
-member = "dt-office"
-
-[[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0783"
-member = "dt-workspace"
-
-[[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0782"
-member = "dt-workspace"
-
-[[plan_decision.plan.task]]
-id = "DT-INSTALL-TASK-0001"
-member = "dt-install"
-
-[[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0788"
-member = "dt-workspace"
-
-[[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0789"
-member = "dt-workspace"
-
-[[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0790"
-member = "dt-workspace"
-
-[[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0791"
-member = "dt-workspace"
-
-[[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0792"
-member = "dt-workspace"
-
-[[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0794"
-member = "dt-workspace"
-
-[[plan_decision.plan.task]]
-id = "DT-SHARED-TASK-0550"
-member = "dt-shared"
 
 [[plan_decision.plan.task]]
 id = "DT-DESKTOP-TASK-0400"
 member = "dt-desktop"
 
 [[plan_decision.plan.task]]
-id = "DT-SHARED-TASK-0551"
-member = "dt-shared"
-
-[[plan_decision.plan.task]]
-id = "DT-ARKIV-TASK-0249"
-member = "dt-arkiv"
-
-[[plan_decision.plan.task]]
-id = "DT-SECRETS-TASK-0459"
-member = "dt-secrets"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0148"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0149"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0145"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0064"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0067"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0098"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0123"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0128"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0116"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0117"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0120"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0129"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0130"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0131"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0132"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0151"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
-id = "DT-EMBEDDED-TASK-0152"
-member = "dt-embedded"
-
-[[plan_decision.plan.task]]
 id = "DT-SHARED-TASK-0552"
 member = "dt-shared"
 
 [[plan_decision.plan.task]]
-id = "DT-ARKIV-TASK-0246"
-member = "dt-arkiv"
-
-[[plan_decision.plan.task]]
-id = "DT-ARKIV-TASK-0247"
-member = "dt-arkiv"
-
-[[plan_decision.plan.task]]
-id = "DT-ARKIV-TASK-0248"
-member = "dt-arkiv"
-
-[[plan_decision.plan.task]]
-id = "DT-CONFIG-TASK-0035"
-member = "dt-config"
-
-[[plan_decision.plan.task]]
-id = "DT-CONFIG-TASK-0038"
-member = "dt-config"
+id = "DT-SHARED-TASK-0546"
+member = "dt-shared"
 
 [[plan_decision.plan.task]]
 id = "DT-DESKTOP-TASK-0421"
 member = "dt-desktop"
-
-[[plan_decision.plan.task]]
-id = "DT-INSTALL-TASK-0002"
-member = "dt-install"
-
-[[plan_decision.plan.task]]
-id = "DT-NET-TASK-0049"
-member = "dt-net"
-
-[[plan_decision.plan.task]]
-id = "DT-NET-TASK-0050"
-member = "dt-net"
-
-[[plan_decision.plan.task]]
-id = "DT-NET-TASK-0051"
-member = "dt-net"
-
-[[plan_decision.plan.task]]
-id = "DT-OFFICE-TASK-0127"
-member = "dt-office"
-
-[[plan_decision.plan.task]]
-id = "DT-SECRETS-TASK-0456"
-member = "dt-secrets"
-
-[[plan_decision.plan.task]]
-id = "DT-SECRETS-TASK-0457"
-member = "dt-secrets"
-
-[[plan_decision.plan.task]]
-id = "DT-SHARED-TASK-0545"
-member = "dt-shared"
-
-[[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0785"
-member = "dt-workspace"
 
 [[plan_decision.plan.wait]]
 before = "task:DT-WORKSPACE-TASK-0340"
@@ -2636,89 +1925,9 @@ after = "release:dt-workspace"
 kind = "release"
 
 [[plan_decision.plan.wait]]
-before = "task:DT-NET-TASK-0001"
-after = "release:dt-net"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-NET-TASK-0001"
-after = "task:DT-NET-TASK-0002"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-NET-TASK-0002"
-after = "release:dt-net"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-NET-TASK-0003"
-after = "release:dt-net"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-NET-TASK-0002"
-after = "task:DT-NET-TASK-0020"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-NET-TASK-0003"
-after = "task:DT-NET-TASK-0020"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-NET-TASK-0020"
-after = "release:dt-net"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-NET-TASK-0002"
-after = "task:DT-NET-TASK-0004"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-NET-TASK-0003"
-after = "task:DT-NET-TASK-0004"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-NET-TASK-0020"
-after = "task:DT-NET-TASK-0004"
-kind = "task"
-
-[[plan_decision.plan.wait]]
 before = "task:DT-NET-TASK-0004"
 after = "release:dt-net"
 kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-NET-TASK-0002"
-after = "task:DT-NET-TASK-0021"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-NET-TASK-0003"
-after = "task:DT-NET-TASK-0021"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-NET-TASK-0021"
-after = "release:dt-net"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-NET-TASK-0002"
-after = "task:DT-NET-TASK-0005"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-NET-TASK-0003"
-after = "task:DT-NET-TASK-0005"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-NET-TASK-0021"
-after = "task:DT-NET-TASK-0005"
-kind = "task"
 
 [[plan_decision.plan.wait]]
 before = "task:DT-NET-TASK-0005"
@@ -2726,1018 +1935,8 @@ after = "release:dt-net"
 kind = "release"
 
 [[plan_decision.plan.wait]]
-before = "task:DT-CONFIG-TASK-0001"
-after = "release:dt-config"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-CONFIG-TASK-0001"
-after = "task:DT-CONFIG-TASK-0002"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-CONFIG-TASK-0002"
-after = "release:dt-config"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-CONFIG-TASK-0001"
-after = "task:DT-CONFIG-TASK-0006"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-CONFIG-TASK-0002"
-after = "task:DT-CONFIG-TASK-0006"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-CONFIG-TASK-0006"
-after = "release:dt-config"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-CONFIG-TASK-0006"
-after = "task:DT-CONFIG-TASK-0026"
-kind = "task"
-
-[[plan_decision.plan.wait]]
 before = "task:DT-CONFIG-TASK-0026"
 after = "release:dt-config"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0020"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0020"
-after = "task:DT-EMBEDDED-TASK-0001"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0001"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0003"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0020"
-after = "task:DT-EMBEDDED-TASK-0004"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0004"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0005"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0006"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0007"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0040"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0008"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0009"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0010"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0012"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0013"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0014"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0015"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0016"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0022"
-after = "task:DT-EMBEDDED-TASK-0060"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0059"
-after = "task:DT-EMBEDDED-TASK-0060"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0060"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0005"
-after = "task:DT-EMBEDDED-TASK-0022"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0006"
-after = "task:DT-EMBEDDED-TASK-0022"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0022"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0007"
-after = "task:DT-EMBEDDED-TASK-0023"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0022"
-after = "task:DT-EMBEDDED-TASK-0023"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0058"
-after = "task:DT-EMBEDDED-TASK-0023"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0023"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0010"
-after = "task:DT-EMBEDDED-TASK-0024"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0022"
-after = "task:DT-EMBEDDED-TASK-0024"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0058"
-after = "task:DT-EMBEDDED-TASK-0024"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0024"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0012"
-after = "task:DT-EMBEDDED-TASK-0025"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0022"
-after = "task:DT-EMBEDDED-TASK-0025"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0059"
-after = "task:DT-EMBEDDED-TASK-0025"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0060"
-after = "task:DT-EMBEDDED-TASK-0025"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0025"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0013"
-after = "task:DT-EMBEDDED-TASK-0026"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0022"
-after = "task:DT-EMBEDDED-TASK-0026"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0024"
-after = "task:DT-EMBEDDED-TASK-0026"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0058"
-after = "task:DT-EMBEDDED-TASK-0026"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0026"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0022"
-after = "task:DT-EMBEDDED-TASK-0058"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0058"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0022"
-after = "task:DT-EMBEDDED-TASK-0059"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0059"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0022"
-after = "task:DT-EMBEDDED-TASK-0017"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0023"
-after = "task:DT-EMBEDDED-TASK-0017"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0024"
-after = "task:DT-EMBEDDED-TASK-0017"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0025"
-after = "task:DT-EMBEDDED-TASK-0017"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0026"
-after = "task:DT-EMBEDDED-TASK-0017"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0058"
-after = "task:DT-EMBEDDED-TASK-0017"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0059"
-after = "task:DT-EMBEDDED-TASK-0017"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0017"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0011"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0018"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0005"
-after = "task:DT-EMBEDDED-TASK-0019"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0006"
-after = "task:DT-EMBEDDED-TASK-0019"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0007"
-after = "task:DT-EMBEDDED-TASK-0019"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0008"
-after = "task:DT-EMBEDDED-TASK-0019"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0009"
-after = "task:DT-EMBEDDED-TASK-0019"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0010"
-after = "task:DT-EMBEDDED-TASK-0019"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0011"
-after = "task:DT-EMBEDDED-TASK-0019"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0012"
-after = "task:DT-EMBEDDED-TASK-0019"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0013"
-after = "task:DT-EMBEDDED-TASK-0019"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0014"
-after = "task:DT-EMBEDDED-TASK-0019"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0015"
-after = "task:DT-EMBEDDED-TASK-0019"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0016"
-after = "task:DT-EMBEDDED-TASK-0019"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0018"
-after = "task:DT-EMBEDDED-TASK-0019"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0019"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0019"
-after = "task:DT-EMBEDDED-TASK-0002"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0002"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0021"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0021"
-after = "task:DT-EMBEDDED-TASK-0027"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0027"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0038"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0041"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0043"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0044"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0049"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0045"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0046"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0047"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0050"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0051"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0052"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0053"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0054"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0055"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0056"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0057"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0063"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0042"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0023"
-after = "task:DT-EMBEDDED-TASK-0077"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0077"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0079"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0085"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0103"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0022"
-after = "task:DT-EMBEDDED-TASK-0061"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0024"
-after = "task:DT-EMBEDDED-TASK-0061"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0059"
-after = "task:DT-EMBEDDED-TASK-0061"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0061"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0022"
-after = "task:DT-EMBEDDED-TASK-0062"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0062"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0024"
-after = "task:DT-EMBEDDED-TASK-0081"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0081"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0061"
-after = "task:DT-EMBEDDED-TASK-0087"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0087"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0100"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0103"
-after = "task:DT-EMBEDDED-TASK-0104"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0104"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0105"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0023"
-after = "task:DT-EMBEDDED-TASK-0078"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0078"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0109"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0110"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0113"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0110"
-after = "task:DT-EMBEDDED-TASK-0114"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0114"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0068"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0068"
-after = "task:DT-EMBEDDED-TASK-0065"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0065"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0060"
-after = "task:DT-EMBEDDED-TASK-0066"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0058"
-after = "task:DT-EMBEDDED-TASK-0066"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0066"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0066"
-after = "task:DT-EMBEDDED-TASK-0076"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0076"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0068"
-after = "task:DT-EMBEDDED-TASK-0069"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0076"
-after = "task:DT-EMBEDDED-TASK-0069"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0065"
-after = "task:DT-EMBEDDED-TASK-0069"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0069"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0058"
-after = "task:DT-EMBEDDED-TASK-0071"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0068"
-after = "task:DT-EMBEDDED-TASK-0071"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0065"
-after = "task:DT-EMBEDDED-TASK-0071"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0071"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0059"
-after = "task:DT-EMBEDDED-TASK-0072"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0071"
-after = "task:DT-EMBEDDED-TASK-0072"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0072"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0061"
-after = "task:DT-EMBEDDED-TASK-0073"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0073"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0110"
-after = "task:DT-EMBEDDED-TASK-0075"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0075"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0024"
-after = "task:DT-EMBEDDED-TASK-0084"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0084"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0024"
-after = "task:DT-EMBEDDED-TASK-0082"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0084"
-after = "task:DT-EMBEDDED-TASK-0082"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0082"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0024"
-after = "task:DT-EMBEDDED-TASK-0083"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0082"
-after = "task:DT-EMBEDDED-TASK-0083"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0083"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0086"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0025"
-after = "task:DT-EMBEDDED-TASK-0089"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0089"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0025"
-after = "task:DT-EMBEDDED-TASK-0091"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0089"
-after = "task:DT-EMBEDDED-TASK-0091"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0091"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0025"
-after = "task:DT-EMBEDDED-TASK-0090"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0089"
-after = "task:DT-EMBEDDED-TASK-0090"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0091"
-after = "task:DT-EMBEDDED-TASK-0090"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0090"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0096"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0026"
-after = "task:DT-EMBEDDED-TASK-0095"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0096"
-after = "task:DT-EMBEDDED-TASK-0095"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0095"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0025"
-after = "task:DT-EMBEDDED-TASK-0092"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0092"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0045"
-after = "task:DT-EMBEDDED-TASK-0102"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0096"
-after = "task:DT-EMBEDDED-TASK-0102"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0095"
-after = "task:DT-EMBEDDED-TASK-0102"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0102"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0114"
-after = "task:DT-EMBEDDED-TASK-0106"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0106"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0068"
-after = "task:DT-EMBEDDED-TASK-0118"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0065"
-after = "task:DT-EMBEDDED-TASK-0118"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0118"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0073"
-after = "task:DT-EMBEDDED-TASK-0125"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0125"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0073"
-after = "task:DT-EMBEDDED-TASK-0121"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0125"
-after = "task:DT-EMBEDDED-TASK-0121"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0121"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0121"
-after = "task:DT-EMBEDDED-TASK-0122"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0122"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0068"
-after = "task:DT-EMBEDDED-TASK-0124"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0124"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0073"
-after = "task:DT-EMBEDDED-TASK-0133"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0133"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0124"
-after = "task:DT-EMBEDDED-TASK-0134"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0065"
-after = "task:DT-EMBEDDED-TASK-0134"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0075"
-after = "task:DT-EMBEDDED-TASK-0134"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0095"
-after = "task:DT-EMBEDDED-TASK-0134"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0134"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:SKILLS-TASK-0193"
-after = "release:skills"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0139"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0140"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0144"
-after = "release:dt-embedded"
 kind = "release"
 
 [[plan_decision.plan.wait]]
@@ -3748,11 +1947,6 @@ kind = "release"
 [[plan_decision.plan.wait]]
 before = "task:DT-DESKTOP-TASK-0013"
 after = "release:dt-desktop"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0141"
-after = "release:dt-embedded"
 kind = "release"
 
 [[plan_decision.plan.wait]]
@@ -3821,96 +2015,6 @@ after = "release:dt-secrets"
 kind = "release"
 
 [[plan_decision.plan.wait]]
-before = "task:DT-CONFIG-TASK-0034"
-after = "release:dt-config"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:SKILLS-TASK-0291"
-after = "release:skills"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:SKILLS-TASK-0292"
-after = "release:skills"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:SKILLS-TASK-0293"
-after = "release:skills"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0777"
-after = "release:dt-workspace"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-SHARED-TASK-0548"
-after = "release:dt-shared"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0784"
-after = "release:dt-workspace"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-SHARED-TASK-0548"
-after = "task:DT-WORKSPACE-TASK-0776"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "release:dt-shared"
-after = "release:dt-workspace"
-kind = "work"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0784"
-after = "task:DT-WORKSPACE-TASK-0776"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0776"
-after = "release:dt-workspace"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-CONFIG-TASK-0036"
-after = "release:dt-config"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-OFFICE-TASK-0122"
-after = "release:dt-office"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-OFFICE-TASK-0125"
-after = "release:dt-office"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-SHARED-TASK-0544"
-after = "release:dt-shared"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-SHARED-TASK-0544"
-after = "task:DT-WORKSPACE-TASK-0780"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0784"
-after = "task:DT-WORKSPACE-TASK-0780"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0780"
-after = "release:dt-workspace"
-kind = "release"
-
-[[plan_decision.plan.wait]]
 before = "task:DT-DESKTOP-TASK-0418"
 after = "release:dt-desktop"
 kind = "release"
@@ -3956,41 +2060,6 @@ after = "release:dt-desktop"
 kind = "release"
 
 [[plan_decision.plan.wait]]
-before = "task:DT-SHARED-TASK-0549"
-after = "release:dt-shared"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0784"
-after = "task:DT-WORKSPACE-TASK-0781"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-SHARED-TASK-0549"
-after = "task:DT-WORKSPACE-TASK-0781"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0781"
-after = "release:dt-workspace"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-CONFIG-TASK-0037"
-after = "release:dt-config"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-SECRETS-TASK-0401"
-after = "release:dt-secrets"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-SECRETS-TASK-0401"
-after = "task:DT-SECRETS-TASK-0041"
-kind = "task"
-
-[[plan_decision.plan.wait]]
 before = "task:DT-SECRETS-TASK-0041"
 after = "release:dt-secrets"
 kind = "release"
@@ -4001,153 +2070,8 @@ after = "release:dt-workspace"
 kind = "release"
 
 [[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0561"
-after = "release:dt-workspace"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0563"
-after = "release:dt-workspace"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0622"
-after = "release:dt-workspace"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0720"
-after = "release:dt-workspace"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0721"
-after = "release:dt-workspace"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0724"
-after = "release:dt-workspace"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0754"
-after = "release:dt-workspace"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0755"
-after = "release:dt-workspace"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:SKILLS-TASK-0296"
-after = "release:skills"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-SECRETS-TASK-0418"
-after = "task:DT-SECRETS-TASK-0402"
-kind = "task"
-
-[[plan_decision.plan.wait]]
 before = "task:DT-SECRETS-TASK-0402"
 after = "release:dt-secrets"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-SECRETS-TASK-0402"
-after = "task:DT-SECRETS-TASK-0070"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-SECRETS-TASK-0070"
-after = "release:dt-secrets"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-SECRETS-TASK-0418"
-after = "release:dt-secrets"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-SECRETS-TASK-0070"
-after = "task:DT-OFFICE-TASK-0103"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "release:dt-secrets"
-after = "release:dt-office"
-kind = "work"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-SECRETS-TASK-0418"
-after = "task:DT-OFFICE-TASK-0103"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-OFFICE-TASK-0103"
-after = "release:dt-office"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-OFFICE-TASK-0109"
-after = "release:dt-office"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-OFFICE-TASK-0126"
-after = "release:dt-office"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0783"
-after = "release:dt-workspace"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0782"
-after = "release:dt-workspace"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-INSTALL-TASK-0001"
-after = "release:dt-install"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0788"
-after = "release:dt-workspace"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0789"
-after = "release:dt-workspace"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0790"
-after = "release:dt-workspace"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0791"
-after = "release:dt-workspace"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0792"
-after = "release:dt-workspace"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0794"
-after = "release:dt-workspace"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-SHARED-TASK-0550"
-after = "release:dt-shared"
 kind = "release"
 
 [[plan_decision.plan.wait]]
@@ -4156,258 +2080,13 @@ after = "release:dt-desktop"
 kind = "release"
 
 [[plan_decision.plan.wait]]
-before = "task:DT-SHARED-TASK-0551"
-after = "release:dt-shared"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-ARKIV-TASK-0249"
-after = "release:dt-arkiv"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-SECRETS-TASK-0459"
-after = "release:dt-secrets"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0148"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0149"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0145"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0064"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0065"
-after = "task:DT-EMBEDDED-TASK-0067"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0072"
-after = "task:DT-EMBEDDED-TASK-0067"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0067"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0068"
-after = "task:DT-EMBEDDED-TASK-0098"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0065"
-after = "task:DT-EMBEDDED-TASK-0098"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0118"
-after = "task:DT-EMBEDDED-TASK-0098"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0098"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0122"
-after = "task:DT-EMBEDDED-TASK-0123"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0123"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0102"
-after = "task:DT-EMBEDDED-TASK-0128"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0128"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0069"
-after = "task:DT-EMBEDDED-TASK-0116"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0072"
-after = "task:DT-EMBEDDED-TASK-0116"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0122"
-after = "task:DT-EMBEDDED-TASK-0116"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0090"
-after = "task:DT-EMBEDDED-TASK-0116"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0067"
-after = "task:DT-EMBEDDED-TASK-0116"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0123"
-after = "task:DT-EMBEDDED-TASK-0116"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0128"
-after = "task:DT-EMBEDDED-TASK-0116"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0116"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0116"
-after = "task:DT-EMBEDDED-TASK-0117"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0117"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0072"
-after = "task:DT-EMBEDDED-TASK-0120"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0067"
-after = "task:DT-EMBEDDED-TASK-0120"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0120"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0128"
-after = "task:DT-EMBEDDED-TASK-0129"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0091"
-after = "task:DT-EMBEDDED-TASK-0129"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0129"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0128"
-after = "task:DT-EMBEDDED-TASK-0130"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0130"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0130"
-after = "task:DT-EMBEDDED-TASK-0131"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0131"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0095"
-after = "task:DT-EMBEDDED-TASK-0132"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0128"
-after = "task:DT-EMBEDDED-TASK-0132"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0129"
-after = "task:DT-EMBEDDED-TASK-0132"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0130"
-after = "task:DT-EMBEDDED-TASK-0132"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0132"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0151"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-EMBEDDED-TASK-0152"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
 before = "task:DT-SHARED-TASK-0552"
 after = "release:dt-shared"
 kind = "release"
 
 [[plan_decision.plan.wait]]
-before = "task:DT-ARKIV-TASK-0246"
-after = "release:dt-arkiv"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-ARKIV-TASK-0247"
-after = "release:dt-arkiv"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-ARKIV-TASK-0248"
-after = "release:dt-arkiv"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-CONFIG-TASK-0035"
-after = "release:dt-config"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-CONFIG-TASK-0038"
-after = "release:dt-config"
+before = "task:DT-SHARED-TASK-0546"
+after = "release:dt-shared"
 kind = "release"
 
 [[plan_decision.plan.wait]]
@@ -4416,72 +2095,12 @@ after = "release:dt-desktop"
 kind = "release"
 
 [[plan_decision.plan.wait]]
-before = "task:DT-INSTALL-TASK-0002"
-after = "release:dt-install"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-NET-TASK-0049"
-after = "release:dt-net"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-NET-TASK-0050"
-after = "release:dt-net"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-NET-TASK-0051"
-after = "release:dt-net"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-OFFICE-TASK-0127"
-after = "release:dt-office"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-SECRETS-TASK-0456"
-after = "release:dt-secrets"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-SECRETS-TASK-0457"
-after = "release:dt-secrets"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-SHARED-TASK-0545"
-after = "release:dt-shared"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0785"
-after = "release:dt-workspace"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "release:skills"
-after = "release:dt-office"
-kind = "dependency"
-
-[[plan_decision.plan.wait]]
-before = "release:skills"
-after = "release:dt-shared"
-kind = "dependency"
-
-[[plan_decision.plan.wait]]
-before = "release:skills"
+before = "release:dt-shared"
 after = "release:dt-workspace"
 kind = "dependency"
 
 [[plan_decision.plan.wait]]
 before = "release:dt-shared"
-after = "release:dt-secrets"
-kind = "dependency"
-
-[[plan_decision.plan.wait]]
-before = "release:skills"
 after = "release:dt-secrets"
 kind = "dependency"
 
@@ -4492,11 +2111,6 @@ kind = "dependency"
 
 [[plan_decision.plan.wait]]
 before = "release:dt-secrets"
-after = "release:dt-arkiv"
-kind = "dependency"
-
-[[plan_decision.plan.wait]]
-before = "release:skills"
 after = "release:dt-arkiv"
 kind = "dependency"
 
@@ -4521,21 +2135,6 @@ after = "release:dt-desktop"
 kind = "dependency"
 
 [[plan_decision.plan.wait]]
-before = "release:skills"
-after = "release:dt-desktop"
-kind = "dependency"
-
-[[plan_decision.plan.wait]]
-before = "release:skills"
-after = "release:dt-embedded"
-kind = "dependency"
-
-[[plan_decision.plan.wait]]
-before = "release:skills"
-after = "release:dt-config"
-kind = "dependency"
-
-[[plan_decision.plan.wait]]
 before = "release:dt-shared"
 after = "release:dt-net"
 kind = "dependency"
@@ -4544,61 +2143,6 @@ kind = "dependency"
 before = "release:dt-secrets"
 after = "release:dt-net"
 kind = "dependency"
-
-[[plan_decision.plan.wait]]
-before = "release:skills"
-after = "release:dt-net"
-kind = "dependency"
-
-[[plan_decision.plan.wait]]
-before = "release:dt-shared"
-after = "release:dt-install"
-kind = "dependency"
-
-[[plan_decision.plan.wait]]
-before = "release:dt-secrets"
-after = "release:dt-install"
-kind = "dependency"
-
-[[plan_decision.plan.wait]]
-before = "release:dt-net"
-after = "release:dt-install"
-kind = "dependency"
-
-[[plan_decision.plan.wait]]
-before = "release:skills"
-after = "release:dt-install"
-kind = "dependency"
-
-[[plan_decision.plan.wait]]
-before = "release:skills"
-after = "adoption:dt-office:skills"
-kind = "adoption"
-
-[[plan_decision.plan.wait]]
-before = "adoption:dt-office:skills"
-after = "release:dt-office"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "release:skills"
-after = "task:DT-OFFICE-TASK-0127"
-kind = "adoption"
-
-[[plan_decision.plan.wait]]
-before = "release:skills"
-after = "adoption:dt-shared:skills"
-kind = "adoption"
-
-[[plan_decision.plan.wait]]
-before = "adoption:dt-shared:skills"
-after = "release:dt-shared"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "release:skills"
-after = "task:DT-SHARED-TASK-0545"
-kind = "adoption"
 
 [[plan_decision.plan.wait]]
 before = "release:dt-shared"
@@ -4612,26 +2156,6 @@ kind = "release"
 
 [[plan_decision.plan.wait]]
 before = "release:dt-shared"
-after = "task:DT-WORKSPACE-TASK-0784"
-kind = "adoption"
-
-[[plan_decision.plan.wait]]
-before = "release:skills"
-after = "adoption:dt-workspace:skills"
-kind = "adoption"
-
-[[plan_decision.plan.wait]]
-before = "adoption:dt-workspace:skills"
-after = "release:dt-workspace"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "release:skills"
-after = "task:DT-WORKSPACE-TASK-0785"
-kind = "adoption"
-
-[[plan_decision.plan.wait]]
-before = "release:dt-shared"
 after = "adoption:dt-secrets:dt-shared"
 kind = "adoption"
 
@@ -4639,31 +2163,6 @@ kind = "adoption"
 before = "adoption:dt-secrets:dt-shared"
 after = "release:dt-secrets"
 kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "release:dt-shared"
-after = "task:DT-SECRETS-TASK-0459"
-kind = "adoption"
-
-[[plan_decision.plan.wait]]
-before = "release:dt-shared"
-after = "task:DT-SECRETS-TASK-0456"
-kind = "adoption"
-
-[[plan_decision.plan.wait]]
-before = "release:skills"
-after = "adoption:dt-secrets:skills"
-kind = "adoption"
-
-[[plan_decision.plan.wait]]
-before = "adoption:dt-secrets:skills"
-after = "release:dt-secrets"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "release:skills"
-after = "task:DT-SECRETS-TASK-0457"
-kind = "adoption"
 
 [[plan_decision.plan.wait]]
 before = "release:dt-shared"
@@ -4676,11 +2175,6 @@ after = "release:dt-arkiv"
 kind = "release"
 
 [[plan_decision.plan.wait]]
-before = "release:dt-shared"
-after = "task:DT-ARKIV-TASK-0246"
-kind = "adoption"
-
-[[plan_decision.plan.wait]]
 before = "release:dt-secrets"
 after = "adoption:dt-arkiv:dt-secrets"
 kind = "adoption"
@@ -4689,26 +2183,6 @@ kind = "adoption"
 before = "adoption:dt-arkiv:dt-secrets"
 after = "release:dt-arkiv"
 kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "release:dt-secrets"
-after = "task:DT-ARKIV-TASK-0247"
-kind = "adoption"
-
-[[plan_decision.plan.wait]]
-before = "release:skills"
-after = "adoption:dt-arkiv:skills"
-kind = "adoption"
-
-[[plan_decision.plan.wait]]
-before = "adoption:dt-arkiv:skills"
-after = "release:dt-arkiv"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "release:skills"
-after = "task:DT-ARKIV-TASK-0248"
-kind = "adoption"
 
 [[plan_decision.plan.wait]]
 before = "release:dt-shared"
@@ -4771,51 +2245,6 @@ after = "task:DT-DESKTOP-TASK-0420"
 kind = "adoption"
 
 [[plan_decision.plan.wait]]
-before = "release:skills"
-after = "adoption:dt-desktop:skills"
-kind = "adoption"
-
-[[plan_decision.plan.wait]]
-before = "adoption:dt-desktop:skills"
-after = "release:dt-desktop"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "release:skills"
-after = "task:DT-DESKTOP-TASK-0421"
-kind = "adoption"
-
-[[plan_decision.plan.wait]]
-before = "release:skills"
-after = "adoption:dt-embedded:skills"
-kind = "adoption"
-
-[[plan_decision.plan.wait]]
-before = "adoption:dt-embedded:skills"
-after = "release:dt-embedded"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "release:skills"
-after = "adoption:dt-config:skills"
-kind = "adoption"
-
-[[plan_decision.plan.wait]]
-before = "adoption:dt-config:skills"
-after = "release:dt-config"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "release:skills"
-after = "task:DT-CONFIG-TASK-0035"
-kind = "adoption"
-
-[[plan_decision.plan.wait]]
-before = "release:skills"
-after = "task:DT-CONFIG-TASK-0038"
-kind = "adoption"
-
-[[plan_decision.plan.wait]]
 before = "release:dt-shared"
 after = "adoption:dt-net:dt-shared"
 kind = "adoption"
@@ -4824,11 +2253,6 @@ kind = "adoption"
 before = "adoption:dt-net:dt-shared"
 after = "release:dt-net"
 kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "release:dt-shared"
-after = "task:DT-NET-TASK-0049"
-kind = "adoption"
 
 [[plan_decision.plan.wait]]
 before = "release:dt-secrets"
@@ -4841,26 +2265,6 @@ after = "release:dt-net"
 kind = "release"
 
 [[plan_decision.plan.wait]]
-before = "release:dt-secrets"
-after = "task:DT-NET-TASK-0050"
-kind = "adoption"
-
-[[plan_decision.plan.wait]]
-before = "release:skills"
-after = "adoption:dt-net:skills"
-kind = "adoption"
-
-[[plan_decision.plan.wait]]
-before = "adoption:dt-net:skills"
-after = "release:dt-net"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "release:skills"
-after = "task:DT-NET-TASK-0051"
-kind = "adoption"
-
-[[plan_decision.plan.wait]]
 before = "release:dt-shared"
 after = "adoption:dt-install:dt-shared"
 kind = "adoption"
@@ -4869,6 +2273,11 @@ kind = "adoption"
 before = "adoption:dt-install:dt-shared"
 after = "release:dt-install"
 kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "release:dt-shared"
+after = "release:dt-install"
+kind = "dependency"
 
 [[plan_decision.plan.wait]]
 before = "release:dt-secrets"
@@ -4881,6 +2290,11 @@ after = "release:dt-install"
 kind = "release"
 
 [[plan_decision.plan.wait]]
+before = "release:dt-secrets"
+after = "release:dt-install"
+kind = "dependency"
+
+[[plan_decision.plan.wait]]
 before = "release:dt-net"
 after = "adoption:dt-install:dt-net"
 kind = "adoption"
@@ -4891,19 +2305,9 @@ after = "release:dt-install"
 kind = "release"
 
 [[plan_decision.plan.wait]]
-before = "release:skills"
-after = "adoption:dt-install:skills"
-kind = "adoption"
-
-[[plan_decision.plan.wait]]
-before = "adoption:dt-install:skills"
+before = "release:dt-net"
 after = "release:dt-install"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "release:skills"
-after = "task:DT-INSTALL-TASK-0002"
-kind = "adoption"
+kind = "dependency"
 
 [[plan_decision.plan.wait]]
 before = "release:dt-secrets"
@@ -4997,13 +2401,6 @@ conflict = []
 pack_files = []
 
 [[plan_decision.plan.revert]]
-member = "dt-secrets"
-commit = "ccef30c5b110be4a8c7df50ff0d1d202182a5560"
-task = "DT-SECRETS-TASK-0041"
-conflict = []
-pack_files = []
-
-[[plan_decision.plan.revert]]
 member = "dt-desktop"
 commit = "7775f6e19a672ec1231f117c0f4f3eb540b3d801"
 task = "DT-DESKTOP-TASK-0399"
@@ -5047,11 +2444,6 @@ waits_for = "the developer has no host with SELinux; the run of wsctl project ru
 why = "mark"
 
 [[plan_decision.plan.outside]]
-task = "DT-CONFIG-TASK-0006"
-waits_for = "dt-workspace's change under handoff 01M97ABC4ZT1H0BAFH2T5KW55G, which lets dt-config's container run its host tests on the host through the workspace daemon; then this session runs wsctl project run-host-test packages with commits 1133598, f9abc7c and 009f331 on next"
-why = "mark"
-
-[[plan_decision.plan.outside]]
 task = "DT-CONFIG-TASK-0026"
 waits_for = "The developer runs the checklist of this task on a desktop with dt-config's packages of the release installed, and records the result as a comment on this task"
 why = "mark"
@@ -5065,11 +2457,6 @@ project = "dt-shared"
 [[plan_decision.plan.outside]]
 task = "DT-SECRETS-TASK-0402"
 waits_for = "the redesigned NixOS installation in dt-install, which receives the pam://dt origin as a handoff"
-why = "mark"
-
-[[plan_decision.plan.outside]]
-task = "DT-SECRETS-TASK-0070"
-waits_for = "the developer's login on the NixOS test VM, by the checklist of 2026-12-06"
 why = "mark"
 
 [[plan_decision.plan.needs_input]]
