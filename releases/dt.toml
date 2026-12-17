@@ -5783,6 +5783,13 @@ plan = 2845
 at = 2026-12-17T04:52:41Z
 seq = 2849
 
+[[train]]
+event = "second-release"
+plan = 2845
+member = "dt-arkiv"
+at = 2026-12-17T04:52:44Z
+seq = 2850
+
 [[bug_fix]]
 task = "DT-SHARED-TASK-0552"
 member = "dt-shared"
