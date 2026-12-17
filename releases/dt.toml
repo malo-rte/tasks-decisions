@@ -5348,3 +5348,14 @@ event = "started"
 plan = 2794
 at = 2026-12-16T22:51:27Z
 seq = 2803
+
+[[bug_fix]]
+task = "DT-SHARED-TASK-0552"
+member = "dt-shared"
+handoff = "01MA0R4MH554Y8S5A4CHGCJ3ZC"
+from = "dt-office"
+number = 14
+outcome = "not-joined"
+reason = "the release of dt-shared has ended"
+at = 2026-12-17T00:59:03Z
+seq = 2806
