@@ -1524,6 +1524,14 @@ outcome = "failed"
 why = "its member reported that the release failed: Not started, as request 01MA15FP88GXCVZ85AXAY07MHH: the request again postpones DT-WORKSPACE-TASK-0341 and reverts 7a782c53 and 11248371, and origin's release guard refuses that revert of 11248371 at the push (bug DT-WORKSPACE-TASK-0819). The developer chose to approve 0341 in the review; until that approval, each request of dt-workspace fails the same way. Nothing was changed."
 at = 2026-12-17T04:52:48Z
 
+[[release_closed]]
+key = "01MA15GXDYX3G7TMVMNSJ779XC"
+outcome = "released"
+tag = "v0.15.0"
+tip = "1eccc47470a10a8baaa715285fca5471e8f9368f"
+tell = ["dt-desktop"]
+at = 2026-12-17T04:55:10Z
+
 [[release_told]]
 key = "01M9YC5W2XJS1ZXE6E6Y1FX7P7"
 to = ["dt-embedded", "dt-lab"]
