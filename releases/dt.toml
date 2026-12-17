@@ -5372,6 +5372,13 @@ plan = 2794
 at = 2026-12-16T22:51:27Z
 seq = 2803
 
+[[train]]
+event = "stopped"
+plan = 2805
+reason = "the developer made a new decision on the plan of the release"
+at = 2026-12-17T00:59:21Z
+seq = 2808
+
 [[bug_fix]]
 task = "DT-SHARED-TASK-0552"
 member = "dt-shared"
