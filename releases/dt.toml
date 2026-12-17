@@ -5735,6 +5735,12 @@ reason = """the release of dt-workspace failed; its member reported that the rel
 at = 2026-12-17T04:49:00Z
 seq = 2844
 
+[[train]]
+event = "started"
+plan = 2845
+at = 2026-12-17T04:52:02Z
+seq = 2847
+
 [[bug_fix]]
 task = "DT-SHARED-TASK-0552"
 member = "dt-shared"
