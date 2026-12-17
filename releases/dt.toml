@@ -1461,6 +1461,12 @@ tip = "e43bea9eb96dff3be5b31f55e19cbcb47f3d5916"
 tell = ["dt-arkiv", "dt-desktop", "dt-net", "dt-install"]
 at = 2026-12-17T04:18:19Z
 
+[[release_closed]]
+key = "01MA13KTCEWAM5268GVFA586MV"
+outcome = "failed"
+why = """its member reported that the release failed: Step 10: origin's release guard refused the push of main, v0.41.0 and refs/notes/tests: "5a0c6bc6ec96: its change is not the inverse of 112483716098". The revert is exact in every added and removed line; its patch ID differs only because commit b7fd6f27 of DT-WORKSPACE-TASK-0816 changed a context line next to the change of 11248371 in docs/INDEX.adoc, and the guard compares patch IDs with context (bug DT-WORKSPACE-TASK-0819). Nothing was pushed. The local main, the release commit and the signed tag v0.41.0 exist only in the checkout. Either the developer approves DT-WORKSPACE-TASK-0341 (done, accepted on the host) and sends a request without reverts, or the guard is fixed first. The checkout needs `release-request restore-main` before a new request, which waits for the developer's yes."""
+at = 2026-12-17T04:48:58Z
+
 [[release_told]]
 key = "01M9YC5W2XJS1ZXE6E6Y1FX7P7"
 to = ["dt-embedded", "dt-lab"]
