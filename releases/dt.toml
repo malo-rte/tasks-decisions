@@ -45,6 +45,14 @@ to = 16
 at = 2026-12-17T17:00:50Z
 seq = 2881
 
+[[plan_decision]]
+proposal = "dt-office:01MA2FK8HN091WWXBJSWV5Z19F"
+number = 15
+outcome = "approved"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-17T17:08:58Z
+seq = 2882
+
 [[train]]
 event = "stopped"
 plan = 2853
