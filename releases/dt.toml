@@ -3,6 +3,12 @@ tasks = ["DT-LAB-TASK-0001", "DT-LAB-TASK-0004", "DT-LAB-TASK-0007", "DT-LAB-TAS
 stories = ["DT-STORY-0008"]
 scope = ["dt-office", "skills", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded", "dt-config", "dt-net", "dt-install"]
 
+[[postponed]]
+task = "DT-WORKSPACE-TASK-0769"
+to = 16
+at = 2026-12-17T17:00:40Z
+seq = 2875
+
 [[train]]
 event = "stopped"
 plan = 2853
