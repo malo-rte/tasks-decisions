@@ -1512,6 +1512,12 @@ outcome = "failed"
 why = """its member reported that the release failed: Not started: this request again postpones DT-WORKSPACE-TASK-0341 and reverts 7a782c53 and 11248371, as request 01MA13KV70BADFZ02TNBQ9HP8V did. origin's release guard refused that revert of 11248371 as "not the inverse" at the push of step 10 (bug DT-WORKSPACE-TASK-0819), so this request would fail at the same push after the full test run and the signing of the tag. The developer chose to approve 0341 in the review instead; a request with 0816 and 0341 approved and nothing in revert passes the guard. Nothing was changed; main and next equal origin's."""
 at = 2026-12-17T04:52:17Z
 
+[[release_closed]]
+key = "01MA15GSSSC96PRQW0KPRD5S74"
+outcome = "failed"
+why = "its member reported that the release failed: Not started, as request 01MA15FP88GXCVZ85AXAY07MHH: the request again postpones DT-WORKSPACE-TASK-0341 and reverts 7a782c53 and 11248371, and origin's release guard refuses that revert of 11248371 at the push (bug DT-WORKSPACE-TASK-0819). The developer chose to approve 0341 in the review; until that approval, each request of dt-workspace fails the same way. Nothing was changed."
+at = 2026-12-17T04:52:48Z
+
 [[release_told]]
 key = "01M9YC5W2XJS1ZXE6E6Y1FX7P7"
 to = ["dt-embedded", "dt-lab"]
