@@ -2790,6 +2790,12 @@ reason = "the developer made a new decision on the plan of the release"
 at = 2026-12-17T02:12:46Z
 seq = 2823
 
+[[train]]
+event = "started"
+plan = 2822
+at = 2026-12-17T02:12:48Z
+seq = 2824
+
 [[bug_fix]]
 task = "DT-SHARED-TASK-0552"
 member = "dt-shared"
