@@ -51,6 +51,12 @@ to = 16
 at = 2026-12-17T17:44:51Z
 seq = 2884
 
+[[postponed]]
+task = "SKILLS-TASK-0301"
+to = 16
+at = 2026-12-17T19:40:33Z
+seq = 2886
+
 [[plan_decision]]
 proposal = "dt-office:01MA2FK8HN091WWXBJSWV5Z19F"
 number = 15
@@ -69,11 +75,21 @@ by = "dt-office"
 at = 2026-12-17T17:44:51Z
 seq = 2885
 
+[[plan_decision]]
+proposal = "dt-office:01MA2FK8HN091WWXBJSWV5Z19F"
+number = 15
+outcome = "edited"
+reason = "Postpone SKILLS-TASK-0301 to release 16 of dt."
+keeps_train = true
+by = "dt-office"
+at = 2026-12-17T19:40:33Z
+seq = 2887
+
 [plan_decision.plan]
 product = "dt"
 number = 15
 by = "dt-office"
-at = 2026-12-17T17:44:50Z
+at = 2026-12-17T19:40:28Z
 stories = []
 order = ["skills", "dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-config"]
 critical_path = ["task:SKILLS-TASK-0299", "task:SKILLS-TASK-0300", "release:skills", "task:DT-SHARED-TASK-0560", "release:dt-shared", "task:DT-SECRETS-TASK-0473", "release:dt-secrets", "task:DT-ARKIV-TASK-0257", "release:dt-arkiv", "task:DT-DESKTOP-TASK-0441", "release:dt-desktop"]
@@ -81,13 +97,13 @@ revert = []
 
 [plan_decision.plan.base]
 dt-arkiv = "9b4e5ec29554a810efb6f5af0d754b615899619d"
-dt-config = "b6a16413949fb77e5c4269459c249d5036d031ce"
-dt-desktop = "447ae93cca9a67f0df976b0b48312ee8a6bcd479"
-dt-office = "4ab89ce0b92ee78151c73ebd64372e729e6cf091"
-dt-secrets = "10c8e3143d2ceefd9913b64d6dd3400215164c17"
-dt-shared = "66b7c4b213d106d407df5353acd9f43d4ca72968"
-dt-workspace = "77e1805f94df498c599574d3206b756284d6e7a5"
-skills = "8cf20b66359303955b55b509598b6bf8b254af1e"
+dt-config = "2559a7da2b8bbd0465ea079196860a8fe277ead7"
+dt-desktop = "32be2848c439fecac7cddfee40e9e2361a67380a"
+dt-office = "cfb23a5b98473ea1baf69986171b8eae64a7e3d5"
+dt-secrets = "e705556ccd04b8e36686121edb826b414ecf7df6"
+dt-shared = "e5acd67235a9e1d2268dcf6903f8ada32cf6fddd"
+dt-workspace = "659e2183c45db10587610f9f430b782570c9c245"
+skills = "ce3951114011ec8da9ffe989c0fb4fc9823443b0"
 
 [[plan_decision.plan.task]]
 id = "SKILLS-TASK-0193"
@@ -186,10 +202,6 @@ id = "DT-WORKSPACE-TASK-0808"
 member = "dt-workspace"
 
 [[plan_decision.plan.task]]
-id = "SKILLS-TASK-0301"
-member = "skills"
-
-[[plan_decision.plan.task]]
 id = "DT-WORKSPACE-TASK-0809"
 member = "dt-workspace"
 
@@ -278,6 +290,10 @@ id = "DT-WORKSPACE-TASK-0729"
 member = "dt-workspace"
 
 [[plan_decision.plan.task]]
+id = "DT-DESKTOP-TASK-0438"
+member = "dt-desktop"
+
+[[plan_decision.plan.task]]
 id = "DT-DESKTOP-TASK-0397"
 member = "dt-desktop"
 
@@ -352,10 +368,6 @@ member = "dt-arkiv"
 [[plan_decision.plan.task]]
 id = "DT-CONFIG-TASK-0044"
 member = "dt-config"
-
-[[plan_decision.plan.task]]
-id = "DT-DESKTOP-TASK-0438"
-member = "dt-desktop"
 
 [[plan_decision.plan.task]]
 id = "DT-DESKTOP-TASK-0439"
@@ -558,11 +570,6 @@ after = "release:dt-workspace"
 kind = "release"
 
 [[plan_decision.plan.wait]]
-before = "task:SKILLS-TASK-0301"
-after = "release:skills"
-kind = "release"
-
-[[plan_decision.plan.wait]]
 before = "task:DT-WORKSPACE-TASK-0809"
 after = "release:dt-workspace"
 kind = "release"
@@ -683,6 +690,16 @@ after = "release:dt-workspace"
 kind = "release"
 
 [[plan_decision.plan.wait]]
+before = "task:DT-DESKTOP-TASK-0438"
+after = "release:dt-desktop"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-DESKTOP-TASK-0438"
+after = "task:DT-DESKTOP-TASK-0397"
+kind = "task"
+
+[[plan_decision.plan.wait]]
 before = "task:DT-DESKTOP-TASK-0397"
 after = "release:dt-desktop"
 kind = "release"
@@ -780,11 +797,6 @@ kind = "release"
 [[plan_decision.plan.wait]]
 before = "task:DT-CONFIG-TASK-0044"
 after = "release:dt-config"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-DESKTOP-TASK-0438"
-after = "release:dt-desktop"
 kind = "release"
 
 [[plan_decision.plan.wait]]
@@ -1206,6 +1218,16 @@ kind = "crate"
 task = "DT-SECRETS-TASK-0435"
 waits_for = "dt-shared's keymap check and dt-wl-dialog actions, handoff 01M9NTVN5YRM4XVH93J1E2WKE2"
 why = "mark"
+
+[[plan_decision.plan.needs_input]]
+task = "DT-SHARED-TASK-0534"
+member = "dt-shared"
+questions = ["REQ-KEY-040 asks for j and k in the check dialog and h and l in the choice dialog, but both dialogs select an answer by its letter through the catch-all, and wsmux offers the answer key k. Should the two dialogs bind hjkl and refuse answer keys h, j, k and l, or leave hjkl unbound and send a deviation of REQ-KEY-040 to dt-office?"]
+
+[[plan_decision.plan.needs_input]]
+task = "DT-CONFIG-TASK-0042"
+member = "dt-config"
+questions = ["Please paste the content of ~/.local/bin/tmux_kill_window.sh and ~/.local/bin/git-fzf-switch.sh, which tmux.conf (prefix and &) and zshrc (Ctrl+B) call, so that dt-config ships them."]
 
 [[plan_decision.plan.adoption]]
 member = "dt-office"
