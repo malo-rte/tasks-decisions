@@ -6017,6 +6017,12 @@ reason = """the release of dt-desktop failed; its member reported that the relea
 at = 2026-12-17T11:37:39Z
 seq = 2867
 
+[[train]]
+event = "started"
+plan = 2853
+at = 2026-12-17T11:40:10Z
+seq = 2873
+
 [[bug_fix]]
 task = "DT-SHARED-TASK-0552"
 member = "dt-shared"
