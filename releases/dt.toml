@@ -5979,6 +5979,14 @@ plan = 2853
 at = 2026-12-17T04:55:54Z
 seq = 2856
 
+[[train]]
+event = "stopped"
+plan = 2853
+member = "dt-desktop"
+reason = """the release of dt-desktop failed; its member reported that the release failed: step 2: the revert of 39da4d97ec521a24c5dcae057e6cb32ed87a3356 (Reapply "Show the window's keys in treemenu's footer", of a postponed task) conflicts in docs/manuals/DT-DESKTOP-MAN-0002-treemenu/DT-DESKTOP-MAN-0002-treemenu.adoc, gui-components/treemenu-ui/src/help.rs, render.rs and wayland.rs, because DT-DESKTOP-TASK-0415 (commit f1309195) changed treemenu's help and manual after it. The revert is aborted, no revert was made and nothing is pushed; next is unchanged at e44e112. Either approve the commits of 0039 and 0056 with this release, or choose a task that reverts them on next with 0415's changes kept, then send the request again."""
+at = 2026-12-17T11:37:39Z
+seq = 2867
+
 [[bug_fix]]
 task = "DT-SHARED-TASK-0552"
 member = "dt-shared"
