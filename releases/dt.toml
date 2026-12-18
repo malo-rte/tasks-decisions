@@ -503,6 +503,14 @@ tip = "4a94c57796fa7a05bc15f40b514f6b0f511e840d"
 tell = ["dt-arkiv", "dt-desktop", "dt-net", "dt-install"]
 at = 2026-12-18T10:57:30Z
 
+[[release_closed]]
+key = "01MA4N10C029272WXE9R99J1H8"
+outcome = "released"
+tag = "v0.16.0"
+tip = "33ef3f903adadeddf531f486b67f6ce1b9b1c0d7"
+tell = ["dt-desktop"]
+at = 2026-12-18T14:03:10Z
+
 [[release_told]]
 key = "01MA30CNRGFE4M3PM6NW9C1YBM"
 to = ["dt-embedded", "dt-lab", "dt-net", "dt-install"]
