@@ -122,6 +122,12 @@ to = 18
 at = 2026-12-18T16:26:34Z
 seq = 2995
 
+[[postponed]]
+task = "DT-SECRETS-TASK-0447"
+to = 18
+at = 2026-12-18T16:26:40Z
+seq = 2997
+
 [[plan_decision]]
 proposal = "dt-office:01MA4Z7Y1GSZ4WJ488J0CHWDTM"
 number = 16
@@ -140,11 +146,21 @@ by = "dt-office"
 at = 2026-12-18T16:26:34Z
 seq = 2996
 
+[[plan_decision]]
+proposal = "dt-office:01MA4Z7Y1GSZ4WJ488J0CHWDTM"
+number = 16
+outcome = "edited"
+reason = "Postpone DT-SECRETS-TASK-0447 to release 18 of dt."
+keeps_train = true
+by = "dt-office"
+at = 2026-12-18T16:26:40Z
+seq = 2998
+
 [plan_decision.plan]
 product = "dt"
 number = 16
 by = "dt-office"
-at = 2026-12-18T16:26:33Z
+at = 2026-12-18T16:26:38Z
 stories = []
 order = ["skills", "dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-config", "dt-net"]
 cycle = ["skills", "dt-shared", "dt-workspace"]
@@ -281,10 +297,6 @@ member = "dt-workspace"
 [[plan_decision.plan.task]]
 id = "SKILLS-TASK-0301"
 member = "skills"
-
-[[plan_decision.plan.task]]
-id = "DT-SECRETS-TASK-0447"
-member = "dt-secrets"
 
 [[plan_decision.plan.task]]
 id = "DT-SECRETS-TASK-0448"
@@ -725,11 +737,6 @@ kind = "work"
 [[plan_decision.plan.wait]]
 before = "task:SKILLS-TASK-0301"
 after = "release:skills"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-SECRETS-TASK-0447"
-after = "release:dt-secrets"
 kind = "release"
 
 [[plan_decision.plan.wait]]
@@ -1461,12 +1468,6 @@ kind = "crate"
 before = "release:dt-workspace"
 after = "adoption:dt-desktop:dt-arkiv"
 kind = "crate"
-
-[[plan_decision.plan.outside]]
-task = "DT-SECRETS-TASK-0447"
-waits_for = "the release of dt-shared with the holder of handoff 01MA4ZF1MND0KVKKPGN1NSYWGT"
-why = "planned-release"
-project = "dt-shared"
 
 [[plan_decision.plan.outside]]
 task = "DT-CONFIG-TASK-0043"
