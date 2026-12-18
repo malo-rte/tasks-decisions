@@ -175,6 +175,12 @@ approved = true
 at = 2026-12-18T16:36:43Z
 seq = 3007
 
+[[merge]]
+commit = "0494f5bb058f92b7c8b3b0ac5e0cf22f8cf06ee0"
+approved = true
+at = 2026-12-18T16:36:49Z
+seq = 3008
+
 [[plan_decision]]
 proposal = "dt-office:01MA4Z7Y1GSZ4WJ488J0CHWDTM"
 number = 16
