@@ -331,6 +331,17 @@ postponed = ["DT-OFFICE-TASK-0128"]
 removed = []
 at = 2026-12-18T01:43:23Z
 
+[[release_started]]
+key = "01MA3D2XYCSCK5TC405G8TJC3F"
+member = "dt-shared"
+main = "b89e665af993996c11a50f7ac139e37b6df59670"
+approved = ["b5af86ca1461290b8590037b44b56fb78191565b", "a0cb40655367c342a5e49361415db1b9675bc1b8", "a9cc29bdd2137628bd7db84469dbe5fffcd8b3e7", "813ca13ca7db6483adc37d9a3d83dac9eeb5bff8", "65b6ea281d82a84cccd0013a2e5fcf74c6f89818", "e5acd67235a9e1d2268dcf6903f8ada32cf6fddd", "040aee097cf456c7fa2673966bd4baabd3e9cad0", "53b0b432c3899ca7e868dba13d5a6d392b5e188d", "3aaabd8fa3141dcce116dcbbe2dddd095ca0e701", "c2d4b25f61d1f9aa027e65dd5d033fb50cfdeace", "fc478e5da729a44d92d89ffac59e50a5f0c50919", "19ad1c52cb0e09ab3c12686db37a3b318772737b", "a23fd81e868295066fa21d178cb8429560741a6c", "6d488b4fbfe81e4f843d470bffb678af24e00163", "ef4c9e691650efc88b35cd1a2368e343a3b44c77", "93bfaada130fbdefd60e57c56900c67c61e9cfd8", "e471ad2d069b6a19fdcb7c9a59a3576e37671da5", "e8b672a63120bb1e3f57fd86b0aea43cd538681c", "bbbfd05abd246447f23cb14bfa543397ff85cc84", "7e22b51c8de1e17efd3dcdf11f61a3352d9d7a7f", "2fe668196ebf33b897840567cd02ea632a173656"]
+revert = []
+untasked = ["66b7c4b213d106d407df5353acd9f43d4ca72968"]
+postponed = []
+removed = []
+at = 2026-12-18T01:43:24Z
+
 [[release_closed]]
 key = "01MA30CNRGFE4M3PM6NW9C1YBM"
 outcome = "released"
