@@ -380,6 +380,13 @@ tag = "v0.10.0"
 tip = "6ac43ea2f95b5a01a131d06e6b299dc001e9d7fb"
 at = 2026-12-18T01:45:32Z
 
+[[release_closed]]
+key = "01MA3DA99FC9795C3NJZ44HQ37"
+outcome = "released"
+tag = "v0.7.0"
+tip = "ae97ea298697bfd936243adc2d0219b1441d8753"
+at = 2026-12-18T01:48:43Z
+
 [[release_told]]
 key = "01MA30CNRGFE4M3PM6NW9C1YBM"
 to = ["dt-embedded", "dt-lab", "dt-net", "dt-install"]
