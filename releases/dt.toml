@@ -320,6 +320,17 @@ postponed = ["SKILLS-TASK-0301"]
 removed = []
 at = 2026-12-17T22:01:32Z
 
+[[release_started]]
+key = "01MA3D2X86TFH3ABD4J96C5B7R"
+member = "dt-office"
+main = "d925c983ad7304b37ab7b0f89cf50b64557c2357"
+approved = ["4ab89ce0b92ee78151c73ebd64372e729e6cf091", "cfb23a5b98473ea1baf69986171b8eae64a7e3d5", "4677925e90b1f91cbd9166b044826f193e2ec7f3", "6e45fc0bf30d3875dc8734c008c332b1a0c4af14", "ac24155ba402c5125b5ac32391459f8a85948371", "8233ebecc20ba40a2b21ce531638e7a05db3a593"]
+revert = []
+untasked = ["9f8b0d138806710088396001a15c696c01f690fc"]
+postponed = ["DT-OFFICE-TASK-0128"]
+removed = []
+at = 2026-12-18T01:43:23Z
+
 [[release_closed]]
 key = "01MA30CNRGFE4M3PM6NW9C1YBM"
 outcome = "released"
