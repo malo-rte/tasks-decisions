@@ -91,3 +91,11 @@ task = "DT-SECRETS-TASK-0479"
 to = 17
 at = 2026-12-18T16:17:44Z
 seq = 2985
+
+[[plan_decision]]
+proposal = "dt-office:01MA4Z7Y1GSZ4WJ488J0CHWDTM"
+number = 16
+outcome = "approved"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-18T16:21:22Z
+seq = 2986
