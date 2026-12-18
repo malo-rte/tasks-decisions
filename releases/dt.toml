@@ -80,6 +80,12 @@ commits = ["186147fc3659681919e14932d6775f1d66b8aefd"]
 at = 2026-12-18T20:09:59Z
 seq = 3012
 
+[[approved]]
+task = "DT-WORKSPACE-TASK-0797"
+commits = ["df1498ef4a04b611075257c06a8cb0ec8e2d7a79"]
+at = 2026-12-18T20:09:59Z
+seq = 3013
+
 [[postponed]]
 task = "DT-SECRETS-TASK-0429"
 to = 18
