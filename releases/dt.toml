@@ -143,3 +143,11 @@ event = "started"
 plan = 2986
 at = 2026-12-18T16:26:30Z
 seq = 2993
+
+[[train]]
+event = "stopped"
+plan = 2986
+member = "skills"
+reason = "the trial release of skills found steps of its release that would fail: sign: gpg.format is not set, not ssh, in the checkout's settings (requirement: signing); sign: user.signingkey is not set in the checkout's settings (requirement: signing)"
+at = 2026-12-18T16:26:33Z
+seq = 2994
