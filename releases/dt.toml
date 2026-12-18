@@ -1639,3 +1639,14 @@ member = "skills"
 reason = "the trial release of skills found steps of its release that would fail: sign: gpg.format is not set, not ssh, in the checkout's settings (requirement: signing); sign: user.signingkey is not set in the checkout's settings (requirement: signing)"
 at = 2026-12-18T16:26:33Z
 seq = 2994
+
+[[bug_fix]]
+task = "DT-WORKSPACE-TASK-0841"
+member = "dt-workspace"
+handoff = "01MA4ZT043F0DYT6WHTY4E00M5"
+from = "dt-office"
+number = 16
+outcome = "not-joined"
+reason = "the release of dt-workspace has started"
+at = 2026-12-18T16:54:46Z
+seq = 3009
