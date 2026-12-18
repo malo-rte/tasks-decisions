@@ -2183,7 +2183,7 @@ at = 2026-12-16T10:09:46Z
 seq = 2670
 
 [[train]]
-event = "second-release"
+event = "extra-release"
 plan = 2663
 member = "dt-shared"
 at = 2026-12-16T11:06:29Z
@@ -2250,7 +2250,7 @@ at = 2026-12-16T20:25:19Z
 seq = 2790
 
 [[train]]
-event = "second-release"
+event = "extra-release"
 plan = 2791
 member = "dt-secrets"
 at = 2026-12-16T20:26:50Z
@@ -2284,7 +2284,7 @@ at = 2026-12-16T22:07:44Z
 seq = 2800
 
 [[train]]
-event = "second-release"
+event = "extra-release"
 plan = 2794
 member = "dt-arkiv"
 at = 2026-12-16T22:51:04Z
@@ -2362,7 +2362,7 @@ at = 2026-12-17T02:55:11Z
 seq = 2834
 
 [[train]]
-event = "second-release"
+event = "extra-release"
 plan = 2831
 member = "dt-shared"
 at = 2026-12-17T02:55:25Z
@@ -2382,14 +2382,14 @@ at = 2026-12-17T03:24:40Z
 seq = 2838
 
 [[train]]
-event = "second-release"
+event = "extra-release"
 plan = 2836
 member = "dt-workspace"
 at = 2026-12-17T03:46:05Z
 seq = 2841
 
 [[train]]
-event = "second-release"
+event = "extra-release"
 plan = 2836
 member = "dt-secrets"
 at = 2026-12-17T03:46:14Z
@@ -2424,7 +2424,7 @@ at = 2026-12-17T04:52:41Z
 seq = 2849
 
 [[train]]
-event = "second-release"
+event = "extra-release"
 plan = 2845
 member = "dt-arkiv"
 at = 2026-12-17T04:52:44Z
