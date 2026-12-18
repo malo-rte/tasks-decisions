@@ -266,6 +266,14 @@ postponed = ["SKILLS-TASK-0301"]
 removed = []
 at = 2026-12-17T22:01:32Z
 
+[[release_closed]]
+key = "01MA30CNRGFE4M3PM6NW9C1YBM"
+outcome = "released"
+tag = "v0.39.0"
+tip = "5dd3c7ec52c8b3e4904658306a6f3cdfde084e2f"
+tell = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded", "dt-lab", "dt-config", "dt-net", "dt-install"]
+at = 2026-12-18T01:21:31Z
+
 [[plan_decision]]
 proposal = "dt-office:01MA2FK8HN091WWXBJSWV5Z19F"
 number = 15
