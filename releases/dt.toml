@@ -520,6 +520,11 @@ key = "01MA4BSJEC4BSAXXAVBHQC1DP1"
 to = ["dt-net", "dt-install"]
 at = 2026-12-18T10:57:34Z
 
+[[release_told]]
+key = "01MA4BSJEC4BSAXXAVBHQC1DP1"
+to = ["dt-arkiv"]
+at = 2026-12-18T10:57:35Z
+
 [[plan_decision]]
 proposal = "dt-office:01MA2FK8HN091WWXBJSWV5Z19F"
 number = 15
