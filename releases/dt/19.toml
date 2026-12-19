@@ -1,0 +1,8 @@
+number = 19
+tasks = ["DT-DESKTOP-TASK-0470"]
+
+[[placed]]
+id = "DT-DESKTOP-TASK-0470"
+by = "dt-office"
+at = 2026-12-19T10:36:53Z
+seq = 1
