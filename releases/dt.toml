@@ -529,6 +529,11 @@ tip = "514d957c0583857ab1e3b430aa582668770c64dc"
 tell = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded", "dt-lab", "dt-config", "dt-net", "dt-install"]
 at = 2026-12-19T10:09:19Z
 
+[[release_closed]]
+key = "01MA6XF333DCS8G78Q4HDKX7NB"
+outcome = "withdrawn"
+at = 2026-12-19T10:27:28Z
+
 [[release_told]]
 key = "01MA6W8A3MT8Z9ZQZXNVSHW85V"
 to = ["dt-embedded", "dt-lab", "dt-install"]
