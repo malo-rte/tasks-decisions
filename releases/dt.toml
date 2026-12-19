@@ -656,6 +656,14 @@ key = "01MA8AKNFJPGV9P7SGQKA4P2VS"
 outcome = "withdrawn"
 at = 2026-12-19T23:36:26Z
 
+[[release_closed]]
+key = "01MA8APHHT0PHEX37X3DW4F7WF"
+outcome = "released"
+tag = "v0.32.0"
+tip = "9fec20bcadbca8599aa08b076921690f92369459"
+tell = ["dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-lab", "dt-net", "dt-install"]
+at = 2026-12-19T23:57:37Z
+
 [[release_told]]
 key = "01MA6W8A3MT8Z9ZQZXNVSHW85V"
 to = ["dt-embedded", "dt-lab", "dt-install"]
