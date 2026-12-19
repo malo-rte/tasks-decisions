@@ -2649,6 +2649,12 @@ reason = "the trial release of dt-shared found steps of its release that would f
 at = 2026-12-19T10:27:27Z
 seq = 3084
 
+[[train]]
+event = "started"
+plan = 3088
+at = 2026-12-19T21:55:39Z
+seq = 3093
+
 [[bug_fix]]
 task = "DT-WORKSPACE-TASK-0841"
 member = "dt-workspace"
