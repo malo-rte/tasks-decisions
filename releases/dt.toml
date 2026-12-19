@@ -314,6 +314,12 @@ to = 18
 at = 2026-12-18T16:26:40Z
 seq = 2997
 
+[[postponed]]
+task = "DT-SECRETS-TASK-0449"
+to = 18
+at = 2026-12-19T04:09:29Z
+seq = 3047
+
 [[removed]]
 task = "DT-CONFIG-TASK-0043"
 at = 2026-12-18T16:28:26Z
@@ -392,16 +398,25 @@ by = "Mats Loman <mats.loman@rte.se>"
 at = 2026-12-19T01:14:28Z
 seq = 3040
 
+[[plan_decision]]
+proposal = "dt-office:01MA4Z7Y1GSZ4WJ488J0CHWDTM"
+number = 16
+outcome = "edited"
+reason = "Postpone DT-SECRETS-TASK-0449 to release 18 of dt."
+keeps_train = true
+by = "dt-office"
+at = 2026-12-19T04:09:29Z
+seq = 3048
+
 [plan_decision.plan]
 product = "dt"
 number = 16
 by = "dt-office"
-at = 2026-12-19T01:14:27Z
+at = 2026-12-19T04:09:28Z
 stories = []
 order = ["skills", "dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-config", "dt-net"]
 cycle = ["skills", "dt-shared", "dt-workspace"]
 critical_path = ["task:DT-DESKTOP-TASK-0125", "task:DT-DESKTOP-TASK-0126", "task:DT-DESKTOP-TASK-0127"]
-revert = []
 
 [plan_decision.plan.base]
 dt-arkiv = "caf4e68d8b9cfbc4dade54019dd012b7ca19572f"
@@ -410,7 +425,7 @@ dt-desktop = "4877b3f9b1a40d84f68ee02c38e13982b698b690"
 dt-net = "2faaeeab04a929f6ae3ac98a998884315a4b7490"
 dt-office = "a45d02ec1297b3cee55dee18c8da24952be191df"
 dt-secrets = "39383521be9114d48ad9db0ba0d7d8aecac71f4b"
-dt-shared = "7395855e31e41aa76177e7d8f4336d8a06c482d4"
+dt-shared = "801346f7f21ce5118e0e126bf352956441a7eb33"
 dt-workspace = "1d24c9b2600965f2457d3165313d125c6c43a01c"
 skills = "027e7adf2dfc6289880a7d79b90d758f92879dfe"
 
@@ -536,14 +551,6 @@ member = "skills"
 
 [[plan_decision.plan.task]]
 id = "DT-SECRETS-TASK-0448"
-member = "dt-secrets"
-
-[[plan_decision.plan.task]]
-id = "DT-SHARED-TASK-0564"
-member = "dt-shared"
-
-[[plan_decision.plan.task]]
-id = "DT-SECRETS-TASK-0449"
 member = "dt-secrets"
 
 [[plan_decision.plan.task]]
@@ -1013,16 +1020,6 @@ kind = "release"
 
 [[plan_decision.plan.wait]]
 before = "task:DT-SECRETS-TASK-0448"
-after = "release:dt-secrets"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-SHARED-TASK-0564"
-after = "release:dt-shared"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-SECRETS-TASK-0449"
 after = "release:dt-secrets"
 kind = "release"
 
@@ -1811,11 +1808,31 @@ before = "release:dt-workspace"
 after = "adoption:dt-desktop:dt-arkiv"
 kind = "crate"
 
-[[plan_decision.plan.outside]]
+[[plan_decision.plan.revert]]
+member = "dt-shared"
+commit = "7395855e31e41aa76177e7d8f4336d8a06c482d4"
+conflict = []
+pack_files = []
+
+[[plan_decision.plan.revert]]
+member = "dt-shared"
+commit = "e0a53880b81794cf737c4290828c175e5a4348d2"
+conflict = []
+pack_files = []
+
+[[plan_decision.plan.revert]]
+member = "dt-secrets"
+commit = "ee2155e6ef0079c3c7317f5c83df4c9290dc5070"
 task = "DT-SECRETS-TASK-0449"
-waits_for = "DT-SECRETS-TASK-0446"
-why = "postponed"
-project = "dt-secrets"
+conflict = []
+pack_files = []
+
+[[plan_decision.plan.revert]]
+member = "dt-secrets"
+commit = "d8877d52c194477c5ab842eb58c4f18da7000093"
+task = "DT-SECRETS-TASK-0449"
+conflict = ["docs/INDEX.adoc", "docs/_index.yaml", "docs/design/DEV-TOOLS-DES-0033-clipboard-sync/DEV-TOOLS-DES-0033-clipboard-sync.adoc", "docs/requirements/DEV-TOOLS-REQ-0016-clipboard-sync/DEV-TOOLS-REQ-0016-clipboard-sync.adoc"]
+pack_files = []
 
 [[plan_decision.plan.outside]]
 task = "DT-SECRETS-TASK-0432"
@@ -1831,16 +1848,6 @@ why = "mark"
 task = "DT-WORKSPACE-TASK-0830"
 waits_for = "dt-office's reply with the warnings of the release run of release 15 (message 01MA574WNGXGZAPMYVJHC25GCC)"
 why = "mark"
-
-[[plan_decision.plan.needs_input]]
-task = "DT-SECRETS-TASK-0417"
-member = "dt-secrets"
-questions = ["A bundle's date of creation is inside its encrypted document, on purpose, so that a found file does not tell which machine it belongs to. Should the installer show only the web version before it asks for a card, or should the bundle file gain the date in clear, outside the part the signature covers?"]
-
-[[plan_decision.plan.needs_input]]
-task = "DT-SHARED-TASK-0518"
-member = "dt-shared"
-questions = ["Where does the path query that combines backup-exclude.d and .backupignore live: in dt-arkiv's backup-core, which already applies .backupignore for both bbackup and wfm and would call dt-shared's dt-backup-exclude, or in dt-shared's dt-backup-exclude, which means moving dt-arkiv's whole ignore engine into dt-shared?"]
 
 [[plan_decision.plan.adoption]]
 member = "dt-office"
