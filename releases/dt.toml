@@ -612,6 +612,11 @@ tag = "v0.11.0"
 tip = "a0f0d23cb13f20c061e2de9a4eab800ef1e5550f"
 at = 2026-12-19T21:56:38Z
 
+[[release_closed]]
+key = "01MA8AH99HEXQ3G4W7RDXRSJEW"
+outcome = "withdrawn"
+at = 2026-12-19T23:35:03Z
+
 [[release_told]]
 key = "01MA6W8A3MT8Z9ZQZXNVSHW85V"
 to = ["dt-embedded", "dt-lab", "dt-install"]
