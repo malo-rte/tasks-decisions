@@ -1975,6 +1975,13 @@ plan = 3027
 at = 2026-12-19T01:12:42Z
 seq = 3038
 
+[[train]]
+event = "stopped"
+plan = 3027
+reason = "the developer made a new decision on the plan of the release"
+at = 2026-12-19T01:14:29Z
+seq = 3041
+
 [[bug_fix]]
 task = "DT-WORKSPACE-TASK-0841"
 member = "dt-workspace"
