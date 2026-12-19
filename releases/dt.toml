@@ -2796,6 +2796,12 @@ reason = "the trial release of dt-config found steps of its release that would f
 at = 2026-12-19T23:35:03Z
 seq = 3103
 
+[[train]]
+event = "started"
+plan = 3105
+at = 2026-12-19T23:36:10Z
+seq = 3106
+
 [[bug_fix]]
 task = "DT-WORKSPACE-TASK-0841"
 member = "dt-workspace"
