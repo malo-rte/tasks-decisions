@@ -714,6 +714,11 @@ key = "01MA8APHHT0PHEX37X3DW4F7WF"
 to = ["dt-lab", "dt-install"]
 at = 2026-12-19T23:57:45Z
 
+[[release_told]]
+key = "01MA8APHHT0PHEX37X3DW4F7WF"
+to = ["dt-workspace"]
+at = 2026-12-19T23:57:47Z
+
 [[plan_decision]]
 proposal = "dt-office:01MA4Z7Y1GSZ4WJ488J0CHWDTM"
 number = 16
