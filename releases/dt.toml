@@ -384,6 +384,12 @@ postponed = ["SKILLS-TASK-0301"]
 removed = []
 at = 2026-12-19T04:49:38Z
 
+[[release_closed]]
+key = "01MA6A4XTX4TX887R3QWNW215G"
+outcome = "failed"
+why = "its member reported that the release failed: verify (fix on next): python3 tools/run-tests.py exited 1. The suite of test-writing-rules ran past its limit of 300 seconds in the full test run; alone it passes 949 tests in 245 seconds. SKILLS-TASK-0307 makes the suite fit its limit. Choose SKILLS-TASK-0307 for the release and send the request again after its fix is on next. Nothing was pushed; next has the local revert of 7c6fc49 and the staged release commit, which release-request restore-main removes after your yes."
+at = 2026-12-19T05:11:18Z
+
 [[plan_decision]]
 proposal = "dt-office:01MA4Z7Y1GSZ4WJ488J0CHWDTM"
 number = 16
