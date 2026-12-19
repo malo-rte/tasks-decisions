@@ -1,8 +1,14 @@
 number = 19
-tasks = ["DT-DESKTOP-TASK-0470"]
+tasks = ["DT-DESKTOP-TASK-0470", "DT-DESKTOP-TASK-0471"]
 
 [[placed]]
 id = "DT-DESKTOP-TASK-0470"
 by = "dt-office"
 at = 2026-12-19T10:36:53Z
 seq = 1
+
+[[placed]]
+id = "DT-DESKTOP-TASK-0471"
+by = "dt-office"
+at = 2026-12-19T10:37:01Z
+seq = 2
