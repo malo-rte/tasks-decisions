@@ -1,5 +1,5 @@
 number = 16
-tasks = ["DT-LAB-TASK-0001", "DT-LAB-TASK-0004", "DT-LAB-TASK-0007", "DT-LAB-TASK-0008", "DT-LAB-TASK-0009", "DT-LAB-TASK-0010", "DT-LAB-TASK-0005", "DT-LAB-TASK-0003", "DT-LAB-TASK-0002", "DT-LAB-TASK-0012", "DT-LAB-TASK-0013", "DT-LAB-TASK-0014", "DT-LAB-TASK-0016", "DT-LAB-TASK-0017", "DT-LAB-TASK-0015", "DT-LAB-TASK-0018", "DT-LAB-TASK-0019", "DT-LAB-TASK-0020", "DT-LAB-TASK-0021", "DT-LAB-TASK-0023", "DT-ARKIV-TASK-0019", "DT-DESKTOP-TASK-0013", "DT-DESKTOP-TASK-0125", "DT-DESKTOP-TASK-0126", "DT-DESKTOP-TASK-0127", "DT-DESKTOP-TASK-0129", "DT-SECRETS-TASK-0125", "DT-SECRETS-TASK-0148", "DT-SECRETS-TASK-0144", "DT-SECRETS-TASK-0150", "DT-WORKSPACE-TASK-0769", "DT-WORKSPACE-TASK-0770", "DT-WORKSPACE-TASK-0796", "DT-WORKSPACE-TASK-0797", "DT-WORKSPACE-TASK-0798", "DT-WORKSPACE-TASK-0799", "DT-WORKSPACE-TASK-0803", "DT-OFFICE-TASK-0128", "SKILLS-TASK-0301", "DT-DESKTOP-TASK-0397", "DT-DESKTOP-TASK-0446", "DT-DESKTOP-TASK-0447", "DT-DESKTOP-TASK-0448", "DT-DESKTOP-TASK-0449", "DT-DESKTOP-TASK-0450", "DT-DESKTOP-TASK-0451", "DT-SECRETS-TASK-0446", "DT-SECRETS-TASK-0447", "DT-SECRETS-TASK-0448", "DT-SECRETS-TASK-0449", "DT-INSTALL-TASK-0003", "DT-INSTALL-TASK-0004", "DT-INSTALL-TASK-0005", "DT-INSTALL-TASK-0006", "DT-INSTALL-TASK-0007", "DT-INSTALL-TASK-0008", "DT-INSTALL-TASK-0009", "DT-WORKSPACE-TASK-0811", "DT-WORKSPACE-TASK-0749", "DT-WORKSPACE-TASK-0778", "DT-WORKSPACE-TASK-0795", "DT-DESKTOP-TASK-0294", "DT-DESKTOP-TASK-0325", "DT-SHARED-TASK-0516", "DT-SHARED-TASK-0518", "DT-SHARED-TASK-0517", "DT-DESKTOP-TASK-0295", "DT-DESKTOP-TASK-0296", "DT-DESKTOP-TASK-0351", "DT-ARKIV-TASK-0172", "DT-DESKTOP-TASK-0435", "DT-DESKTOP-TASK-0436", "DT-WORKSPACE-TASK-0804", "DT-INSTALL-TASK-0015", "DT-WORKSPACE-TASK-0830", "DT-WORKSPACE-TASK-0831", "SKILLS-TASK-0303", "DT-SHARED-TASK-0561", "DT-SECRETS-TASK-0479", "DT-OFFICE-TASK-0132", "DT-ARKIV-TASK-0260", "DT-SHARED-TASK-0562", "SKILLS-TASK-0306", "SKILLS-TASK-0305", "DT-SECRETS-TASK-0480", "DT-DESKTOP-TASK-0445", "DT-WORKSPACE-TASK-0834", "DT-ARKIV-TASK-0261", "DT-WORKSPACE-TASK-0835", "DT-WORKSPACE-TASK-0836", "DT-OFFICE-TASK-0133", "DT-SECRETS-TASK-0429", "DT-WORKSPACE-TASK-0340", "DT-DESKTOP-TASK-0039", "DT-DESKTOP-TASK-0056", "DT-SECRETS-TASK-0048", "DT-NET-TASK-0004", "DT-NET-TASK-0005", "DT-CONFIG-TASK-0026", "DT-WORKSPACE-TASK-0837", "DT-WORKSPACE-TASK-0838", "DT-NET-TASK-0056", "DT-NET-TASK-0057", "DT-NET-TASK-0058", "DT-SECRETS-TASK-0041", "DT-OFFICE-TASK-0135", "DT-WORKSPACE-TASK-0841", "SKILLS-TASK-0307", "DT-OFFICE-TASK-0139", "DT-SECRETS-TASK-0487", "DT-SECRETS-TASK-0488", "DT-SECRETS-TASK-0489"]
+tasks = ["DT-LAB-TASK-0001", "DT-LAB-TASK-0004", "DT-LAB-TASK-0007", "DT-LAB-TASK-0008", "DT-LAB-TASK-0009", "DT-LAB-TASK-0010", "DT-LAB-TASK-0005", "DT-LAB-TASK-0003", "DT-LAB-TASK-0002", "DT-LAB-TASK-0012", "DT-LAB-TASK-0013", "DT-LAB-TASK-0014", "DT-LAB-TASK-0016", "DT-LAB-TASK-0017", "DT-LAB-TASK-0015", "DT-LAB-TASK-0018", "DT-LAB-TASK-0019", "DT-LAB-TASK-0020", "DT-LAB-TASK-0021", "DT-LAB-TASK-0023", "DT-ARKIV-TASK-0019", "DT-DESKTOP-TASK-0013", "DT-DESKTOP-TASK-0125", "DT-DESKTOP-TASK-0126", "DT-DESKTOP-TASK-0127", "DT-DESKTOP-TASK-0129", "DT-SECRETS-TASK-0125", "DT-SECRETS-TASK-0148", "DT-SECRETS-TASK-0144", "DT-SECRETS-TASK-0150", "DT-WORKSPACE-TASK-0769", "DT-WORKSPACE-TASK-0770", "DT-WORKSPACE-TASK-0796", "DT-WORKSPACE-TASK-0797", "DT-WORKSPACE-TASK-0798", "DT-WORKSPACE-TASK-0799", "DT-WORKSPACE-TASK-0803", "DT-OFFICE-TASK-0128", "SKILLS-TASK-0301", "DT-DESKTOP-TASK-0397", "DT-DESKTOP-TASK-0446", "DT-DESKTOP-TASK-0447", "DT-DESKTOP-TASK-0448", "DT-DESKTOP-TASK-0449", "DT-DESKTOP-TASK-0450", "DT-DESKTOP-TASK-0451", "DT-SECRETS-TASK-0446", "DT-SECRETS-TASK-0447", "DT-SECRETS-TASK-0448", "DT-SECRETS-TASK-0449", "DT-INSTALL-TASK-0003", "DT-INSTALL-TASK-0004", "DT-INSTALL-TASK-0005", "DT-INSTALL-TASK-0006", "DT-INSTALL-TASK-0007", "DT-INSTALL-TASK-0008", "DT-INSTALL-TASK-0009", "DT-WORKSPACE-TASK-0811", "DT-WORKSPACE-TASK-0749", "DT-WORKSPACE-TASK-0778", "DT-WORKSPACE-TASK-0795", "DT-DESKTOP-TASK-0294", "DT-DESKTOP-TASK-0325", "DT-SHARED-TASK-0516", "DT-SHARED-TASK-0518", "DT-SHARED-TASK-0517", "DT-DESKTOP-TASK-0295", "DT-DESKTOP-TASK-0296", "DT-DESKTOP-TASK-0351", "DT-ARKIV-TASK-0172", "DT-DESKTOP-TASK-0435", "DT-DESKTOP-TASK-0436", "DT-WORKSPACE-TASK-0804", "DT-INSTALL-TASK-0015", "DT-WORKSPACE-TASK-0830", "DT-WORKSPACE-TASK-0831", "SKILLS-TASK-0303", "DT-SHARED-TASK-0561", "DT-SECRETS-TASK-0479", "DT-OFFICE-TASK-0132", "DT-ARKIV-TASK-0260", "DT-SHARED-TASK-0562", "SKILLS-TASK-0306", "SKILLS-TASK-0305", "DT-SECRETS-TASK-0480", "DT-DESKTOP-TASK-0445", "DT-WORKSPACE-TASK-0834", "DT-ARKIV-TASK-0261", "DT-WORKSPACE-TASK-0835", "DT-WORKSPACE-TASK-0836", "DT-OFFICE-TASK-0133", "DT-SECRETS-TASK-0429", "DT-WORKSPACE-TASK-0340", "DT-DESKTOP-TASK-0039", "DT-DESKTOP-TASK-0056", "DT-SECRETS-TASK-0048", "DT-NET-TASK-0004", "DT-NET-TASK-0005", "DT-CONFIG-TASK-0026", "DT-WORKSPACE-TASK-0837", "DT-WORKSPACE-TASK-0838", "DT-NET-TASK-0056", "DT-NET-TASK-0057", "DT-NET-TASK-0058", "DT-SECRETS-TASK-0041", "DT-OFFICE-TASK-0135", "DT-WORKSPACE-TASK-0841", "SKILLS-TASK-0307", "DT-OFFICE-TASK-0139", "DT-SECRETS-TASK-0487", "DT-SECRETS-TASK-0488", "DT-SECRETS-TASK-0489", "DT-NET-TASK-0065"]
 scope = ["dt-office", "skills", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-config", "dt-net", "dt-install"]
 
 [[approved]]
@@ -751,11 +751,20 @@ by = "Mats Loman <mats.loman@rte.se>"
 at = 2026-12-19T10:37:56Z
 seq = 3088
 
+[[plan_decision]]
+proposal = "dt-office:01MA4Z7Y1GSZ4WJ488J0CHWDTM"
+number = 16
+outcome = "edited"
+reason = "Choose DT-NET-TASK-0065 for the next release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-19T21:57:06Z
+seq = 3095
+
 [plan_decision.plan]
 product = "dt"
 number = 16
 by = "dt-office"
-at = 2026-12-19T10:37:53Z
+at = 2026-12-19T21:57:04Z
 stories = []
 order = ["skills", "dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-config", "dt-net", "dt-install"]
 critical_path = ["task:SKILLS-TASK-0193", "release:skills", "task:DT-SHARED-TASK-0563", "release:dt-shared", "task:DT-WORKSPACE-TASK-0839", "release:dt-workspace", "task:DT-DESKTOP-TASK-0439", "task:DT-DESKTOP-TASK-0438", "task:DT-DESKTOP-TASK-0397", "release:dt-desktop"]
@@ -763,21 +772,17 @@ critical_path = ["task:SKILLS-TASK-0193", "release:skills", "task:DT-SHARED-TASK
 [plan_decision.plan.base]
 dt-arkiv = "b1ef84a413900ea80345d5475d9696006fa053a5"
 dt-config = "6ee54a1860dce3708cc03217851f9129fcfc64bd"
-dt-desktop = "2c70b2271bab0f3a9806b0803b706668395b94b4"
-dt-install = "a5b8b47f82d24c088629ab16aee9f9a38db57475"
+dt-desktop = "1c6a6e24c3fcacd557c08eea6f0c0d76c2f6950d"
+dt-install = "381d2735bd9fdbebeb825665aa1c42201a72a9eb"
 dt-net = "4127cb79533ceaac740db1a1188ede5e0fbf8385"
-dt-office = "32afecae4232a404f04a5f1e3175d005a1045c44"
+dt-office = "0f7838b0d10e7b3aad33fa1e113747881f84685b"
 dt-secrets = "6e562ca32eb26e8fd44cac383d613e9103530512"
 dt-shared = "6b1a3df9b8544cf2d34946f77c2e978d3feed09e"
-dt-workspace = "1d24c9b2600965f2457d3165313d125c6c43a01c"
+dt-workspace = "e0a57fd79bbe1947035f1d58eee5fa06c540e378"
 skills = "1bfba2d5e72274a3213682f8770d97d66e5abc10"
 
 [[plan_decision.plan.task]]
 id = "DT-WORKSPACE-TASK-0769"
-member = "dt-workspace"
-
-[[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0803"
 member = "dt-workspace"
 
 [[plan_decision.plan.task]]
@@ -885,6 +890,10 @@ id = "DT-WORKSPACE-TASK-0799"
 member = "dt-workspace"
 
 [[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0803"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
 id = "DT-OFFICE-TASK-0128"
 member = "dt-office"
 
@@ -943,10 +952,6 @@ member = "dt-net"
 [[plan_decision.plan.task]]
 id = "DT-INSTALL-TASK-0007"
 member = "dt-install"
-
-[[plan_decision.plan.task]]
-id = "DT-SECRETS-TASK-0483"
-member = "dt-secrets"
 
 [[plan_decision.plan.task]]
 id = "DT-INSTALL-TASK-0008"
@@ -1113,6 +1118,10 @@ id = "DT-OFFICE-TASK-0139"
 member = "dt-office"
 
 [[plan_decision.plan.task]]
+id = "DT-NET-TASK-0065"
+member = "dt-net"
+
+[[plan_decision.plan.task]]
 id = "DT-ARKIV-TASK-0263"
 member = "dt-arkiv"
 
@@ -1178,11 +1187,6 @@ member = "dt-workspace"
 
 [[plan_decision.plan.wait]]
 before = "task:DT-WORKSPACE-TASK-0769"
-after = "release:dt-workspace"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0803"
 after = "release:dt-workspace"
 kind = "release"
 
@@ -1387,6 +1391,11 @@ after = "release:dt-workspace"
 kind = "release"
 
 [[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0803"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
 before = "task:DT-OFFICE-TASK-0128"
 after = "release:dt-office"
 kind = "release"
@@ -1532,22 +1541,17 @@ after = "release:dt-install"
 kind = "work"
 
 [[plan_decision.plan.wait]]
+before = "task:DT-SECRETS-TASK-0487"
+after = "task:DT-INSTALL-TASK-0007"
+kind = "task"
+
+[[plan_decision.plan.wait]]
 before = "task:DT-INSTALL-TASK-0007"
 after = "release:dt-install"
 kind = "release"
 
 [[plan_decision.plan.wait]]
-before = "task:DT-SECRETS-TASK-0483"
-after = "release:dt-secrets"
-kind = "release"
-
-[[plan_decision.plan.wait]]
 before = "task:DT-INSTALL-TASK-0003"
-after = "task:DT-INSTALL-TASK-0008"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-SECRETS-TASK-0483"
 after = "task:DT-INSTALL-TASK-0008"
 kind = "task"
 
@@ -1799,6 +1803,11 @@ kind = "release"
 [[plan_decision.plan.wait]]
 before = "task:DT-OFFICE-TASK-0139"
 after = "release:dt-office"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-NET-TASK-0065"
+after = "release:dt-net"
 kind = "release"
 
 [[plan_decision.plan.wait]]
@@ -2385,6 +2394,12 @@ pack_files = []
 
 [[plan_decision.plan.revert]]
 member = "dt-secrets"
+commit = "e6aa2806704f8bee8df74b5ce5297fbda6fb0cda"
+conflict = []
+pack_files = []
+
+[[plan_decision.plan.revert]]
+member = "dt-secrets"
 commit = "f833ef8158f6496b27c58c4de8123e35413b9fe7"
 conflict = []
 pack_files = []
@@ -2428,14 +2443,10 @@ conflict = []
 pack_files = []
 
 [[plan_decision.plan.outside]]
-task = "DT-WORKSPACE-TASK-0830"
-waits_for = "dt-office's reply with the warnings of the release run of release 15 (message 01MA574WNGXGZAPMYVJHC25GCC)"
-why = "mark"
-
-[[plan_decision.plan.needs_input]]
 task = "DT-INSTALL-TASK-0007"
-member = "dt-install"
-questions = ["OI-007: does devtools-bundle apply place the network credential files once during the installation, under /persist, or again at each boot before the network starts?"]
+waits_for = "dt-net releases a Nix flake of dt-netd (handoff 01MA84TNTSXHQ5N77ZGZKDTF4D)"
+why = "planned-release"
+project = "dt-net"
 
 [[plan_decision.plan.adoption]]
 member = "dt-office"
