@@ -2705,6 +2705,14 @@ plan = 3095
 at = 2026-12-19T22:05:25Z
 seq = 3097
 
+[[train]]
+event = "stopped"
+plan = 3095
+member = "dt-shared"
+reason = "the trial release of dt-shared found steps of its release that would fail: sign: gpg.format is not set, not ssh, in the checkout's settings (requirement: signing); sign: user.signingkey is not set in the checkout's settings (requirement: signing); version: /opt/venv/bin/python3 /run/user/1000/taskctl-trial-065778572ac8879b/checkout/.claude/skills/release/scripts/bump-version --root /tmp/release-trial-xbg3k9uo/project minor exited 1: note: offline mode (via `--offline`) can sometimes cause surprising resol (requirement: version)"
+at = 2026-12-19T22:05:50Z
+seq = 3098
+
 [[bug_fix]]
 task = "DT-WORKSPACE-TASK-0841"
 member = "dt-workspace"
