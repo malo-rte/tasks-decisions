@@ -824,6 +824,12 @@ outcome = "failed"
 why = "its member reported that the release failed: step 2: the revert of d8877d52c194477c5ab842eb58c4f18da7000093 (Search the clipboard history from the command line, Refs: DT-SECRETS-TASK-0449, a postponed task) conflicts in docs/INDEX.adoc, docs/_index.yaml, docs/design/DEV-TOOLS-DES-0033-clipboard-sync/DEV-TOOLS-DES-0033-clipboard-sync.adoc and docs/requirements/DEV-TOOLS-REQ-0016-clipboard-sync/DEV-TOOLS-REQ-0016-clipboard-sync.adoc, because the later commits d9fc7c0 and 793c3fd of approved tasks change the same lines. The revert was aborted; the three reverts before it are local commits on next, and nothing is pushed. Please decide on next: either approve DT-SECRETS-TASK-0449 for this release, or let dt-secrets commit on next a revert of d8877d5 that keeps the later changes to those documents, and send the request again after the review."
 at = 2026-12-20T07:02:14Z
 
+[[release_closed]]
+key = "01MA94QZE17V4AWTP8NNQBREM6"
+outcome = "failed"
+why = "its member reported that the release failed: step 2 would fail: in a temporary worktree of origin/next, the reverts of dee4e3b, e6aa280, f833ef8 and ee2155e apply, and the revert of d8877d5 (Refs: DT-SECRETS-TASK-0449) then conflicts in docs/INDEX.adoc, docs/_index.yaml, DES-0033 and REQ-0016, as in request 01MA943410QTXDYM437VXZ59WM. I did not run prepare, so next is unchanged and nothing is pushed. dee4e3b is the hand-made revert of 0449's two commits ee2155e and d8877d5, so together the three change nothing in the code. Please send the request again with dee4e3b, ee2155e and d8877d5 out of revert and in untasked (or assigned), and only e6aa280 and f833ef8 in revert."
+at = 2026-12-20T07:13:37Z
+
 [[release_told]]
 key = "01MA6W8A3MT8Z9ZQZXNVSHW85V"
 to = ["dt-embedded", "dt-lab", "dt-install"]
