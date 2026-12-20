@@ -254,6 +254,14 @@ by = "dt-office"
 at = 2026-12-20T23:24:53Z
 seq = 3279
 
+[[sent_back]]
+task = "DT-SHARED-TASK-0574"
+comment = "01MAAX2D32C7XZXQ12700SDYMK"
+commits = ["6834b3f9b939be6b77431cde3fcf9d14e6abc8ee", "68dd0c48ff45fbe83d35aae8700655e7c91f8698"]
+by = "dt-office"
+at = 2026-12-20T23:37:25Z
+seq = 3282
+
 [[postponed]]
 task = "DT-SECRETS-TASK-0494"
 to = 18
