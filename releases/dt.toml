@@ -3431,6 +3431,12 @@ reason = 'the trial release of dt-desktop found steps of its release that would 
 at = 2026-12-20T14:08:59Z
 seq = 3164
 
+[[train]]
+event = "started"
+plan = 3154
+at = 2026-12-20T14:10:49Z
+seq = 3166
+
 [[bug_fix]]
 task = "DT-WORKSPACE-TASK-0841"
 member = "dt-workspace"
