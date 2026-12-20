@@ -3532,6 +3532,13 @@ plan = 3175
 at = 2026-12-20T18:33:43Z
 seq = 3176
 
+[[train]]
+event = "extra-release"
+plan = 3175
+member = "skills"
+at = 2026-12-20T18:33:43Z
+seq = 3177
+
 [[bug_fix]]
 task = "DT-WORKSPACE-TASK-0841"
 member = "dt-workspace"
