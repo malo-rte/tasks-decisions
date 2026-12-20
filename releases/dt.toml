@@ -3526,6 +3526,12 @@ reason = "the trial release of dt-install found steps of its release that would 
 at = 2026-12-20T16:34:56Z
 seq = 3172
 
+[[train]]
+event = "started"
+plan = 3175
+at = 2026-12-20T18:33:43Z
+seq = 3176
+
 [[bug_fix]]
 task = "DT-WORKSPACE-TASK-0841"
 member = "dt-workspace"
