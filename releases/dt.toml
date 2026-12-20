@@ -313,3 +313,11 @@ seq = 3230
 task = "DT-LAB-TASK-0023"
 at = 2026-12-20T20:47:12Z
 seq = 3231
+
+[[plan_decision]]
+proposal = "dt-office:01MAAKNNC81RFD9JA62MWSV7BF"
+number = 17
+outcome = "approved"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-20T20:54:15Z
+seq = 3234
