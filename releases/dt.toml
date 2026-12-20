@@ -25,3 +25,9 @@ task = "DT-SECRETS-TASK-0491"
 to = 18
 at = 2026-12-20T20:45:22Z
 seq = 3182
+
+[[postponed]]
+task = "DT-SECRETS-TASK-0479"
+to = 18
+at = 2026-12-20T20:45:23Z
+seq = 3183
