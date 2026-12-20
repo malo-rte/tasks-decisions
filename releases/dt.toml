@@ -966,6 +966,14 @@ tip = "2694f759b25b11a3686e2b074c13704fdf3c8887"
 tell = ["dt-install"]
 at = 2026-12-20T10:29:24Z
 
+[[release_closed]]
+key = "01MA9H64BS9AKWMBPHBCZ1QKG4"
+outcome = "released"
+tag = "v0.17.0"
+tip = "a81bd17e3658dcc91f36149d46973cd27fdd86fc"
+tell = ["dt-desktop"]
+at = 2026-12-20T10:53:08Z
+
 [[release_told]]
 key = "01MA6W8A3MT8Z9ZQZXNVSHW85V"
 to = ["dt-embedded", "dt-lab", "dt-install"]
