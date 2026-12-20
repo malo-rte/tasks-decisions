@@ -3126,6 +3126,14 @@ plan = 3113
 at = 2026-12-20T07:12:57Z
 seq = 3137
 
+[[train]]
+event = "stopped"
+plan = 3113
+member = "dt-secrets"
+reason = "the release of dt-secrets failed; its member reported that the release failed: step 2 would fail: in a temporary worktree of origin/next, the reverts of dee4e3b, e6aa280, f833ef8 and ee2155e apply, and the revert of d8877d5 (Refs: DT-SECRETS-TASK-0449) then conflicts in docs/INDEX.adoc, docs/_index.yaml, DES-0033 and REQ-0016, as in request 01MA943410QTXDYM437VXZ59WM. I did not run prepare, so next is unchanged and nothing is pushed. dee4e3b is the hand-made revert of 0449's two commits ee2155e and d8877d5, so together the three change nothing in the code. Please send the request again with dee4e3b, ee2155e and d8877d5 out of revert and in untasked (or assigned), and only e6aa280 and f833ef8 in revert."
+at = 2026-12-20T07:13:37Z
+seq = 3138
+
 [[bug_fix]]
 task = "DT-WORKSPACE-TASK-0841"
 member = "dt-workspace"
