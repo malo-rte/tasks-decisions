@@ -1179,6 +1179,11 @@ key = "01MA9H64BS9AKWMBPHBCZ1QKG4"
 to = ["dt-desktop"]
 at = 2026-12-20T10:53:09Z
 
+[[release_told]]
+key = "01MAABPD3YKRYY9JYNGQKS3S64"
+to = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded", "dt-lab", "dt-config", "dt-net", "dt-install"]
+at = 2026-12-20T19:22:07Z
+
 [[plan_decision]]
 proposal = "dt-office:01MA4Z7Y1GSZ4WJ488J0CHWDTM"
 number = 16
