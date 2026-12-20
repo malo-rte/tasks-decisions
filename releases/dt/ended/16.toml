@@ -635,12 +635,6 @@ to = 18
 at = 2026-12-18T16:17:39Z
 seq = 2978
 
-[[postponed]]
-task = "DT-CONFIG-TASK-0046"
-to = 17
-at = 2026-12-19T23:35:25Z
-seq = 3104
-
 [[removed]]
 task = "DT-CONFIG-TASK-0043"
 at = 2026-12-18T16:28:26Z
