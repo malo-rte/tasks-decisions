@@ -2140,3 +2140,10 @@ event = "started"
 plan = 3267
 at = 2026-12-20T22:45:45Z
 seq = 3269
+
+[[train]]
+event = "stopped"
+plan = 3267
+reason = "the developer made a new decision on the plan of the release"
+at = 2026-12-20T22:52:55Z
+seq = 3272
