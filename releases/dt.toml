@@ -3417,6 +3417,14 @@ plan = 3154
 at = 2026-12-20T10:47:27Z
 seq = 3157
 
+[[train]]
+event = "stopped"
+plan = 3154
+member = "dt-desktop"
+reason = 'the trial release of dt-desktop found steps of its release that would fail: check next: tasks without a changelog entry: DT-DESKTOP-TASK-0459: no changelog.d/DT-DESKTOP-TASK-0459.md and no commit of the task with the trailer "Changelog: none, REASON"; DT-DESKTOP-TASK-0460: no changelog.d/DT-DESKTOP-TASK-0460.md and no commit of the task with the trailer "Changelog: none, REASON" (requirement: entries)'
+at = 2026-12-20T14:08:59Z
+seq = 3164
+
 [[bug_fix]]
 task = "DT-WORKSPACE-TASK-0841"
 member = "dt-workspace"
