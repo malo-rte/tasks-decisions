@@ -3013,6 +3013,12 @@ reason = "the release of dt-workspace failed; its release does not pass the rele
 at = 2026-12-20T02:09:31Z
 seq = 3127
 
+[[train]]
+event = "started"
+plan = 3113
+at = 2026-12-20T02:09:59Z
+seq = 3128
+
 [[bug_fix]]
 task = "DT-WORKSPACE-TASK-0841"
 member = "dt-workspace"
