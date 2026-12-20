@@ -807,6 +807,12 @@ accepted = "Tag v0.43.0 exists; the train checked a stale clone (DT-WORKSPACE-TA
 tell = ["dt-desktop"]
 at = 2026-12-20T03:11:29Z
 
+[[release_closed]]
+key = "01MA9434HV8QM5NRE5B4G0RZ4H"
+outcome = "failed"
+why = "its member reported that the release failed: step 2: the revert of d8877d52c194477c5ab842eb58c4f18da7000093 (Search the clipboard history from the command line, Refs: DT-SECRETS-TASK-0449, a postponed task) conflicts in docs/INDEX.adoc, docs/_index.yaml, docs/design/DEV-TOOLS-DES-0033-clipboard-sync/DEV-TOOLS-DES-0033-clipboard-sync.adoc and docs/requirements/DEV-TOOLS-REQ-0016-clipboard-sync/DEV-TOOLS-REQ-0016-clipboard-sync.adoc, because the later commits d9fc7c0 and 793c3fd of approved tasks change the same lines. The revert was aborted; the three reverts before it are local commits on next, and nothing is pushed. Please decide on next: either approve DT-SECRETS-TASK-0449 for this release, or let dt-secrets commit on next a revert of d8877d5 that keeps the later changes to those documents, and send the request again after the review."
+at = 2026-12-20T07:02:14Z
+
 [[release_told]]
 key = "01MA6W8A3MT8Z9ZQZXNVSHW85V"
 to = ["dt-embedded", "dt-lab", "dt-install"]
