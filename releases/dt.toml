@@ -3040,6 +3040,12 @@ reason = "the developer stopped the release train"
 at = 2026-12-20T03:11:55Z
 seq = 3129
 
+[[train]]
+event = "started"
+plan = 3113
+at = 2026-12-20T03:11:57Z
+seq = 3130
+
 [[bug_fix]]
 task = "DT-WORKSPACE-TASK-0841"
 member = "dt-workspace"
