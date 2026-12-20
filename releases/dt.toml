@@ -169,3 +169,9 @@ task = "DT-CONFIG-TASK-0013"
 to = 18
 at = 2026-12-20T20:45:44Z
 seq = 3206
+
+[[postponed]]
+task = "DT-CONFIG-TASK-0049"
+to = 18
+at = 2026-12-20T20:45:44Z
+seq = 3207
