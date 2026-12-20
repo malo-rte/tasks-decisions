@@ -3350,6 +3350,12 @@ reason = "the developer made a new decision on the plan of the release"
 at = 2026-12-20T10:42:18Z
 seq = 3152
 
+[[train]]
+event = "started"
+plan = 3154
+at = 2026-12-20T10:47:27Z
+seq = 3157
+
 [[bug_fix]]
 task = "DT-WORKSPACE-TASK-0841"
 member = "dt-workspace"
