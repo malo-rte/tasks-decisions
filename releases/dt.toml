@@ -139,3 +139,9 @@ task = "DT-SHARED-TASK-0573"
 to = 18
 at = 2026-12-20T20:45:40Z
 seq = 3201
+
+[[postponed]]
+task = "DT-DESKTOP-TASK-0010"
+to = 18
+at = 2026-12-20T20:45:41Z
+seq = 3202
