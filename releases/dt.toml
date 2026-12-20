@@ -946,6 +946,17 @@ postponed = ["DT-DESKTOP-TASK-0294", "DT-DESKTOP-TASK-0295", "DT-DESKTOP-TASK-02
 removed = []
 at = 2026-12-20T14:10:49Z
 
+[[release_started]]
+key = "01MAABPD3YKRYY9JYNGQKS3S64"
+member = "skills"
+main = "514d957c0583857ab1e3b430aa582668770c64dc"
+approved = ["70f6171a885847622b0e27925ffe08d210176345", "10e9c496e3c652068f4314142c68efbdd628731f", "71d9c8788cf1feb51532fceedada1c8f84ac6401", "0bbd8cc5a1d8f14c1945b802d7f083b751236c2c"]
+revert = []
+untasked = ["1bfba2d5e72274a3213682f8770d97d66e5abc10"]
+postponed = ["SKILLS-TASK-0301"]
+removed = []
+at = 2026-12-20T18:33:43Z
+
 [[release_closed]]
 key = "01MA6A4XTX4TX887R3QWNW215G"
 outcome = "failed"
