@@ -713,6 +713,12 @@ task = "DT-ARKIV-TASK-0260"
 at = 2026-12-20T07:51:59Z
 seq = 3146
 
+[[assigned]]
+commit = "b1ef84a413900ea80345d5475d9696006fa053a5"
+task = "DT-ARKIV-TASK-0260"
+at = 2026-12-20T10:44:34Z
+seq = 3155
+
 [[release_started]]
 key = "01MA6A4XTX4TX887R3QWNW215G"
 member = "skills"
