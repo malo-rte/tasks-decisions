@@ -810,6 +810,17 @@ postponed = ["DT-SECRETS-TASK-0446", "DT-SECRETS-TASK-0447", "DT-SECRETS-TASK-04
 removed = []
 at = 2026-12-20T07:21:23Z
 
+[[release_started]]
+key = "01MA97VW9G4KYV5ZP5F4MK4AQW"
+member = "dt-net"
+main = "c57b0df1b2c63eb2c26a98874071e4afecb245f6"
+approved = ["f8a0dad2ed6ec9fe46665076244601d938411951", "cca9947bd9c95cc419c63f6fec7814ae6e63ddec", "a12fc492d368e99bbcc7c5457a80b0394e0bc0a3", "d4c9f7fb31559162fef9c09c02f898d8b8e1bb50", "d9d2be0ac85a7f47d64e54bd3b328da1a87cdef5", "d4f4c1d5b5f117e1f2321474ef4d02ea4d810449", "3c328263f4680905cd757b9587cb692a8e3a00c5", "2ec44e921fa71ca57c84f31d510e9aad74b899aa", "1d577107d88cb0899e55b9d59b36587bbff139bf", "d064e6b2e2a20f16cc4ae6e6752e711951496bea", "4127cb79533ceaac740db1a1188ede5e0fbf8385", "2faaeeab04a929f6ae3ac98a998884315a4b7490"]
+revert = ["65ccc619bd10edcd319a581e7826efa7807cba82"]
+untasked = ["0942f0251dbc42660e0316eeccfccd7a6893a718"]
+postponed = ["DT-NET-TASK-0004", "DT-NET-TASK-0005"]
+removed = []
+at = 2026-12-20T08:07:32Z
+
 [[release_closed]]
 key = "01MA6A4XTX4TX887R3QWNW215G"
 outcome = "failed"
