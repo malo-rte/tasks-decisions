@@ -3005,6 +3005,14 @@ plan = 3113
 at = 2026-12-19T23:58:18Z
 seq = 3114
 
+[[train]]
+event = "stopped"
+plan = 3113
+member = "dt-workspace"
+reason = "the release of dt-workspace failed; its release does not pass the release check: /tmp/dt-workspace/.git has no tag v0.43.0"
+at = 2026-12-20T02:09:31Z
+seq = 3127
+
 [[bug_fix]]
 task = "DT-WORKSPACE-TASK-0841"
 member = "dt-workspace"
