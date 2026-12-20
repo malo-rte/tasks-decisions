@@ -321,3 +321,9 @@ outcome = "approved"
 by = "Mats Loman <mats.loman@rte.se>"
 at = 2026-12-20T20:54:15Z
 seq = 3234
+
+[[train]]
+event = "started"
+plan = 3234
+at = 2026-12-20T20:55:35Z
+seq = 3235
