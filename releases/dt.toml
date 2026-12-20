@@ -3441,6 +3441,14 @@ plan = 3154
 at = 2026-12-20T14:10:49Z
 seq = 3166
 
+[[train]]
+event = "stopped"
+plan = 3168
+member = "dt-install"
+reason = "the trial release of dt-install found steps of its release that would fail: check next: taskctl --json task show DEV-TOOLS-ADR-0080 exited 3: error: the tasks root has no task DEV-TOOLS-ADR-0080 (requirement: entries)"
+at = 2026-12-20T15:23:12Z
+seq = 3169
+
 [[bug_fix]]
 task = "DT-WORKSPACE-TASK-0841"
 member = "dt-workspace"
