@@ -678,6 +678,12 @@ to = 17
 at = 2026-12-19T23:35:25Z
 seq = 3104
 
+[[postponed]]
+task = "DT-INSTALL-TASK-0023"
+to = 17
+at = 2026-12-20T10:43:56Z
+seq = 3153
+
 [[removed]]
 task = "DT-CONFIG-TASK-0043"
 at = 2026-12-18T16:28:26Z
@@ -1219,11 +1225,21 @@ by = "Mats Loman <mats.loman@rte.se>"
 at = 2026-12-20T10:42:14Z
 seq = 3151
 
+[[plan_decision]]
+proposal = "dt-office:01MA4Z7Y1GSZ4WJ488J0CHWDTM"
+number = 16
+outcome = "edited"
+reason = "Postpone DT-INSTALL-TASK-0023 to a future release of dt."
+keeps_train = true
+by = "dt-office"
+at = 2026-12-20T10:43:56Z
+seq = 3154
+
 [plan_decision.plan]
 product = "dt"
 number = 16
 by = "dt-office"
-at = 2026-12-20T10:42:13Z
+at = 2026-12-20T10:43:56Z
 stories = []
 order = ["skills", "dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-net", "dt-install"]
 critical_path = ["task:SKILLS-TASK-0193", "release:skills", "task:DT-SHARED-TASK-0563", "release:dt-shared", "task:DT-WORKSPACE-TASK-0839", "release:dt-workspace", "task:DT-DESKTOP-TASK-0439", "task:DT-DESKTOP-TASK-0438", "task:DT-DESKTOP-TASK-0397", "release:dt-desktop"]
@@ -1231,10 +1247,10 @@ critical_path = ["task:SKILLS-TASK-0193", "release:skills", "task:DT-SHARED-TASK
 [plan_decision.plan.base]
 dt-arkiv = "c5cd198a534ab77f67ea5634db9318509b7684ea"
 dt-desktop = "1c6a6e24c3fcacd557c08eea6f0c0d76c2f6950d"
-dt-install = "a42a035f8ec5397d33acfa5d1c753c1213f6a9de"
+dt-install = "b12b660989aa2beb0760294dc56527270655b325"
 dt-net = "d04f7ade9eaec41e84c9aad98c2c11703031c1bd"
 dt-office = "825c8a0d88d0d9f415aa25b5a4b43d32ab8cbac5"
-dt-secrets = "c723b3361d55eb4746fff61eb95b7211c9a11481"
+dt-secrets = "3309c9b286c1c20d454d8c0bd5d20d986fb529de"
 dt-shared = "3e4b23319ffe3db0d5b35ac73aaaf204accee9dd"
 dt-workspace = "8bff1d694bbe9dedcec493c545984fcaec943358"
 skills = "1bfba2d5e72274a3213682f8770d97d66e5abc10"
@@ -1598,10 +1614,6 @@ member = "dt-install"
 [[plan_decision.plan.task]]
 id = "DT-SECRETS-TASK-0449"
 member = "dt-secrets"
-
-[[plan_decision.plan.task]]
-id = "DT-INSTALL-TASK-0023"
-member = "dt-install"
 
 [[plan_decision.plan.task]]
 id = "DT-ARKIV-TASK-0263"
@@ -2329,11 +2341,6 @@ after = "release:dt-secrets"
 kind = "release"
 
 [[plan_decision.plan.wait]]
-before = "task:DT-INSTALL-TASK-0023"
-after = "release:dt-install"
-kind = "release"
-
-[[plan_decision.plan.wait]]
 before = "task:DT-ARKIV-TASK-0263"
 after = "release:dt-arkiv"
 kind = "release"
@@ -2935,11 +2942,23 @@ commit = "99c61c033f5d8cda7647869bf74b26662fdecf1c"
 conflict = []
 pack_files = []
 
+[[plan_decision.plan.revert]]
+member = "dt-install"
+commit = "b12b660989aa2beb0760294dc56527270655b325"
+task = "DT-INSTALL-TASK-0023"
+conflict = []
+pack_files = []
+
 [[plan_decision.plan.outside]]
 task = "DT-DESKTOP-TASK-0452"
 waits_for = "the releases of dt-secrets, dt-workspace and dt-arkiv against dt-shared v0.32.0: their crates pin v0.31.0, so dt-desktop builds two copies of each dt-shared crate whose types do not match. The adoption is kept in /work/output/dt-shared-v0.32.0-adoption.patch"
 why = "planned-release"
 project = "dt-secrets"
+
+[[plan_decision.plan.outside]]
+task = "DT-SECRETS-TASK-0493"
+waits_for = "dt-install's nix build .#devtools-sim of next at 3309c9b, since this container has no nix"
+why = "mark"
 
 [[plan_decision.plan.adoption]]
 member = "dt-office"
