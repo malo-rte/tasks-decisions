@@ -218,6 +218,12 @@ to = 18
 at = 2026-12-20T20:51:10Z
 seq = 3232
 
+[[postponed]]
+task = "DT-INSTALL-TASK-0023"
+to = 18
+at = 2026-12-20T20:51:10Z
+seq = 3233
+
 [[removed]]
 task = "DT-LAB-TASK-0001"
 at = 2026-12-20T20:46:35Z
