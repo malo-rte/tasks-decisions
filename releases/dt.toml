@@ -3434,3 +3434,9 @@ member = "dt-desktop"
 reason = "the trial release of dt-desktop found steps of its release that would fail: image: the image localhost/ws-tools:7d98bea9cb14 was built before the commit 2ff253497f59 on `next` changed the profiles of its container; `wsctl product member up dt-desktop dt --rebuild` builds it again"
 at = 2026-12-21T20:47:20Z
 seq = 3384
+
+[[train]]
+event = "started"
+plan = 3369
+at = 2026-12-21T23:00:42Z
+seq = 3385
