@@ -3419,3 +3419,11 @@ plan = 3369
 member = "dt-net"
 at = 2026-12-21T20:07:40Z
 seq = 3372
+
+[[train]]
+event = "stopped"
+plan = 3369
+member = "dt-desktop"
+reason = "the trial release of dt-desktop found steps of its release that would fail: image: the image localhost/ws-tools:7d98bea9cb14 was built before the commit 2ff253497f59 on `next` changed the profiles of its container; `wsctl product member up dt-desktop dt --rebuild` builds it again"
+at = 2026-12-21T20:47:20Z
+seq = 3384
