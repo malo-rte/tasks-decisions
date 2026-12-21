@@ -3159,3 +3159,9 @@ member = "dt-net"
 reason = "the trial release of dt-net found steps of its release that would fail: image: the image localhost/ws-tools:b9cab9a88611 was built before the commit 6bd996261da9 on `next` changed the profiles of its container; `wsctl product member up dt-net dt --rebuild` builds it again"
 at = 2026-12-21T14:17:28Z
 seq = 3364
+
+[[train]]
+event = "started"
+plan = 3342
+at = 2026-12-21T16:57:17Z
+seq = 3365
