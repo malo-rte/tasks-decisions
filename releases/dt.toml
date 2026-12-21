@@ -2367,3 +2367,9 @@ member = "skills"
 reason = "the trial release of skills found steps of its release that would fail: image: the image localhost/ws-tools:1a88587ac5ae was built before the commit 8224cbbfdde9 on `next` changed the profiles of its container; `wsctl product member up skills dt --rebuild` builds it again"
 at = 2026-12-21T00:53:16Z
 seq = 3298
+
+[[train]]
+event = "started"
+plan = 3285
+at = 2026-12-21T00:53:57Z
+seq = 3300
