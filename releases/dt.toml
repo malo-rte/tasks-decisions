@@ -751,6 +751,11 @@ key = "01MAB3F2R9PQCCNDRJ6ZKXHJSW"
 to = ["dt-workspace"]
 at = 2026-12-21T01:33:22Z
 
+[[release_told]]
+key = "01MAB3F2R9PQCCNDRJ6ZKXHJSW"
+to = ["dt-secrets"]
+at = 2026-12-21T01:33:23Z
+
 [[plan_decision]]
 proposal = "dt-office:01MAAKNNC81RFD9JA62MWSV7BF"
 number = 17
