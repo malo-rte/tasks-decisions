@@ -1,0 +1,8 @@
++++
+by = "dt-office"
+at = 2026-12-21T03:44:45Z
++++
+
+Automatic review by the lead dt-office of DT-WORKSPACE-TASK-0845 (549f4d2, c2f75fe, aab1b61, a343877), with code-reviewer. The three findings of the lead on 549f4d2 are fixed by c2f75fe: released_work (lib/taskctl-core/src/release/review.rs:1465) counts the tasks of the release file, of the approved plan (its task list and every task step of its waits, from member_waits::plan_tasks) and their waits_on, with the component test a_released_task_that_only_the_plan_still_waits_for_lets_the_train_start_with_the_first and the unit test a_task_that_only_the_approved_plan_contains_is_released_work; the done-handoff test runs on the crossed plan beside the control a_wait_through_an_open_handoff_keeps_the_train_from_starting; Driver::cycled and the start refusal of release run list the handoffs, asserted by releases_that_wait_for_each_other_stop_the_train_with_the_cycle. aab1b61 and a343877 add one duplicate-kept comment each and change no test. check_commit_message.py and check_changelog.py exit 0, and prose-lint prints nothing. Notes for later work, which block nothing: the test claim of aab1b61 is for 0858 and 0862, not for its own task 0845; a343877 states four Preflight values where c2f75fe changed five; the duplicate-kept comment at cli/taskctl/src/release/preflight.rs:1279 refers to its own file instead of the test of the other copy; the handoffs of a cycle come from two sources (preflight_train::handoffs_of and Preflight::handoffs), which agree today. Not run: the Rust tests, Clippy and find-duplicates (no cargo here). No findings that block the task.
+
+Reviewed up to: a34387745c6a2045166575babe3f6555bdbf9164
