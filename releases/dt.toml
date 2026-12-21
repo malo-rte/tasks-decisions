@@ -1141,6 +1141,17 @@ postponed = ["DT-NET-TASK-0068"]
 removed = []
 at = 2026-12-21T16:57:22Z
 
+[[release_started]]
+key = "01MAD3F4CRQHX2F6HYXVDRHP43"
+member = "dt-net"
+main = "6341282588687a3c9f57fa5be406eb5e3c3f9790"
+approved = ["fc0b708465382638437411b82ca0e2e27286ec3b", "99a578aa503765196a5d40bb9259d452e6771b0f"]
+revert = []
+untasked = ["133157a3c9af18861de68341a6a6d1601cce32c8"]
+postponed = ["DT-NET-TASK-0068"]
+removed = []
+at = 2026-12-21T20:07:40Z
+
 [[release_closed]]
 key = "01MAB3F2R9PQCCNDRJ6ZKXHJSW"
 outcome = "released"
