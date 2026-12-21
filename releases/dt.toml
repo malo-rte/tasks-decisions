@@ -1184,6 +1184,17 @@ postponed = ["DT-NET-TASK-0068"]
 removed = []
 at = 2026-12-21T20:07:40Z
 
+[[release_started]]
+key = "01MAD4EQ0RNS20H1W3RFR16521"
+member = "dt-install"
+main = "145de1bf2aea8b8061b11f9e893135a4968de2f6"
+approved = ["8237bb88d5c5e09e837b9c4b69d2d02752f8ba0a", "baea52e5295f2096d24cd3bdbe008eae6fff8eb0", "46a4aab482c2a51dc35529c694a7a2011e546c98", "0ecd6a507ecaf43082fe3da60a28fdad23c766d9", "fbebf7ac3c32e8a0c91695dbaf09c16b06ab3814", "c17f8f4d5c9c5191981122919859d5f533af49d0", "61e151f79e71066467fff782f8e5621481cdd22b", "c17f8f4d5c9c5191981122919859d5f533af49d0", "d9dc3e78763cbfd42e945c6a430f31c011ba63ae", "55f31a85ca8a4c1a649c5331338bc2cb97589cea", "7f623aeead82589fa2f140483b8ff1b1c6590c2a", "340f74678b49c0947d207d9dc88c76efa66e001c", "bfed3a2db4151c026f64f17445adb53d611552a1", "68604e7652c963c4a99f8cd77780b58ca08b7d5a", "bd1df3fcca9e819cab9c73ca170f790b1a2648ba", "e23ca3d0f24c082aec8e1618655ec3abcd379714"]
+revert = []
+untasked = ["a2e34968f3a3c65a4ad25be76f6c1676f99a9c3c"]
+postponed = ["DT-INSTALL-TASK-0023", "DT-INSTALL-TASK-0020"]
+removed = []
+at = 2026-12-21T20:24:53Z
+
 [[release_closed]]
 key = "01MAB3F2R9PQCCNDRJ6ZKXHJSW"
 outcome = "released"
