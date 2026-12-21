@@ -1114,6 +1114,17 @@ postponed = []
 removed = []
 at = 2026-12-21T16:57:17Z
 
+[[release_started]]
+key = "01MACRJQ2H0XH3HGKYV9C93NQM"
+member = "dt-net"
+main = "2694f759b25b11a3686e2b074c13704fdf3c8887"
+approved = ["370cc74e9de582c1fc4f237a8c896001b4ba1036", "8de44b8aed7dc079db48f6e4d0745579252bb611", "18ec6f8fb3e10e27bc322dc1f6ba4298b3c13273", "6bd996261da9c396719a3c73ff88e94c42576877", "07634962cf0dd595e14221c7fe3145ec64104413", "ee9de88cc466b1e91f4d152438308394322d4d7b", "5ad5ffcc6be9310047e0775114fb4c5b70877237", "479e8ea0d82c07e862dcdf00119113a08a62b0e8", "58728435056285a852a6816fe89dfe1c4007d70b", "b01b192636dbcaa24ff1aa6191434241cb7e5527", "58728435056285a852a6816fe89dfe1c4007d70b", "db5765a31fa01ece9d4bd7b4095bdfd11463f09e"]
+revert = []
+untasked = ["d04f7ade9eaec41e84c9aad98c2c11703031c1bd"]
+postponed = ["DT-NET-TASK-0068"]
+removed = []
+at = 2026-12-21T16:57:22Z
+
 [[release_closed]]
 key = "01MAB3F2R9PQCCNDRJ6ZKXHJSW"
 outcome = "released"
