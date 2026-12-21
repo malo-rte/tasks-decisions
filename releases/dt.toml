@@ -1184,6 +1184,14 @@ key = "01MACFDHVN8653THHPMSY2KSCB"
 outcome = "withdrawn"
 at = 2026-12-21T14:17:28Z
 
+[[release_closed]]
+key = "01MACRJQ2H0XH3HGKYV9C93NQM"
+outcome = "released"
+tag = "v0.10.0"
+tip = "6341282588687a3c9f57fa5be406eb5e3c3f9790"
+tell = ["dt-install"]
+at = 2026-12-21T19:24:20Z
+
 [[release_told]]
 key = "01MAB3F2R9PQCCNDRJ6ZKXHJSW"
 to = ["dt-embedded", "dt-lab"]
