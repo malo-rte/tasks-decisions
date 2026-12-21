@@ -883,6 +883,17 @@ postponed = []
 removed = []
 at = 2026-12-21T01:29:07Z
 
+[[release_started]]
+key = "01MABFPK12Q05DVABCDRMHZGEX"
+member = "dt-shared"
+main = "9fec20bcadbca8599aa08b076921690f92369459"
+approved = ["36340d75be4d962e17a8d9ea28aaf4a1d2a06551", "6834b3f9b939be6b77431cde3fcf9d14e6abc8ee", "68dd0c48ff45fbe83d35aae8700655e7c91f8698", "9407778f096faecd42ccfdab6589de5bffaf6e83", "d465b6f4f18cad9cb1282c71ac8a70ccc203499d", "9c6d4336c23b1cc9dc76133eba94c385dc016006", "98ac2c30852e0d40c6cc1845c026200dca6fb3ab", "64536233c8e9599e483d6fda50fca7106f7b3285", "790a2e4964789cfb28ab15881bab6fd466687ab2", "6dfff353a0e4c854e524f3f0fb322cb270d7f463", "c2060ebe3025007455f17b5b403177eb9e516cc8"]
+revert = []
+untasked = ["3e4b23319ffe3db0d5b35ac73aaaf204accee9dd"]
+postponed = ["DT-SHARED-TASK-0573"]
+removed = []
+at = 2026-12-21T05:02:57Z
+
 [[release_closed]]
 key = "01MAB3F2R9PQCCNDRJ6ZKXHJSW"
 outcome = "released"
