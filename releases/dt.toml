@@ -3283,3 +3283,9 @@ plan = 3342
 reason = "the developer made a new decision on the plan of the release"
 at = 2026-12-21T19:27:54Z
 seq = 3367
+
+[[train]]
+event = "started"
+plan = 3369
+at = 2026-12-21T20:07:40Z
+seq = 3371
