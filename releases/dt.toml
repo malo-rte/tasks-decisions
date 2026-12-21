@@ -2649,3 +2649,9 @@ member = "dt-office"
 reason = "the trial release of dt-office found steps of its release that would fail: image: the image localhost/ws-tools:412059baba98 was built before the commit e0e427f69a76 on `next` changed the profiles of its container; `wsctl product member up dt-office dt --rebuild` builds it again"
 at = 2026-12-21T02:33:05Z
 seq = 3318
+
+[[train]]
+event = "started"
+plan = 3326
+at = 2026-12-21T04:40:56Z
+seq = 3327
