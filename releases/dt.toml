@@ -2948,3 +2948,11 @@ plan = 3342
 member = "dt-shared"
 at = 2026-12-21T07:28:18Z
 seq = 3346
+
+[[train]]
+event = "stopped"
+plan = 3342
+member = "dt-workspace"
+reason = "the trial release of dt-workspace found steps of its release that would fail: image: the image localhost/ws-tools:de490f6ae570 was built before the commit e90b29c31389 on `next` changed the profiles of its container; `wsctl product member up dt-workspace dt --rebuild` builds it again"
+at = 2026-12-21T08:13:59Z
+seq = 3348
