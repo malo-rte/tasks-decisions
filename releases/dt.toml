@@ -83,6 +83,14 @@ by = "dt-office"
 at = 2026-12-22T00:57:44Z
 seq = 3401
 
+[[sent_back]]
+task = "DT-SECRETS-TASK-0490"
+comment = "01MADMXQ775X7591ANPC61CWD2"
+commits = ["f3a12f8d355a0badb2fec81311d04a5b8d1e28a8"]
+by = "dt-office"
+at = 2026-12-22T01:12:46Z
+seq = 3408
+
 [[plan_decision]]
 proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
 number = 18
