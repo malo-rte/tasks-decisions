@@ -35,6 +35,14 @@ by = "dt-office"
 at = 2026-12-22T00:57:40Z
 seq = 3400
 
+[[sent_back]]
+task = "DT-CONFIG-TASK-0040"
+comment = "01MADM26PEG1KD5AKCZGNX0J4X"
+commits = ["cc25b347ee589dc39df459daec8da63cac3428eb"]
+by = "dt-office"
+at = 2026-12-22T00:57:44Z
+seq = 3401
+
 [[plan_decision]]
 proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
 number = 18
