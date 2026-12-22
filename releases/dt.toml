@@ -367,6 +367,14 @@ by = "dt-office"
 at = 2026-12-22T04:42:28Z
 seq = 3424
 
+[[sent_back]]
+task = "DT-ARKIV-TASK-0212"
+comment = "01MAEFPZ88JXKHP7BRSMA81KP2"
+commits = ["efceb11008b3d5ff32e6bd50033daa839cdd0f55"]
+by = "dt-office"
+at = 2026-12-22T09:00:57Z
+seq = 3463
+
 [[release_started]]
 key = "01MAEFKVG0VHMSHZ5XJD3PQ8PS"
 member = "skills"
