@@ -651,6 +651,14 @@ report = "01MAFHPBG1M28CQGNKGS2B0V95"
 at = 2026-12-22T18:54:48Z
 seq = 3536
 
+[[approved]]
+task = "DT-INSTALL-TASK-0036"
+commits = ["9d1a0ca6942ef7825e2549e0dd105572e1aa28ce"]
+by = "dt-office"
+report = "01MAFHPKVTJW55G5C7RPM480WJ"
+at = 2026-12-22T18:54:57Z
+seq = 3537
+
 [[sent_back]]
 task = "DT-SHARED-TASK-0564"
 comment = "01MADKZMFEJ85WYKJZ7A3PT7JV"
