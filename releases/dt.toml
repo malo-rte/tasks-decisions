@@ -367,6 +367,17 @@ by = "dt-office"
 at = 2026-12-22T04:42:28Z
 seq = 3424
 
+[[release_started]]
+key = "01MAEFKVG0VHMSHZ5XJD3PQ8PS"
+member = "skills"
+main = "2049cba144a8c2cdaf53425cda472adfbf4089b5"
+approved = ["a2254fc0147c5963348ba2e7c62509c392743056", "bc2877eeea369ccd474cc3360c141ceb4a4269ca", "54a9d5bab7044ec0c394956e6c98ace7fb48e050", "0e830d788f1375673ae93615d4ed92dcee438491", "c87d53a5061aa62556d44589014532ea8e890b0a", "e14ec20fc92b1d16f8a674f9f80e137ad50f320a"]
+revert = []
+untasked = ["97d880a83ce03483bc083433c8ba1cc75d1ae4c7"]
+postponed = []
+removed = []
+at = 2026-12-22T08:59:10Z
+
 [[plan_decision]]
 proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
 number = 18
