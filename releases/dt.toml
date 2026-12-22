@@ -870,6 +870,11 @@ key = "01MAEFKVG0VHMSHZ5XJD3PQ8PS"
 to = ["dt-install"]
 at = 2026-12-22T09:03:09Z
 
+[[release_told]]
+key = "01MAFA41RCMQSNKR4P3Q2PHVD4"
+to = ["dt-lab"]
+at = 2026-12-22T16:58:37Z
+
 [[plan_decision]]
 proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
 number = 18
