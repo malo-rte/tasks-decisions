@@ -3,6 +3,14 @@ tasks = ["DT-ARKIV-TASK-0019", "DT-DESKTOP-TASK-0013", "DT-DESKTOP-TASK-0125", "
 stories = ["DT-STORY-0005", "DT-STORY-0006"]
 scope = ["dt-office", "skills", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-config", "dt-net", "dt-install"]
 
+[[approved]]
+task = "DT-CONFIG-TASK-0049"
+commits = ["a5b714ba9d18b7de47a3938086637957824a5797"]
+by = "dt-office"
+report = "01MADM1RARJJQM5DS2M1HDE87S"
+at = 2026-12-22T00:57:30Z
+seq = 3398
+
 [[sent_back]]
 task = "DT-SHARED-TASK-0564"
 comment = "01MADKZMFEJ85WYKJZ7A3PT7JV"
