@@ -3,6 +3,14 @@ tasks = ["DT-ARKIV-TASK-0019", "DT-DESKTOP-TASK-0013", "DT-DESKTOP-TASK-0125", "
 stories = ["DT-STORY-0005", "DT-STORY-0006"]
 scope = ["dt-office", "skills", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-config", "dt-net", "dt-install"]
 
+[[sent_back]]
+task = "DT-SHARED-TASK-0564"
+comment = "01MADKZMFEJ85WYKJZ7A3PT7JV"
+commits = ["0c5b072dd327cdc2642c041a1c88ee6a019baf15", "a1bf8e9dfb3fe935d913211782edd15699f8ea3d"]
+by = "dt-office"
+at = 2026-12-22T00:56:20Z
+seq = 3397
+
 [[plan_decision]]
 proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
 number = 18
