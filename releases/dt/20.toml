@@ -1,5 +1,5 @@
 number = 20
-tasks = ["DT-OFFICE-TASK-0144", "DT-ARKIV-TASK-0276", "SKILLS-TASK-0321", "DT-NET-TASK-0084", "DT-ARKIV-TASK-0283"]
+tasks = ["DT-OFFICE-TASK-0144", "DT-ARKIV-TASK-0276", "SKILLS-TASK-0321", "DT-NET-TASK-0084", "DT-ARKIV-TASK-0283", "DT-ARKIV-TASK-0286"]
 
 [[placed]]
 id = "DT-OFFICE-TASK-0144"
@@ -30,3 +30,9 @@ id = "DT-ARKIV-TASK-0283"
 by = "dt-office"
 at = 2026-12-22T08:57:00Z
 seq = 5
+
+[[placed]]
+id = "DT-ARKIV-TASK-0286"
+by = "dt-office"
+at = 2026-12-22T08:57:03Z
+seq = 6
