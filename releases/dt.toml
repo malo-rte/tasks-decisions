@@ -459,6 +459,12 @@ commits = ["d79ee64a02040d10ed668a30f72f560203d24d7b"]
 at = 2026-12-22T11:31:32Z
 seq = 3495
 
+[[approved]]
+task = "DT-DESKTOP-TASK-0296"
+commits = ["7113ce71110ce1b943d796cf800cbb01c02169d1", "14390a8ff2e2bbdc44a6c2d1c86a9da7799d94db"]
+at = 2026-12-22T11:31:32Z
+seq = 3496
+
 [[sent_back]]
 task = "DT-SHARED-TASK-0564"
 comment = "01MADKZMFEJ85WYKJZ7A3PT7JV"
