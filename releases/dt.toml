@@ -561,6 +561,14 @@ by = "dt-office"
 at = 2026-12-22T11:59:47Z
 seq = 3501
 
+[[sent_back]]
+task = "DT-NET-TASK-0077"
+comment = "01MAETTSMJXEK9D0Z8KK5X8KZV"
+commits = ["5b8615263fb10310c649c31a1ced6dd0ce9a81e2", "25bfb514ccf5469c063be22704ecc398ac82445c"]
+by = "dt-office"
+at = 2026-12-22T12:15:16Z
+seq = 3502
+
 [[postponed]]
 task = "DT-OFFICE-TASK-0138"
 to = 19
