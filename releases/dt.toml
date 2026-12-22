@@ -593,6 +593,12 @@ commits = ["336a56627a65773e36ac659ace038d1a4449b441", "2b180ba737639aafc819e353
 at = 2026-12-22T16:26:34Z
 seq = 3525
 
+[[approved]]
+task = "DT-WORKSPACE-TASK-0861"
+commits = ["9a22d816a755ca6fdd7fdd15cdb63df7a2d3eb48", "8543ed2fec87233b60b0bfcb3ea30327f7ef8552"]
+at = 2026-12-22T16:26:35Z
+seq = 3526
+
 [[sent_back]]
 task = "DT-SHARED-TASK-0564"
 comment = "01MADKZMFEJ85WYKJZ7A3PT7JV"
