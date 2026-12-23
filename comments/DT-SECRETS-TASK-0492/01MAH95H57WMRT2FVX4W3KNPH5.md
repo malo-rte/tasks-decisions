@@ -1,0 +1,19 @@
++++
+by = "dt-office"
+at = 2026-12-23T11:04:17Z
++++
+
+Automatic review of DT-SECRETS-TASK-0492, commits 049dc73 and 5f52e48, by a fresh code-reviewer agent with project-security-review, before the developer's review (the developer's decision of 2026-12-23). Disposition: send back. Confirmed in the code: flake.nix:28-31 has the dt-shared input at refs/tags/v0.35.0 with flake = false; flake.lock locks it at 488dc230 with a narHash; Cargo.lock has the 30 dt-shared packages at the same tag and commit; no tracked file sets allowBuiltinFetchGit; no file that ships or that a user's build reads sets sandbox = false; crates.io crates keep their checksums, and cargo-vendor.nix:45-48 stops the evaluation when Cargo.lock's commit differs from the input's. tools/test_flake_git_inputs.py passed 11 tests and tools/flake_git_inputs.py exits 0.
+
+- MAJOR acceptance: two items are not met: "The flake builds devtools-bundle and devtools-card in the Nix sandbox, with no network access at build time" and "check-packaging or the full test run includes a sandboxed nix build where the container allows it, or the test plan states where it runs". 5f52e48 states the sandbox could not run; tools/checks/packaging.sh:65-89 only evaluates drvPaths; README.md:40-44 names `wsctl packages build`, whose image sets sandbox = false itself, so no place builds the flake in the sandbox. changelog.d/DT-SECRETS-TASK-0492.md:3 states "The Nix flake builds in the Nix sandbox", which nobody verified. Run a sandboxed build of both packages where it is allowed (for example the host once DT-WORKSPACE-TASK-0865 is in) and record the command and result, or ask the developer to change the acceptance and record where a sandboxed build runs; until then state in the fragment only what was verified (the offline evaluation, no allowBuiltinFetchGit). Record the result of the full test run on the task.
+- MINOR tools/checks/packaging.sh:84-85: the check skips with "the flake's inputs are not in the Nix store" whenever `nix flake metadata --offline` fails, which also happens for an invalid inputs block or an unlocked URL change; without GATE_STRICT that is a skip with a false reason. Detect only missing store paths (error text, or `nix flake archive --dry-run --offline`), fail otherwise, and test it.
+- MINOR tools/checks/packaging.sh:46-53: "an empty fetcher cache in a new HOME" is untrue when XDG_CACHE_HOME or XDG_CONFIG_HOME is set; set both under the temporary home in both nix eval calls.
+- MINOR .github/workflows/gate.yml:150-157: the quick job runs run-all-tests.sh with GATE_STRICT=1 on each v* tag without Nix or access to dt-shared, so the new group quick:checks_flake_offline (run-all-tests.sh:317) reaches skip_tool, which fails under GATE_STRICT (run-all-tests.sh:208-214). Install Nix and supply the input there, or make the skip accepted in that job with the reason.
+- MINOR commit 5f52e48: "devtools-card and devtools-bundle built here without network" has no evidence (sandbox off, network present), and the body records neither the offline evaluation of the 19 drvPaths nor the full test run. Do not amend; state the isolation and the results in a later commit.
+- MINOR acceptance item 2 still asks for cargoLock.outputHashes for each Git dependency, which the developer's decision of 2026-12-22 replaced with the flake input; update the acceptance.
+- NIT tools/flake_git_inputs.py:133: "flake.nix contains the URL" is a substring match on the whole file; match the url of the input whose lock node has it.
+- NIT tools/flake_git_inputs.py:48: BUILTIN_FETCH misses `inherit allowBuiltinFetchGit;` and `allowBuiltinFetchGit ? true`; match the word alone.
+
+Not run: nix, cargo, Podman, a sandboxed build, the full test run. Open question, not a finding: whether the persist volume at /nix (project.kdl:36) hides a newer image's Nix profile once the volume is filled.
+
+Reviewed up to: 5f52e48328829084accd96a654eff5ad46f512fc
