@@ -4894,6 +4894,13 @@ plan = 3626
 at = 2026-12-23T20:29:36Z
 seq = 3627
 
+[[train]]
+event = "stopped"
+plan = 3579
+reason = "the lead of the product changed the plan of the release"
+at = 2026-12-23T20:29:38Z
+seq = 3628
+
 [[confirmed]]
 story = "DT-STORY-0011"
 criteria = ["DT-OFFICE-REQ-0001 states one model for CUA and Neovim keys in every layer, and every keymap of the suite and every configuration of dt-config follows it"]
