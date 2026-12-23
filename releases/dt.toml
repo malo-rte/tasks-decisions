@@ -1221,6 +1221,14 @@ by = "dt-office"
 at = 2026-12-23T13:16:17Z
 seq = 3605
 
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0884"
+comment = "01MAHKJPEKNK6Y8P39ES12EBEJ"
+commits = ["79b1b725a557a5e4ecb87d3d80f9b27cca443e15"]
+by = "dt-office"
+at = 2026-12-23T14:06:14Z
+seq = 3607
+
 [[postponed]]
 task = "DT-OFFICE-TASK-0138"
 to = 19
