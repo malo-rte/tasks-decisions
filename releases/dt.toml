@@ -873,6 +873,14 @@ report = "01MAHY6HXV1EF8QEQFT75PDD6H"
 at = 2026-12-23T17:11:51Z
 seq = 3612
 
+[[approved]]
+task = "DT-DESKTOP-TASK-0500"
+commits = ["329b955c3c87f00e1b7345a8318fa10c7b3ea251"]
+by = "dt-office"
+report = "01MAHY6K4CGHYREHKJH6Q8TPZK"
+at = 2026-12-23T17:11:52Z
+seq = 3613
+
 [[sent_back]]
 task = "DT-SHARED-TASK-0564"
 comment = "01MADKZMFEJ85WYKJZ7A3PT7JV"
