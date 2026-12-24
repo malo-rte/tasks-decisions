@@ -1099,6 +1099,14 @@ report = "01MAMARJFQANP2XJBKP72ETYZB"
 at = 2026-12-24T15:29:53Z
 seq = 3725
 
+[[approved]]
+task = "DT-WORKSPACE-TASK-0947"
+commits = ["88585eca3bc2e468949d0391a56f2fefd5546bc7"]
+by = "dt-office"
+report = "01MAMB252FNZNNA78710VBE544"
+at = 2026-12-24T15:35:07Z
+seq = 3728
+
 [[sent_back]]
 task = "DT-SHARED-TASK-0564"
 comment = "01MADKZMFEJ85WYKJZ7A3PT7JV"
