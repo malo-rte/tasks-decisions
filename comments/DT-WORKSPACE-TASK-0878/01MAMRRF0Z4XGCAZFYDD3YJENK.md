@@ -1,0 +1,14 @@
++++
+by = "dt-office"
+at = 2026-12-24T19:34:29Z
++++
+
+Automatic review of DT-WORKSPACE-TASK-0878, commits 404bbbad and f62f48cb (after the early review of 44640d91a), by a fresh code-reviewer agent. The overflow now rings the bell (batch_of sets settings_moved = shared_moved || batch.overflowed, daemon/workspaced/src/watcher.rs:298-299, with a Change::Everything test case); the comments and DES-0027 state that the leases read the ref files and task-lease of shared.git, and Index::settings_moved (index.rs:951-968) sends a tasks event only for projects whose lease end changed, with a component test. No new lock or lock order, and no flooding. No MAJOR finding.
+
+1. MINOR docs/design/DT-WORKSPACE-DES-0028-workspace-daemon-socket/DT-WORKSPACE-DES-0028-workspace-daemon-socket.adoc:1780: the event table states that the tasks event of a project is sent when "A task or a story of the project changed"; since f62f48cb the daemon also sends it when only the end of a lease changed after a push of task-lease to shared.git. DES-0027 describes this but the socket specification that clients read does not. Fix: add "or the end of the lease of one of its tasks in progress" to that row and a line to the revision history.
+2. MINOR daemon/workspaced/src/server.rs:646-648 and cli/taskctl/tests/component_taskctl_tasks.rs:8846-8855: removing publisher.ring() from the watcher's callback breaks no test; the unit test checks only batch_of. The new comment states that Daemon::wake_collections is read only in the daemon's own process, but daemon/workspaced/tests/component_workspaced_wake.rs:573-586 runs the daemon in its own process and uses wake_collections and woken_by on a sleeping WAKE. Scenario: a later change drops the ring and a lead's sleeping WAKE again misses a push of only shared.git or an overflow, with every test passing (the rest of the early NIT, TST-38). Fix: add a test to component_workspaced_wake.rs in which the lead's WAKE sleeps through woken_by and only shared.git is pushed with a new lead-reviews-own-tasks, asserting the new count and a rise of wake_collections; correct the comment, or rename the taskctl test so that it does not claim a sleeping WAKE.
+NITs: index.rs:953-955: no test covers the early return of Index::settings_moved when no read of the leases is kept; call watcher::apply with settings_moved before any whole_view through the counted helper in component_git_index.rs and assert empty changes and no leases call. Commit 404bbbad: its Tested line names the find-duplicates run without its result.
+
+Reviewer's runs: cargo build --workspace --bins; the three changed or added workspaced tests and the taskctl test passed. Not run: whole suites, clippy, mutation check, the control run on the old code.
+
+Reviewed up to: f62f48cb23567324cc789a6d2e9d95f81df2dab7
