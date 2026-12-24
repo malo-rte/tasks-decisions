@@ -1511,6 +1511,12 @@ to = 19
 at = 2026-12-22T09:10:40Z
 seq = 3472
 
+[[postponed]]
+task = "DT-WORKSPACE-TASK-0842"
+to = 19
+at = 2026-12-24T05:07:19Z
+seq = 3661
+
 [[removed]]
 task = "DT-OFFICE-TASK-0154"
 at = 2026-12-22T09:50:58Z
@@ -1847,11 +1853,21 @@ by = "Mats Loman <mats.loman@rte.se>"
 at = 2026-12-24T02:59:42Z
 seq = 3651
 
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Postpone DT-WORKSPACE-TASK-0842 to release 19 of dt."
+keeps_train = true
+by = "dt-office"
+at = 2026-12-24T05:07:19Z
+seq = 3662
+
 [plan_decision.plan]
 product = "dt"
 number = 18
 by = "dt-office"
-at = 2026-12-24T02:59:37Z
+at = 2026-12-24T05:07:18Z
 stories = []
 order = ["skills", "dt-shared", "dt-workspace", "dt-office", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-config", "dt-net", "dt-install"]
 critical_path = ["task:SKILLS-TASK-0301", "task:SKILLS-TASK-0308", "task:SKILLS-TASK-0309", "release:skills", "task:DT-SHARED-TASK-0582", "release:dt-shared", "task:DT-WORKSPACE-TASK-0895", "task:DT-WORKSPACE-TASK-0885", "task:DT-WORKSPACE-TASK-0889", "release:dt-workspace", "release:dt-secrets", "task:DT-ARKIV-TASK-0281", "task:DT-ARKIV-TASK-0280", "release:dt-arkiv", "task:DT-DESKTOP-TASK-0498", "task:DT-DESKTOP-TASK-0369", "task:DT-DESKTOP-TASK-0430", "release:dt-desktop", "release:dt-config"]
@@ -1862,15 +1878,11 @@ dt-config = "8ffa80931a43aaeaf8fea9669e5c797adfdd28e6"
 dt-desktop = "18de7f70899e84795593b8935527ebc2a50425c1"
 dt-install = "9d1a0ca6942ef7825e2549e0dd105572e1aa28ce"
 dt-net = "7163079b9ef7f4c8a0ea7928057314238a01daaa"
-dt-office = "16e72e875d4688f0da27459873fc4205f859e056"
+dt-office = "487169129d009f6a4a246cc430a087deb76ca7bf"
 dt-secrets = "31d79ae055bdc55e3b894e77cae9a151f615811f"
 dt-shared = "11da11d5c27f733d43ca3f70b6e6a1e98acc84b4"
-dt-workspace = "b6940c9368f06a0c568264e366abdb52f7a77ee6"
+dt-workspace = "821294a0ffca2e2385b1b0f33187df1931bf9697"
 skills = "f8aa9aafee1b2a8a182637157513af4fc9fc2409"
-
-[[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0761"
-member = "dt-workspace"
 
 [[plan_decision.plan.task]]
 id = "DT-ARKIV-TASK-0212"
@@ -1885,7 +1897,7 @@ id = "DT-DESKTOP-TASK-0369"
 member = "dt-desktop"
 
 [[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0843"
+id = "DT-WORKSPACE-TASK-0935"
 member = "dt-workspace"
 
 [[plan_decision.plan.task]]
@@ -1949,6 +1961,10 @@ id = "DT-WORKSPACE-TASK-0760"
 member = "dt-workspace"
 
 [[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0761"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
 id = "DT-WORKSPACE-TASK-0762"
 member = "dt-workspace"
 
@@ -1974,6 +1990,10 @@ member = "dt-workspace"
 
 [[plan_decision.plan.task]]
 id = "DT-WORKSPACE-TASK-0847"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-0843"
 member = "dt-workspace"
 
 [[plan_decision.plan.task]]
@@ -2289,14 +2309,6 @@ id = "DT-SECRETS-TASK-0432"
 member = "dt-secrets"
 
 [[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0932"
-member = "dt-workspace"
-
-[[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0842"
-member = "dt-workspace"
-
-[[plan_decision.plan.task]]
 id = "DT-SECRETS-TASK-0418"
 member = "dt-secrets"
 
@@ -2601,12 +2613,12 @@ id = "DT-NET-TASK-0097"
 member = "dt-net"
 
 [[plan_decision.plan.task]]
-id = "DT-ARKIV-TASK-0291"
-member = "dt-arkiv"
+id = "DT-WORKSPACE-TASK-0932"
+member = "dt-workspace"
 
 [[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0935"
-member = "dt-workspace"
+id = "DT-ARKIV-TASK-0291"
+member = "dt-arkiv"
 
 [[plan_decision.plan.task]]
 id = "DT-NET-TASK-0098"
@@ -2689,11 +2701,6 @@ id = "DT-WORKSPACE-TASK-0896"
 member = "dt-workspace"
 
 [[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0761"
-after = "release:dt-workspace"
-kind = "release"
-
-[[plan_decision.plan.wait]]
 before = "task:DT-ARKIV-TASK-0212"
 after = "release:dt-arkiv"
 kind = "release"
@@ -2724,7 +2731,7 @@ after = "release:dt-desktop"
 kind = "release"
 
 [[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0843"
+before = "task:DT-WORKSPACE-TASK-0935"
 after = "release:dt-workspace"
 kind = "release"
 
@@ -2834,6 +2841,11 @@ after = "release:dt-workspace"
 kind = "release"
 
 [[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0761"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
 before = "task:DT-WORKSPACE-TASK-0762"
 after = "release:dt-workspace"
 kind = "release"
@@ -2880,6 +2892,11 @@ kind = "release"
 
 [[plan_decision.plan.wait]]
 before = "task:DT-WORKSPACE-TASK-0847"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-0843"
 after = "release:dt-workspace"
 kind = "release"
 
@@ -3449,21 +3466,6 @@ after = "release:dt-secrets"
 kind = "release"
 
 [[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0932"
-after = "release:dt-workspace"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0932"
-after = "task:DT-WORKSPACE-TASK-0842"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0842"
-after = "release:dt-workspace"
-kind = "release"
-
-[[plan_decision.plan.wait]]
 before = "task:DT-SECRETS-TASK-0418"
 after = "release:dt-secrets"
 kind = "release"
@@ -3979,13 +3981,13 @@ after = "release:dt-net"
 kind = "release"
 
 [[plan_decision.plan.wait]]
-before = "task:DT-ARKIV-TASK-0291"
-after = "release:dt-arkiv"
+before = "task:DT-WORKSPACE-TASK-0932"
+after = "release:dt-workspace"
 kind = "release"
 
 [[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0935"
-after = "release:dt-workspace"
+before = "task:DT-ARKIV-TASK-0291"
+after = "release:dt-arkiv"
 kind = "release"
 
 [[plan_decision.plan.wait]]
@@ -4755,20 +4757,10 @@ conflict = []
 pack_files = []
 
 [[plan_decision.plan.outside]]
-task = "DT-WORKSPACE-TASK-0843"
-waits_for = "the developer's rebuild of the dt-build images after every member's copy changed; then the full test run in the new container closes the task"
-why = "mark"
-
-[[plan_decision.plan.outside]]
 task = "DT-DESKTOP-TASK-0495"
 waits_for = "releases of dt-arkiv, dt-secrets and dt-workspace that depend on dt-shared v0.35.0: arkiv-client v0.18.0, devtools-pki v0.21.0 and workspace-core v0.44.0 pull dt-shared v0.34.0, and wfm then fails to build because arkiv-client implements the dt-source traits of v0.34.0"
 why = "planned-release"
 project = "dt-arkiv"
-
-[[plan_decision.plan.outside]]
-task = "DT-WORKSPACE-TASK-0842"
-waits_for = "the developer's checks on the host in the manual test round DT-STORY-0009"
-why = "mark"
 
 [[plan_decision.plan.outside]]
 task = "DT-SECRETS-TASK-0484"
