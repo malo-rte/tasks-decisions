@@ -5174,6 +5174,13 @@ reason = "the lead of the product changed the plan of the release"
 at = 2026-12-24T05:24:29Z
 seq = 3671
 
+[[train]]
+event = "extra-release"
+plan = 3669
+member = "dt-office"
+at = 2026-12-24T05:43:30Z
+seq = 3676
+
 [[confirmed]]
 story = "DT-STORY-0011"
 criteria = ["DT-OFFICE-REQ-0001 states one model for CUA and Neovim keys in every layer, and every keymap of the suite and every configuration of dt-config follows it"]
