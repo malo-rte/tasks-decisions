@@ -1755,6 +1755,13 @@ outcome = "failed"
 why = "its member reported that the release failed: revert (fix on next): the revert of 72d2ff1f4373748fc4957746bb2e04318d059f0d (DT-OFFICE-TASK-0138, postponed) conflicts in records/decisions.md with the entries after it; it is aborted, the reverts before it are local commits on next, and nothing is pushed. The lead checks every reverted commit of records/decisions.md and prepares one fix on next."
 at = 2026-12-24T06:04:36Z
 
+[[release_closed]]
+key = "01MAKARVWF4HH843F5E14BYW5B"
+outcome = "released"
+tag = "v0.14.0"
+tip = "2bfd9da7706eca40e36b201ad94f30fbb6235ec0"
+at = 2026-12-24T06:12:00Z
+
 [[release_told]]
 key = "01MAEFKVG0VHMSHZ5XJD3PQ8PS"
 to = ["dt-embedded", "dt-lab"]
