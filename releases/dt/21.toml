@@ -1,6 +1,6 @@
 number = 21
 stories = ["DT-STORY-0013"]
-tasks = ["DT-NET-TASK-0006", "DT-INSTALL-TASK-0044", "DT-NET-TASK-0111"]
+tasks = ["DT-NET-TASK-0006", "DT-INSTALL-TASK-0044", "DT-NET-TASK-0111", "DT-NET-TASK-0116", "DT-NET-TASK-0117"]
 
 [[placed]]
 id = "DT-NET-TASK-0006"
@@ -26,3 +26,15 @@ id = "DT-NET-TASK-0111"
 by = "dt-office"
 at = 2026-12-24T01:52:47Z
 seq = 4
+
+[[placed]]
+id = "DT-NET-TASK-0116"
+by = "dt-office"
+at = 2026-12-24T02:16:00Z
+seq = 5
+
+[[placed]]
+id = "DT-NET-TASK-0117"
+by = "dt-office"
+at = 2026-12-24T02:16:00Z
+seq = 6
