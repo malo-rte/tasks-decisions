@@ -1512,10 +1512,16 @@ at = 2026-12-22T09:10:40Z
 seq = 3472
 
 [[postponed]]
+task = "DT-WORKSPACE-TASK-0795"
+to = 19
+at = 2026-12-24T05:07:50Z
+seq = 3663
+
+[[postponed]]
 task = "DT-WORKSPACE-TASK-0842"
 to = 19
-at = 2026-12-24T05:07:19Z
-seq = 3661
+at = 2026-12-24T05:07:50Z
+seq = 3664
 
 [[removed]]
 task = "DT-OFFICE-TASK-0154"
@@ -1863,11 +1869,21 @@ by = "dt-office"
 at = 2026-12-24T05:07:19Z
 seq = 3662
 
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Postpone the story DT-STORY-0009 and its 2 chosen tasks to release 19 of dt."
+keeps_train = true
+by = "dt-office"
+at = 2026-12-24T05:07:50Z
+seq = 3665
+
 [plan_decision.plan]
 product = "dt"
 number = 18
 by = "dt-office"
-at = 2026-12-24T05:07:18Z
+at = 2026-12-24T05:07:49Z
 stories = []
 order = ["skills", "dt-shared", "dt-workspace", "dt-office", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-config", "dt-net", "dt-install"]
 critical_path = ["task:SKILLS-TASK-0301", "task:SKILLS-TASK-0308", "task:SKILLS-TASK-0309", "release:skills", "task:DT-SHARED-TASK-0582", "release:dt-shared", "task:DT-WORKSPACE-TASK-0895", "task:DT-WORKSPACE-TASK-0885", "task:DT-WORKSPACE-TASK-0889", "release:dt-workspace", "release:dt-secrets", "task:DT-ARKIV-TASK-0281", "task:DT-ARKIV-TASK-0280", "release:dt-arkiv", "task:DT-DESKTOP-TASK-0498", "task:DT-DESKTOP-TASK-0369", "task:DT-DESKTOP-TASK-0430", "release:dt-desktop", "release:dt-config"]
@@ -2267,10 +2283,6 @@ member = "dt-net"
 [[plan_decision.plan.task]]
 id = "DT-NET-TASK-0055"
 member = "dt-net"
-
-[[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0795"
-member = "dt-workspace"
 
 [[plan_decision.plan.task]]
 id = "DT-DESKTOP-TASK-0294"
@@ -3388,11 +3400,6 @@ kind = "release"
 [[plan_decision.plan.wait]]
 before = "task:DT-NET-TASK-0055"
 after = "release:dt-net"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0795"
-after = "release:dt-workspace"
 kind = "release"
 
 [[plan_decision.plan.wait]]
