@@ -1,0 +1,14 @@
++++
+by = "dt-office"
+at = 2026-12-24T18:42:25Z
++++
+
+Second automatic review of DT-WORKSPACE-TASK-0942, rework commits 26a7a014 and 528fd614, by a fresh code-reviewer agent. All three findings of the first review are fixed: make in cli/taskctl/src/asked.rs:138-140 passes decision_wait.saturating_sub(project_socket_wait) as extra to Client::ask_make_reply_allowing, so the reply waits for the longer of both waits while HELLO and the block acknowledgements keep --project-socket-wait; every caller of taskctl's ask path goes through make; the timeout message states that the daemon may still write the decision, with exit 1; four component tests with a fake daemon cover both orders of the waits, no reply and task new, and fail with either earlier asked.rs; DES-0026 0.238, DES-0028 0.96 and MAN-0014 state the wait.
+
+1. MINOR cli/taskctl/src/task/level.rs:30 and :35: when the ask of a new task's level gets no reply, task new warns "ID is filed without a level, since the workspace daemon did not reply within 1 hour; the daemon may still write the decision ..., so check the plan before you ask again". The first clause states the task has no level and the reason states it may still get one, the contradiction 528fd614 fixed for taskctl story; and task new has no command to ask again. Fix: word it as story.rs:338 does ("ID is filed, but the ask for its level did not complete, since ..."), and test the case at component_taskctl_tasks.rs:8438 or as a unit test of unlevelled.
+2. MINOR cli/taskctl/tests/component_taskctl_tasks.rs:8397 and :8438: --project-socket-wait 1s also limits the wait for the fake daemon's HELLO reply and its acknowledgement of each block, so on a loaded host a fake daemon thread not scheduled within 1 s fails the test, the timing failure this task was filed for (TST-8, TST-35). Fix: lengthen the fake daemon's delay instead, such as --project-socket-wait 5s with a reply after 10 s and --decision-wait 60s, or state in the test why 1 s is safe.
+NITs: asked.rs:142 and :151-153: is_broken() && !was_unsent() also holds for a reply block too long, a refused reply and a failed request transfer, so the doc comment of unreplied is not exact; say it covers every failure after the verb was written. cli/taskctl/src/cli.rs:115-119 and MAN-0014 --decision-wait: the help opens with "a plan or release command that changes the developer's repository", but the option now also sets the reply wait of task new, story add, task set --review, task needs-input and review; with the default of 1 h, task new against a hung daemon waits up to an hour. Name every such command, or write "a command that asks for a decision".
+
+Reviewer's runs: cargo build --workspace --bins; the four new tests passed in 3.12 s. Not run: whole suites, full test run, clippy, mutation check; the failure without the fix was checked by reading the code.
+
+Reviewed up to: 528fd61449623d4f9a91225525ee2858f10b1a47
