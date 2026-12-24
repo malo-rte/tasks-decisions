@@ -1757,6 +1757,17 @@ postponed = ["DT-OFFICE-TASK-0138", "DT-OFFICE-TASK-0146"]
 removed = []
 at = 2026-12-24T06:10:43Z
 
+[[release_started]]
+key = "01MAKRR28MXR9CEXR27VSRV63Y"
+member = "dt-config"
+main = "d07f2fb0a5902e948c5e77b8a84e2c860d986b47"
+approved = ["d20634c25b08ebfadf3042621a55fbb04eaaa0a9", "bdd0e8ae09163ae4fe378c58d1baacc02e00e6e3", "3994be141c48055aa83b2fcdce89cda3726707aa", "06f04524e374b9e6fe3763a4978a0b99b8d6991b", "bdd0e8ae09163ae4fe378c58d1baacc02e00e6e3", "8ffa80931a43aaeaf8fea9669e5c797adfdd28e6"]
+revert = []
+untasked = ["a06415d098e7a8a421251f81e7895a55071aba18"]
+postponed = []
+removed = []
+at = 2026-12-24T10:14:42Z
+
 [[release_closed]]
 key = "01MAEFKVG0VHMSHZ5XJD3PQ8PS"
 outcome = "released"
