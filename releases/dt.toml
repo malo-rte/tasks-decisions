@@ -2493,6 +2493,11 @@ key = "01MAQJQ8A7WMW42BAEEZ9ZFJQX"
 to = ["dt-install"]
 at = 2026-12-25T23:08:20Z
 
+[[release_told]]
+key = "01MAQT2XAQ70TM0NPZWFTRJDVV"
+to = ["dt-install"]
+at = 2026-12-25T23:59:40Z
+
 [[plan_decision]]
 proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
 number = 18
