@@ -2334,6 +2334,12 @@ tip = "5319e8b827ad8660dc3e9ce9d468c813d9201bec"
 tell = ["dt-arkiv", "dt-desktop", "dt-net", "dt-install"]
 at = 2026-12-25T23:08:19Z
 
+[[release_closed]]
+key = "01MAQQR6A88PMBD9AD2QGQ9A4Z"
+outcome = "failed"
+why = 'its member reported that the release failed: verify (fix on next): ./run-all-tests.sh exited 1. The static check "docs: index rendered" failed: bump-version set the four manuals and their entries in docs/_index.yaml to 0.11.0, but docs/INDEX.adoc still lists 0.10.1, because dt-net has no .claude/skill-config/release/config.toml whose render setting runs docs-librarian render after the version change. The fix is a commit on next that adds that setting, reviewed as work of the release. Nothing is pushed: the revert of 8d0a194 and the staged release change are local on next.'
+at = 2026-12-25T23:18:13Z
+
 [[release_told]]
 key = "01MAEFKVG0VHMSHZ5XJD3PQ8PS"
 to = ["dt-embedded", "dt-lab"]
