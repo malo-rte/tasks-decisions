@@ -2153,6 +2153,13 @@ tag = "v0.10.0"
 tip = "48909b52482c82e520e9a076c2160ecefa4059d2"
 at = 2026-12-24T10:41:29Z
 
+[[release_closed]]
+key = "01MANHC25WT93J2ECGED7V5FV8"
+outcome = "released"
+tag = "v0.15.0"
+tip = "64b587eafdc862de37203ec98b70450ab26dd1ed"
+at = 2026-12-25T02:48:04Z
+
 [[release_told]]
 key = "01MAEFKVG0VHMSHZ5XJD3PQ8PS"
 to = ["dt-embedded", "dt-lab"]
