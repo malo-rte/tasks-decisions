@@ -2258,6 +2258,12 @@ tip = "06b6d6cb1c90f32e9fe695783c6d141fecb97e35"
 tell = ["dt-desktop"]
 at = 2026-12-25T21:25:17Z
 
+[[release_closed]]
+key = "01MAPTK7CHZ69ABYTPSPQA1SYF"
+outcome = "failed"
+why = "its member reported that the release failed: Stopped before step 1 at the developer's answer in this session; nothing on next or main changed. The request reverts 33053e05d9c19ce71741956eede40dfdd6321386, the adoption of skills v0.43.0, which refers to no task, since it was made at the developer's request before its task existed. Without it the new wsctl cannot build the tools profile of dt-secrets. Please run taskctl review assign on the host to assign 33053e0 to DT-SECRETS-TASK-0561, choose 0561 for the release, and make a new release request."
+at = 2026-12-25T21:42:12Z
+
 [[release_told]]
 key = "01MAEFKVG0VHMSHZ5XJD3PQ8PS"
 to = ["dt-embedded", "dt-lab"]
