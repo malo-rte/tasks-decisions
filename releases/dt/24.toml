@@ -1,5 +1,5 @@
 number = 24
-tasks = ["DT-NET-TASK-0119"]
+tasks = ["DT-NET-TASK-0119", "DT-NET-TASK-0122"]
 
 [[placed]]
 id = "DT-NET-TASK-0119"
@@ -7,3 +7,10 @@ from = 23
 by = "Mats Loman <mats.loman@rte.se>"
 at = 2026-12-26T08:22:04Z
 seq = 1
+
+[[placed]]
+id = "DT-NET-TASK-0122"
+from = 23
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T08:22:06Z
+seq = 2
