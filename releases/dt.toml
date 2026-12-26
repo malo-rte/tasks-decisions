@@ -4257,6 +4257,13 @@ member = "dt-workspace"
 at = 2026-12-26T15:59:30Z
 seq = 3829
 
+[[train]]
+event = "extra-release"
+plan = 3816
+member = "dt-install"
+at = 2026-12-26T19:03:37Z
+seq = 3832
+
 [[confirmed]]
 story = "DT-STORY-0011"
 criteria = ["DT-OFFICE-REQ-0001 states one model for CUA and Neovim keys in every layer, and every keymap of the suite and every configuration of dt-config follows it"]
