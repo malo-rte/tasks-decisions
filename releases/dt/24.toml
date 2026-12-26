@@ -1,0 +1,9 @@
+number = 24
+tasks = ["DT-NET-TASK-0119"]
+
+[[placed]]
+id = "DT-NET-TASK-0119"
+from = 23
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T08:22:04Z
+seq = 1
