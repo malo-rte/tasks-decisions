@@ -1327,6 +1327,14 @@ report = "01MAQTS2MKZKK7DVHJ03QFNT6A"
 at = 2026-12-26T00:07:30Z
 seq = 3785
 
+[[approved]]
+task = "DT-ARKIV-TASK-0280"
+commits = ["c944ad2baa86bb4ecd4bcceef9af4f2829cf266c", "c1cccb6ae5d66dba61cb88a524394e881478bb1f", "5e0e561772692a87d8e9ef748417b6dc2c1fb1bc"]
+by = "dt-office"
+report = "01MAQV9XRMWDGW8HQY9BPEBYVR"
+at = 2026-12-26T00:16:42Z
+seq = 3787
+
 [[sent_back]]
 task = "DT-SHARED-TASK-0564"
 comment = "01MADKZMFEJ85WYKJZ7A3PT7JV"
