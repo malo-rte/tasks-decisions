@@ -2549,6 +2549,11 @@ key = "01MAQT2XAQ70TM0NPZWFTRJDVV"
 to = ["dt-install"]
 at = 2026-12-25T23:59:40Z
 
+[[release_told]]
+key = "01MAQVD6P06121P6149BB7ACBF"
+to = ["dt-desktop"]
+at = 2026-12-26T00:31:54Z
+
 [[plan_decision]]
 proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
 number = 18
