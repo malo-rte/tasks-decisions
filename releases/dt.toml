@@ -2732,6 +2732,14 @@ tip = "8ea7dc69f620bb0dae1a8a396054d18bf4c6fa98"
 tell = ["dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-lab", "dt-net", "dt-install"]
 at = 2026-12-26T10:59:14Z
 
+[[release_closed]]
+key = "01MAS02N6TAR3PS07JPPD2F79A"
+outcome = "released"
+tag = "v0.46.1"
+tip = "2b4196d47482235ce165fdd44a8cde9d5734b37c"
+tell = ["dt-desktop"]
+at = 2026-12-26T15:35:33Z
+
 [[release_told]]
 key = "01MAEFKVG0VHMSHZ5XJD3PQ8PS"
 to = ["dt-embedded", "dt-lab"]
