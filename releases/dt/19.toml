@@ -1,5 +1,5 @@
 number = 19
-tasks = ["DT-WORKSPACE-TASK-0842"]
+tasks = ["DT-WORKSPACE-TASK-0842", "DT-WORKSPACE-TASK-0775", "DT-WORKSPACE-TASK-0928", "DT-WORKSPACE-TASK-0949", "DT-WORKSPACE-TASK-0959", "DT-WORKSPACE-TASK-0967", "DT-WORKSPACE-TASK-0971", "DT-WORKSPACE-TASK-0979", "DT-WORKSPACE-TASK-0980", "DT-WORKSPACE-TASK-0998", "DT-WORKSPACE-TASK-0779", "DT-WORKSPACE-TASK-0875", "DT-WORKSPACE-TASK-0877", "DT-WORKSPACE-TASK-0900", "DT-WORKSPACE-TASK-0909", "DT-WORKSPACE-TASK-0910", "DT-WORKSPACE-TASK-0911", "DT-WORKSPACE-TASK-0912", "DT-WORKSPACE-TASK-0926", "DT-WORKSPACE-TASK-0944", "DT-WORKSPACE-TASK-0956", "DT-WORKSPACE-TASK-0957", "DT-WORKSPACE-TASK-0999", "DT-WORKSPACE-TASK-1000", "DT-WORKSPACE-TASK-0718", "DT-WORKSPACE-TASK-0786", "DT-WORKSPACE-TASK-0787", "DT-WORKSPACE-TASK-0802", "DT-WORKSPACE-TASK-0817", "DT-WORKSPACE-TASK-0974", "DT-WORKSPACE-TASK-0975", "DT-WORKSPACE-TASK-0978", "DT-WORKSPACE-TASK-0747", "DT-WORKSPACE-TASK-0901", "DT-WORKSPACE-TASK-0902", "DT-WORKSPACE-TASK-0908", "DT-WORKSPACE-TASK-0915", "DT-WORKSPACE-TASK-0916", "DT-WORKSPACE-TASK-0936", "DT-WORKSPACE-TASK-0945", "DT-WORKSPACE-TASK-0948", "DT-WORKSPACE-TASK-0960", "DT-WORKSPACE-TASK-0962", "DT-WORKSPACE-TASK-0963", "DT-WORKSPACE-TASK-0966", "DT-WORKSPACE-TASK-0972"]
 
 [[placed]]
 id = "DT-DESKTOP-TASK-0470"
@@ -975,3 +975,273 @@ from = 18
 by = "Mats Loman <mats.loman@rte.se>"
 at = 2026-12-26T02:51:58Z
 seq = 161
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0775"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 162
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0928"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 163
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0949"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 164
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0959"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 165
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0967"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 166
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0971"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 167
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0979"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 168
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0980"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 169
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0998"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 170
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0779"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 171
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0875"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 172
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0877"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 173
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0900"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 174
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0909"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 175
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0910"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 176
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0911"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 177
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0912"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 178
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0926"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 179
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0944"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 180
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0956"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 181
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0957"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 182
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0999"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 183
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-1000"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 184
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0718"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 185
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0786"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 186
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0787"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 187
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0802"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 188
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0817"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 189
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0974"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 190
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0975"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 191
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0978"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 192
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0747"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 193
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0901"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 194
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0902"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 195
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0908"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 196
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0915"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 197
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0916"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 198
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0936"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 199
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0945"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 200
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0948"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 201
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0960"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 202
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0962"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 203
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0963"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 204
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0966"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 205
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0972"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 206
