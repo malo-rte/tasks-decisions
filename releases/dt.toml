@@ -2213,6 +2213,12 @@ to = 19
 at = 2026-12-26T02:51:37Z
 seq = 3796
 
+[[postponed]]
+task = "DT-DESKTOP-TASK-0430"
+to = 19
+at = 2026-12-26T02:51:49Z
+seq = 3798
+
 [[removed]]
 task = "DT-OFFICE-TASK-0154"
 at = 2026-12-22T09:50:58Z
@@ -2945,14 +2951,24 @@ by = "Mats Loman <mats.loman@rte.se>"
 at = 2026-12-26T02:51:37Z
 seq = 3797
 
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Postpone DT-DESKTOP-TASK-0430 to a future release of dt."
+keeps_train = true
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T02:51:49Z
+seq = 3799
+
 [plan_decision.plan]
 product = "dt"
 number = 18
 by = "dt-office"
-at = 2026-12-26T02:51:37Z
+at = 2026-12-26T02:51:49Z
 stories = []
 order = ["dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-net", "dt-install"]
-critical_path = ["task:DT-SECRETS-TASK-0148", "task:DT-SECRETS-TASK-0150", "release:dt-secrets", "adoption:dt-arkiv:dt-secrets", "release:dt-arkiv", "task:DT-DESKTOP-TASK-0498", "task:DT-DESKTOP-TASK-0369", "task:DT-DESKTOP-TASK-0430", "release:dt-desktop"]
+critical_path = ["task:DT-SECRETS-TASK-0148", "task:DT-SECRETS-TASK-0150", "release:dt-secrets", "adoption:dt-arkiv:dt-secrets", "release:dt-arkiv", "task:DT-DESKTOP-TASK-0498", "task:DT-DESKTOP-TASK-0369", "release:dt-desktop"]
 outside = []
 
 [plan_decision.plan.base]
@@ -3040,14 +3056,6 @@ id = "DT-DESKTOP-TASK-0428"
 member = "dt-desktop"
 
 [[plan_decision.plan.task]]
-id = "DT-DESKTOP-TASK-0492"
-member = "dt-desktop"
-
-[[plan_decision.plan.task]]
-id = "DT-DESKTOP-TASK-0430"
-member = "dt-desktop"
-
-[[plan_decision.plan.task]]
 id = "DT-DESKTOP-TASK-0495"
 member = "dt-desktop"
 
@@ -3086,6 +3094,10 @@ member = "dt-desktop"
 [[plan_decision.plan.task]]
 id = "DT-SECRETS-TASK-0493"
 member = "dt-secrets"
+
+[[plan_decision.plan.task]]
+id = "DT-DESKTOP-TASK-0492"
+member = "dt-desktop"
 
 [[plan_decision.plan.task]]
 id = "DT-DESKTOP-TASK-0493"
@@ -3250,31 +3262,6 @@ after = "release:dt-desktop"
 kind = "release"
 
 [[plan_decision.plan.wait]]
-before = "task:DT-DESKTOP-TASK-0492"
-after = "release:dt-desktop"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-DESKTOP-TASK-0369"
-after = "task:DT-DESKTOP-TASK-0430"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-DESKTOP-TASK-0490"
-after = "task:DT-DESKTOP-TASK-0430"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-DESKTOP-TASK-0492"
-after = "task:DT-DESKTOP-TASK-0430"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-DESKTOP-TASK-0430"
-after = "release:dt-desktop"
-kind = "release"
-
-[[plan_decision.plan.wait]]
 before = "task:DT-DESKTOP-TASK-0495"
 after = "release:dt-desktop"
 kind = "release"
@@ -3337,6 +3324,11 @@ kind = "release"
 [[plan_decision.plan.wait]]
 before = "task:DT-SECRETS-TASK-0493"
 after = "release:dt-secrets"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-DESKTOP-TASK-0492"
+after = "release:dt-desktop"
 kind = "release"
 
 [[plan_decision.plan.wait]]
