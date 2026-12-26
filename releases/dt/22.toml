@@ -1,6 +1,6 @@
 number = 22
 stories = ["DT-STORY-0009", "DT-STORY-0012"]
-tasks = ["DT-DESKTOP-TASK-0470", "DT-DESKTOP-TASK-0471", "DT-DESKTOP-TASK-0472"]
+tasks = ["DT-DESKTOP-TASK-0470", "DT-DESKTOP-TASK-0471", "DT-DESKTOP-TASK-0472", "DT-DESKTOP-TASK-0473"]
 
 [[placed]]
 id = "DT-NET-TASK-0119"
@@ -102,3 +102,10 @@ from = 21
 by = "Mats Loman <mats.loman@rte.se>"
 at = 2026-12-26T08:22:23Z
 seq = 15
+
+[[placed]]
+id = "DT-DESKTOP-TASK-0473"
+from = 21
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T08:22:25Z
+seq = 16
