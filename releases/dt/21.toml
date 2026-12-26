@@ -1,5 +1,5 @@
 number = 21
-tasks = ["DT-NET-TASK-0006", "DT-CONFIG-TASK-0075"]
+tasks = ["DT-NET-TASK-0006"]
 
 [[placed]]
 id = "DT-NET-TASK-0006"
