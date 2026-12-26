@@ -4264,6 +4264,17 @@ member = "dt-install"
 at = 2026-12-26T19:03:37Z
 seq = 3832
 
+[[bug_fix]]
+task = "DT-WORKSPACE-TASK-1020"
+member = "dt-workspace"
+handoff = "01MASWW60KMG0P67P8FY62CGQN"
+from = "dt-office"
+number = 18
+outcome = "not-joined"
+reason = "the release of dt-workspace has ended"
+at = 2026-12-26T19:23:17Z
+seq = 3833
+
 [[confirmed]]
 story = "DT-STORY-0011"
 criteria = ["DT-OFFICE-REQ-0001 states one model for CUA and Neovim keys in every layer, and every keymap of the suite and every configuration of dt-config follows it"]
