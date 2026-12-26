@@ -1,5 +1,5 @@
 number = 22
-stories = ["DT-STORY-0009"]
+stories = ["DT-STORY-0009", "DT-STORY-0012"]
 
 [[placed]]
 id = "DT-NET-TASK-0119"
@@ -73,3 +73,10 @@ from = 21
 by = "Mats Loman <mats.loman@rte.se>"
 at = 2026-12-26T08:22:16Z
 seq = 11
+
+[[placed]]
+id = "DT-STORY-0012"
+from = 21
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T08:22:18Z
+seq = 12
