@@ -2910,6 +2910,11 @@ key = "01MAS02N6TAR3PS07JPPD2F79A"
 to = ["dt-desktop"]
 at = 2026-12-26T15:35:35Z
 
+[[release_told]]
+key = "01MASHE9X31QB47SQ0S4QBD941"
+to = ["dt-desktop"]
+at = 2026-12-26T18:45:12Z
+
 [[plan_decision]]
 proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
 number = 18
