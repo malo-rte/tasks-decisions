@@ -2554,6 +2554,17 @@ postponed = ["DT-DESKTOP-TASK-0429", "DT-DESKTOP-TASK-0430", "DT-DESKTOP-TASK-04
 removed = []
 at = 2026-12-26T05:16:48Z
 
+[[release_started]]
+key = "01MARYTK9REVKWGRSQ92DHHTZP"
+member = "dt-shared"
+main = "488dc2300f68e5432a8bc05c1dcc1b56388f9b6c"
+approved = ["b998313b4f26c68dc3ee138b88b1b3b34a182e98", "f7dee06507e8ad5af4f29f06130b53c14426c77c"]
+revert = []
+untasked = ["11da11d5c27f733d43ca3f70b6e6a1e98acc84b4"]
+postponed = []
+removed = []
+at = 2026-12-26T10:37:25Z
+
 [[release_closed]]
 key = "01MAEFKVG0VHMSHZ5XJD3PQ8PS"
 outcome = "released"
