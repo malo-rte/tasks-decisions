@@ -3077,6 +3077,11 @@ key = "01MAS02RM0TM6RHPQKGYS3PFS5"
 to = ["dt-arkiv", "dt-desktop", "dt-net", "dt-install"]
 at = 2026-12-26T20:07:00Z
 
+[[release_told]]
+key = "01MAW46KXMFDF3C80NQ9124MJK"
+to = ["dt-desktop"]
+at = 2026-12-27T16:16:35Z
+
 [[plan_decision]]
 proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
 number = 18
