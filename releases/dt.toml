@@ -2734,6 +2734,17 @@ postponed = ["DT-WORKSPACE-TASK-0842"]
 removed = []
 at = 2026-12-26T16:02:44Z
 
+[[release_started]]
+key = "01MAW46KXMFDF3C80NQ9124MJK"
+member = "dt-workspace"
+main = "e22ba17c58754ef4735bc4fb00fc906e52ff1a7c"
+approved = ["f1a3fc707de80af7c2df90005c738fa3ebf15df3", "88bd4f68bd8e98a105f3bb837c59b087883241b7", "553054690855779bbe4e65de7b0000084dcba9ac", "c08de36bc5e343c08024486c98ae158468995f0f", "9b0b45a9f7a543b483cb8f25078e85b02c72c089", "5d19bc21f3b0b3405ec6e469d6967b6f7a7458d9", "5ecb421e7be5d1511b44426c499ca32180205161", "bbd665feef0065d36ae51639d0cde07f0f702b8b", "0f03864bf4aa7392af623595ba21291f0b55eb2c", "56c11b5fcd434b0b2ec1bf1fb6a962b11031aefb", "a82391f68afe32c5f889de95997885f7d44875cc", "b6dc1ca7a7ca6c062c54839bb133bb1dca02fab2", "b302fa84c1368a8d0f47387616c3ffa9cd44df26"]
+revert = []
+untasked = ["50cd50b791ab095fb2f79fe82895da18e9e51435"]
+postponed = ["DT-WORKSPACE-TASK-0842"]
+removed = []
+at = 2026-12-27T16:09:01Z
+
 [[release_closed]]
 key = "01MAEFKVG0VHMSHZ5XJD3PQ8PS"
 outcome = "released"
