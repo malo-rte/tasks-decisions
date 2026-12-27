@@ -35,6 +35,17 @@ postponed = []
 removed = []
 at = 2026-12-27T22:14:43Z
 
+[[release_started]]
+key = "01MAWS46FNRB2C84G13AWBYQ7S"
+member = "dt-config"
+main = "48909b52482c82e520e9a076c2160ecefa4059d2"
+approved = ["9c6eaf346efb816e389736801b38d293d1a3a1af"]
+revert = []
+untasked = ["f50676a8b6e5a419ac4ca4cb6489029f000dcde8"]
+postponed = []
+removed = []
+at = 2026-12-27T22:14:47Z
+
 [[release_told]]
 key = "01MAWBRQNFB4052WY8N5WNCDGD"
 to = ["dt-desktop"]
