@@ -7159,6 +7159,13 @@ reason = "the lead of the product changed the plan of the release"
 at = 2026-12-27T17:30:14Z
 seq = 3862
 
+[[train]]
+event = "extra-release"
+plan = 3860
+member = "dt-workspace"
+at = 2026-12-27T18:21:18Z
+seq = 3864
+
 [[bug_fix]]
 task = "DT-WORKSPACE-TASK-1020"
 member = "dt-workspace"
