@@ -4478,6 +4478,12 @@ member = "dt-install"
 at = 2026-12-26T19:03:37Z
 seq = 3832
 
+[[train]]
+event = "started"
+plan = 3845
+at = 2026-12-27T16:08:59Z
+seq = 3854
+
 [[bug_fix]]
 task = "DT-WORKSPACE-TASK-1020"
 member = "dt-workspace"
