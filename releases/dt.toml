@@ -46,6 +46,13 @@ postponed = []
 removed = []
 at = 2026-12-27T22:14:47Z
 
+[[release_closed]]
+key = "01MAWS46FNRB2C84G13AWBYQ7S"
+outcome = "released"
+tag = "v0.11.0"
+tip = "e36da8068d44d88d66d8e3e68e3bd828dde4599a"
+at = 2026-12-27T22:16:11Z
+
 [[release_told]]
 key = "01MAWBRQNFB4052WY8N5WNCDGD"
 to = ["dt-desktop"]
