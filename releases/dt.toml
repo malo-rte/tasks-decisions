@@ -53,6 +53,12 @@ tag = "v0.11.0"
 tip = "e36da8068d44d88d66d8e3e68e3bd828dde4599a"
 at = 2026-12-27T22:16:11Z
 
+[[release_closed]]
+key = "01MAWS43YHVMJ24E4RWSD6Q8VZ"
+outcome = "failed"
+why = """its member reported that the release failed: step 7: the full test run failed in 1 of 85 checks, "docs: component pictures": the pictures log.svg and treeview.svg of DT-SHARED-GUIDE-0002 differ from what the code draws since DT-SHARED-TASK-0637 changed the focused cursor's row. Nothing is committed or pushed. The fix is a commit on next that writes the two pictures again with tools/component_gallery.py; please review it and send the request again."""
+at = 2026-12-27T22:17:33Z
+
 [[release_told]]
 key = "01MAWBRQNFB4052WY8N5WNCDGD"
 to = ["dt-desktop"]
