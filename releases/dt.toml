@@ -24,6 +24,17 @@ by = "dt-office"
 at = 2026-12-27T20:55:09Z
 seq = 3868
 
+[[release_started]]
+key = "01MAWS43YHVMJ24E4RWSD6Q8VZ"
+member = "dt-shared"
+main = "8ea7dc69f620bb0dae1a8a396054d18bf4c6fa98"
+approved = ["a0f5f0a79a4b856d59657a834c49f944b8879e45", "018c4d6e7c6c5f20e24cf6836d49d59d6dd60c3d"]
+revert = []
+untasked = ["0354f3ccbee95d77578849f13373a01f717ef5c5"]
+postponed = []
+removed = []
+at = 2026-12-27T22:14:43Z
+
 [[release_told]]
 key = "01MAWBRQNFB4052WY8N5WNCDGD"
 to = ["dt-desktop"]
