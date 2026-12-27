@@ -1425,3 +1425,10 @@ plan = 3877
 reason = "the lead of the product changed the plan of the release"
 at = 2026-12-27T22:54:36Z
 seq = 3885
+
+[[train]]
+event = "stopped"
+plan = 3883
+reason = "the developer made a new decision on the plan of the release"
+at = 2026-12-27T22:57:07Z
+seq = 3888
