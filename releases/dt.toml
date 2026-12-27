@@ -78,6 +78,14 @@ by = "dt-office"
 at = 2026-12-27T23:12:46Z
 seq = 3890
 
+[[sent_back]]
+task = "SKILLS-TASK-0344"
+comment = "01MAWWZACQ6DFNAG9FGXA2MMM3"
+commits = ["9c999691a6592ac394447d8522ddea530171ad71"]
+by = "dt-office"
+at = 2026-12-27T23:22:04Z
+seq = 3897
+
 [[release_started]]
 key = "01MAWS43YHVMJ24E4RWSD6Q8VZ"
 member = "dt-shared"
