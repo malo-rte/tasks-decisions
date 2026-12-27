@@ -2447,56 +2447,10 @@ at = 2026-12-26T23:14:28Z
 seq = 3843
 
 [[postponed]]
-task = "DT-OFFICE-TASK-0138"
-to = 19
-at = 2026-12-22T09:10:38Z
-seq = 3470
-
-[[postponed]]
-task = "DT-OFFICE-TASK-0146"
-to = 19
-at = 2026-12-22T09:10:40Z
-seq = 3472
-
-[[postponed]]
 task = "DT-WORKSPACE-TASK-0795"
 to = 19
 at = 2026-12-24T05:07:50Z
 seq = 3663
-
-[[postponed]]
-task = "DT-WORKSPACE-TASK-0842"
-to = 19
-at = 2026-12-24T05:07:50Z
-seq = 3664
-
-[[postponed]]
-task = "DT-DESKTOP-TASK-0429"
-to = 19
-at = 2026-12-26T02:51:37Z
-seq = 3796
-
-[[postponed]]
-task = "DT-DESKTOP-TASK-0430"
-to = 19
-at = 2026-12-26T02:51:49Z
-seq = 3798
-
-[[postponed]]
-task = "DT-DESKTOP-TASK-0431"
-to = 19
-at = 2026-12-26T02:51:58Z
-seq = 3800
-
-[[removed]]
-task = "DT-OFFICE-TASK-0154"
-at = 2026-12-22T09:50:58Z
-seq = 3475
-
-[[removed]]
-task = "DT-WORKSPACE-TASK-0842"
-at = 2026-12-27T17:19:59Z
-seq = 3856
 
 [[assigned]]
 commit = "33053e05d9c19ce71741956eede40dfdd6321386"
@@ -7189,6 +7143,13 @@ plan = 3860
 member = "dt-workspace"
 at = 2026-12-27T18:21:18Z
 seq = 3864
+
+[[train]]
+event = "extra-release-not-needed"
+plan = 3860
+member = "skills"
+at = 2026-12-27T20:42:39Z
+seq = 3865
 
 [[bug_fix]]
 task = "DT-WORKSPACE-TASK-1020"
