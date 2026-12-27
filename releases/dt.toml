@@ -8,6 +8,14 @@ commits = ["9c6eaf346efb816e389736801b38d293d1a3a1af"]
 at = 2026-12-27T20:52:57Z
 seq = 3867
 
+[[sent_back]]
+task = "DT-SHARED-TASK-0637"
+comment = "01MAWMJA7GN943DNTCTW6V8WBR"
+commits = ["018c4d6e7c6c5f20e24cf6836d49d59d6dd60c3d"]
+by = "dt-office"
+at = 2026-12-27T20:55:09Z
+seq = 3868
+
 [[release_told]]
 key = "01MAWBRQNFB4052WY8N5WNCDGD"
 to = ["dt-desktop"]
