@@ -1,0 +1,5196 @@
+number = 18
+tasks = []
+
+[[approved]]
+task = "DT-CONFIG-TASK-0049"
+commits = ["a5b714ba9d18b7de47a3938086637957824a5797"]
+by = "dt-office"
+report = "01MADM1RARJJQM5DS2M1HDE87S"
+at = 2026-12-22T00:57:30Z
+seq = 3398
+
+[[approved]]
+task = "DT-CONFIG-TASK-0048"
+commits = ["1fb6dc989c930951a82e236a9eda403b01c7dfbb"]
+by = "dt-office"
+report = "01MADM1X7M9QZCBY787N2WTG7N"
+at = 2026-12-22T00:57:35Z
+seq = 3399
+
+[[approved]]
+task = "DT-OFFICE-TASK-0137"
+commits = ["a89b982f787c47e518b2fc112603626b5bbfc124"]
+at = 2026-12-22T01:01:16Z
+seq = 3402
+
+[[approved]]
+task = "DT-OFFICE-TASK-0158"
+commits = ["88b10ca55124a3df97eed1029baab7af6f50a73c"]
+at = 2026-12-22T01:01:18Z
+seq = 3403
+
+[[approved]]
+task = "DT-OFFICE-TASK-0161"
+commits = ["724f3d8104a0078bee26e447436e12511587f1f3"]
+at = 2026-12-22T01:01:21Z
+seq = 3404
+
+[[approved]]
+task = "DT-OFFICE-TASK-0162"
+commits = ["5d2478745b0c06ae39745ef8150b32173ea38c79"]
+at = 2026-12-22T01:01:24Z
+seq = 3405
+
+[[approved]]
+task = "DT-CONFIG-TASK-0013"
+commits = ["bf52e203d6281c8633f23bfe7b0fc83d43db84a5", "851b274b611cfd15ef931e4a48ff4dde3eeec691"]
+by = "dt-office"
+report = "01MADMEM90MCSVNBEYSGFS555Y"
+at = 2026-12-22T01:04:32Z
+seq = 3406
+
+[[approved]]
+task = "DT-CONFIG-TASK-0040"
+commits = ["1962a168a518bcd7aefecd25ac4f3438cbb7b014", "cc25b347ee589dc39df459daec8da63cac3428eb"]
+by = "dt-office"
+report = "01MADMENB62ZSH9D0GMYXH9WB0"
+at = 2026-12-22T01:04:33Z
+seq = 3407
+
+[[approved]]
+task = "DT-SHARED-TASK-0583"
+commits = ["d54f151d322252b125b88280866074b8c0b52ec2"]
+by = "dt-office"
+report = "01MADN1MBGJ58J474RW3CSQR6Z"
+at = 2026-12-22T01:14:54Z
+seq = 3412
+
+[[approved]]
+task = "DT-OFFICE-TASK-0143"
+commits = ["073d8f8381193e6afeaa492bccc7e105fad6c584"]
+at = 2026-12-22T01:27:52Z
+seq = 3416
+
+[[approved]]
+task = "DT-SHARED-TASK-0565"
+commits = ["fc097eac6ef7aede4231ec7026b1b2884abb545f"]
+at = 2026-12-22T01:27:54Z
+seq = 3417
+
+[[approved]]
+task = "DT-SHARED-TASK-0564"
+commits = ["79db280cbc755d293ab7fa23a4f9f5c916d3f8c6", "0c5b072dd327cdc2642c041a1c88ee6a019baf15", "a1bf8e9dfb3fe935d913211782edd15699f8ea3d"]
+at = 2026-12-22T01:27:57Z
+seq = 3418
+
+[[approved]]
+task = "DT-OFFICE-TASK-0145"
+commits = ["27623693eb0ff724a7a30f89a3fe6a7ff77bee4f"]
+at = 2026-12-22T01:43:25Z
+seq = 3419
+
+[[approved]]
+task = "DT-ARKIV-TASK-0265"
+commits = ["5781fe5141990de5b096a79917ae7404b29749c5"]
+by = "dt-office"
+report = "01MADY2VTMMM8640QNK2ZR5881"
+at = 2026-12-22T03:52:52Z
+seq = 3423
+
+[[approved]]
+task = "SKILLS-TASK-0309"
+commits = ["a2254fc0147c5963348ba2e7c62509c392743056", "bc2877eeea369ccd474cc3360c141ceb4a4269ca", "54a9d5bab7044ec0c394956e6c98ace7fb48e050"]
+at = 2026-12-22T08:57:07Z
+seq = 3425
+
+[[approved]]
+task = "SKILLS-TASK-0318"
+commits = ["0e830d788f1375673ae93615d4ed92dcee438491"]
+at = 2026-12-22T08:57:10Z
+seq = 3426
+
+[[approved]]
+task = "SKILLS-TASK-0319"
+commits = ["c87d53a5061aa62556d44589014532ea8e890b0a", "e14ec20fc92b1d16f8a674f9f80e137ad50f320a"]
+at = 2026-12-22T08:58:58Z
+seq = 3427
+
+[[approved]]
+task = "DT-OFFICE-TASK-0147"
+commits = ["dfd7a2b8479b8a5781b88aa836a845c2dce0238f"]
+at = 2026-12-22T08:58:58Z
+seq = 3428
+
+[[approved]]
+task = "DT-SHARED-TASK-0573"
+commits = ["8cd505fb2478041d2963bb263694627925572829"]
+at = 2026-12-22T08:58:59Z
+seq = 3429
+
+[[approved]]
+task = "DT-SHARED-TASK-0557"
+commits = ["faab073bcbae2435b0a330e635fa64bfc763c803"]
+at = 2026-12-22T08:58:59Z
+seq = 3430
+
+[[approved]]
+task = "DT-SHARED-TASK-0558"
+commits = ["7959bd938a08d0c661a019de6b86299fc062cb9c"]
+at = 2026-12-22T08:58:59Z
+seq = 3431
+
+[[approved]]
+task = "DT-SHARED-TASK-0566"
+commits = ["b04de73223a679ca1347c98d6bf0ba230ba9a2fc"]
+at = 2026-12-22T08:58:59Z
+seq = 3432
+
+[[approved]]
+task = "DT-SHARED-TASK-0569"
+commits = ["429a3315a0977779be965417349554493230a388", "34a265a5009b5525fef05cec24c1dc7b7e0f52f4"]
+at = 2026-12-22T08:58:59Z
+seq = 3433
+
+[[approved]]
+task = "DT-SHARED-TASK-0572"
+commits = ["c669671d18ebbd73a417bea9a2679b74a0672907"]
+at = 2026-12-22T08:58:59Z
+seq = 3434
+
+[[approved]]
+task = "DT-SHARED-TASK-0579"
+commits = ["cf33d2ee309074ccfb317a38e1e639139f714448"]
+at = 2026-12-22T08:59:00Z
+seq = 3435
+
+[[approved]]
+task = "DT-SHARED-TASK-0529"
+commits = ["7e1821c77c09e2527175011cc248b49ce23e8863"]
+at = 2026-12-22T08:59:00Z
+seq = 3436
+
+[[approved]]
+task = "DT-SHARED-TASK-0592"
+commits = ["71863011f8d6e5e6ffc30ddf725d28f4feaf218b"]
+at = 2026-12-22T08:59:00Z
+seq = 3437
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0758"
+commits = ["d78f763e375f69f32e827c013fad0d8d064be554", "1553c0f81d8ea014fabc4124c50ffb088bd484f5", "693646b6c02303ebc7f2de4d401158c7d1fe6f25"]
+at = 2026-12-22T08:59:00Z
+seq = 3438
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0760"
+commits = ["f830cd6cedeb2a27ddfb18fe27762048b20001db", "fef9712944ec11629687cce6cf33b5867cd89f24", "438a6b22ea9ec1e4bfda226154fb174c3f57ce8f"]
+at = 2026-12-22T08:59:00Z
+seq = 3439
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0762"
+commits = ["7f947b31c01ace7ae2b46e131efee6dda214b108"]
+at = 2026-12-22T08:59:00Z
+seq = 3440
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0846"
+commits = ["d2c3baf7fad598c4fe452e2f71b501c12725d880", "cce3ba49951a8efa690527317410bc7fe3571d0d"]
+at = 2026-12-22T08:59:01Z
+seq = 3441
+
+[[approved]]
+task = "DT-SECRETS-TASK-0479"
+commits = ["bebe9bc1c944a4549e21bfae44f6fe62e6c4b546", "cbaec6bd0a5a7b617062f3ecbe833ca12b91c346"]
+at = 2026-12-22T08:59:01Z
+seq = 3442
+
+[[approved]]
+task = "DT-SECRETS-TASK-0490"
+commits = ["388ff7b1f89ebfc5704164e530efa1c4bc8e41b7", "c6b9b297cf017438ba7903f60ccfdf9d848c091a", "f3a12f8d355a0badb2fec81311d04a5b8d1e28a8"]
+at = 2026-12-22T08:59:01Z
+seq = 3443
+
+[[approved]]
+task = "DT-SECRETS-TASK-0462"
+commits = ["d0c16e5f074754979a1b3ae37925d37523da4b6a"]
+at = 2026-12-22T08:59:01Z
+seq = 3444
+
+[[approved]]
+task = "DT-SECRETS-TASK-0463"
+commits = ["845825c9ff3b653ee8d5757bb06230edcd5fc123"]
+at = 2026-12-22T08:59:01Z
+seq = 3445
+
+[[approved]]
+task = "DT-SECRETS-TASK-0464"
+commits = ["1c71249f8d0d848ca23167adc4ac90fd1304def5"]
+at = 2026-12-22T08:59:01Z
+seq = 3446
+
+[[approved]]
+task = "DT-SECRETS-TASK-0465"
+commits = ["e9a777ba50f4b06c3c1020c4af9d6386d5d77742"]
+at = 2026-12-22T08:59:02Z
+seq = 3447
+
+[[approved]]
+task = "DT-SECRETS-TASK-0466"
+commits = ["2fe1f7c5c408405b2c61abf5829f35743ca8d652"]
+at = 2026-12-22T08:59:02Z
+seq = 3448
+
+[[approved]]
+task = "DT-SECRETS-TASK-0467"
+commits = ["932cfcaafd692f0986e88e8618a1a82797d23e30"]
+at = 2026-12-22T08:59:02Z
+seq = 3449
+
+[[approved]]
+task = "DT-SECRETS-TASK-0468"
+commits = ["45bbb829a912e55084a9e81cee0b79f0aba6753b"]
+at = 2026-12-22T08:59:02Z
+seq = 3450
+
+[[approved]]
+task = "DT-SECRETS-TASK-0504"
+commits = ["6fd9d1551af9db2566056d649bb3999ee490a2fb"]
+at = 2026-12-22T08:59:02Z
+seq = 3451
+
+[[approved]]
+task = "DT-ARKIV-TASK-0252"
+commits = ["b17f9296bcc872daf397951b03b50035aff6f0df"]
+at = 2026-12-22T08:59:02Z
+seq = 3452
+
+[[approved]]
+task = "DT-ARKIV-TASK-0253"
+commits = ["13182ae6c8126306f2d65fdad1f7fa480136a7cf"]
+at = 2026-12-22T08:59:02Z
+seq = 3453
+
+[[approved]]
+task = "DT-ARKIV-TASK-0254"
+commits = ["c9d6eb6153cfe89aabdcd78cb1447925dc7eaa7e"]
+at = 2026-12-22T08:59:03Z
+seq = 3454
+
+[[approved]]
+task = "DT-ARKIV-TASK-0255"
+commits = ["312a983c53be317315a828aa6b027233d290a412"]
+at = 2026-12-22T08:59:03Z
+seq = 3455
+
+[[approved]]
+task = "DT-ARKIV-TASK-0277"
+commits = ["3b38699cef37f30017885f93264be1b91ac9ea9a", "75e7f273ba775307826140ba54d4e099ad41ea8f"]
+at = 2026-12-22T08:59:03Z
+seq = 3456
+
+[[approved]]
+task = "DT-ARKIV-TASK-0278"
+commits = ["3d15cb11f90f6d98d53b363758cf5ad60e1d19a4", "639518634f0c53926af9c610e7970b7573f03fe9"]
+at = 2026-12-22T08:59:03Z
+seq = 3457
+
+[[approved]]
+task = "DT-ARKIV-TASK-0279"
+commits = ["8cc11fd3ccd263c23d6970489aacb725efb1ea8d"]
+at = 2026-12-22T08:59:03Z
+seq = 3458
+
+[[approved]]
+task = "DT-DESKTOP-TASK-0476"
+commits = ["cbdd0951df0053930afdeb251404d6e1803f5e55", "2391385cfa7aa7cd298c151238313f5e5106e508", "490d97ce156f4c9afd4d1f177ed9a7e262459909"]
+at = 2026-12-22T08:59:04Z
+seq = 3459
+
+[[approved]]
+task = "DT-DESKTOP-TASK-0294"
+commits = ["7f700f57ef325df73241a8ba807220b8b5727a2e"]
+at = 2026-12-22T08:59:04Z
+seq = 3460
+
+[[approved]]
+task = "DT-NET-TASK-0068"
+commits = ["7d5dafddd11c120a7466f1dbebc845524722d26e"]
+at = 2026-12-22T08:59:04Z
+seq = 3461
+
+[[approved]]
+task = "DT-INSTALL-TASK-0040"
+commits = ["669d7b3e15fbe8d9bc52888534fb69a2b621b171"]
+at = 2026-12-22T08:59:04Z
+seq = 3462
+
+[[approved]]
+task = "DT-OFFICE-TASK-0153"
+commits = ["d919005d1418cfe644785e0f16eaa8ac362ec91c"]
+at = 2026-12-22T09:09:03Z
+seq = 3464
+
+[[approved]]
+task = "DT-OFFICE-TASK-0163"
+commits = ["d919005d1418cfe644785e0f16eaa8ac362ec91c", "865bf3c86e907e89ab27a46f235454c0a031852c"]
+at = 2026-12-22T09:09:25Z
+seq = 3465
+
+[[approved]]
+task = "DT-OFFICE-TASK-0165"
+commits = ["d919005d1418cfe644785e0f16eaa8ac362ec91c", "390d7ab0def1b158b928da24bd24faef40138719"]
+at = 2026-12-22T09:09:26Z
+seq = 3466
+
+[[approved]]
+task = "DT-OFFICE-TASK-0166"
+commits = ["02bc61b14414f7e1091931985834bb324f7af493"]
+at = 2026-12-22T09:09:27Z
+seq = 3467
+
+[[approved]]
+task = "DT-OFFICE-TASK-0167"
+commits = ["17c97fc324e6896f7304f07e3619dd3b3a4eb6cb"]
+at = 2026-12-22T09:09:27Z
+seq = 3468
+
+[[approved]]
+task = "DT-OFFICE-TASK-0164"
+commits = ["334c191d5996510518068456a5b355f7a325f788"]
+at = 2026-12-22T09:09:29Z
+seq = 3469
+
+[[approved]]
+task = "DT-OFFICE-TASK-0155"
+commits = ["5779caf1420bd68deafd2acc3acb397b622df2f3", "c69dc8d2bfe8795713def646100137279ef6e786"]
+at = 2026-12-22T09:53:23Z
+seq = 3479
+
+[[approved]]
+task = "DT-OFFICE-TASK-0157"
+commits = ["5b676d000bd9fdda9c8fb378ed3b5bcdbc314752"]
+at = 2026-12-22T09:54:19Z
+seq = 3480
+
+[[approved]]
+task = "DT-OFFICE-TASK-0159"
+commits = ["5779caf1420bd68deafd2acc3acb397b622df2f3", "09b3685acb5acc921a3df2da02fdc59f74517e79"]
+at = 2026-12-22T09:54:20Z
+seq = 3481
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0849"
+commits = ["4f1b2034b7f3797e0e449eff12c5ce6d8ada49ce"]
+at = 2026-12-22T09:54:20Z
+seq = 3482
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0896"
+commits = ["da96bfe19ce9d7a25ef88088d17ec8d6a0c81323"]
+at = 2026-12-22T09:54:21Z
+seq = 3483
+
+[[approved]]
+task = "DT-SECRETS-TASK-0469"
+commits = ["b5d19c89897c6bfc8c24b6ae263056cf8820e3e7"]
+at = 2026-12-22T09:54:22Z
+seq = 3484
+
+[[approved]]
+task = "DT-ARKIV-TASK-0282"
+commits = ["665748bfc72173871323350b28b6093530809eff"]
+at = 2026-12-22T09:54:23Z
+seq = 3485
+
+[[approved]]
+task = "DT-NET-TASK-0068"
+commits = ["6a2b18dba032a29b0e31fb9192df6780d55124ef", "7d5dafddd11c120a7466f1dbebc845524722d26e"]
+at = 2026-12-22T09:54:24Z
+seq = 3486
+
+[[approved]]
+task = "DT-NET-TASK-0052"
+commits = ["434a0da6f24d1483988dbb47b02bcadb1f08553c"]
+at = 2026-12-22T09:54:25Z
+seq = 3487
+
+[[approved]]
+task = "DT-NET-TASK-0082"
+commits = ["b5ee0ba4b8824c574d3b66434d600f2fb58c86fc"]
+at = 2026-12-22T09:54:26Z
+seq = 3488
+
+[[approved]]
+task = "DT-INSTALL-TASK-0039"
+commits = ["f4d3f604ed904cce4efe9d25c505994177df520e"]
+at = 2026-12-22T09:54:27Z
+seq = 3489
+
+[[approved]]
+task = "DT-SECRETS-TASK-0470"
+commits = ["3da8b2083542677341f5f83b504b1f887b7a78f5"]
+at = 2026-12-22T11:31:32Z
+seq = 3491
+
+[[approved]]
+task = "DT-SECRETS-TASK-0471"
+commits = ["8c08378b44401d03f2e0d5630a59dc4e785b4d30"]
+at = 2026-12-22T11:31:32Z
+seq = 3492
+
+[[approved]]
+task = "DT-SECRETS-TASK-0512"
+commits = ["859931354444f1aead1b9d8adbe1d45cb61c98d6"]
+at = 2026-12-22T11:31:32Z
+seq = 3493
+
+[[approved]]
+task = "DT-ARKIV-TASK-0212"
+commits = ["854d7d7626a544215ce93743a14c37a03a2ac62c", "c185b3665424f6cd18a4c8d7ab48f199b227deae", "efceb11008b3d5ff32e6bd50033daa839cdd0f55"]
+at = 2026-12-22T11:31:32Z
+seq = 3494
+
+[[approved]]
+task = "DT-DESKTOP-TASK-0295"
+commits = ["d79ee64a02040d10ed668a30f72f560203d24d7b"]
+at = 2026-12-22T11:31:32Z
+seq = 3495
+
+[[approved]]
+task = "DT-DESKTOP-TASK-0296"
+commits = ["7113ce71110ce1b943d796cf800cbb01c02169d1", "14390a8ff2e2bbdc44a6c2d1c86a9da7799d94db"]
+at = 2026-12-22T11:31:32Z
+seq = 3496
+
+[[approved]]
+task = "DT-DESKTOP-TASK-0499"
+commits = ["b76220a12c66faee541e753ba3baf68b1a1b5e63"]
+at = 2026-12-22T11:31:32Z
+seq = 3497
+
+[[approved]]
+task = "DT-INSTALL-TASK-0020"
+commits = ["51fe604c2d788d5453406b19bb02e2dcdc383a0d"]
+at = 2026-12-22T11:31:33Z
+seq = 3498
+
+[[approved]]
+task = "DT-INSTALL-TASK-0018"
+commits = ["49ff9d18405a9dbf528a6c64e3bdbd7f940ef8bc"]
+at = 2026-12-22T11:31:33Z
+seq = 3499
+
+[[approved]]
+task = "DT-INSTALL-TASK-0032"
+commits = ["634a55f01ec4ff3e8f3cd379704dbcb94e4b4d69"]
+at = 2026-12-22T11:31:33Z
+seq = 3500
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0763"
+commits = ["22141c7b1c7b2889097ac263230d07c07d74af0e", "69b581236c70989f10a5b66cb75ec573b8dc0274", "05e66234b346e1958a5c27e8ce2b84e5b801c8b1", "3bc6ac0e911b00970d16c7a4f6d7c00842538e06", "4e3310188c8f43109711ecc88f27050b4d9a60b9", "d462ff8fa6a850350205b2ffd7e3d4d653441575", "05ed08f26880110f5e86a8596eec2e4d9bb3674b"]
+at = 2026-12-22T12:45:40Z
+seq = 3504
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0850"
+commits = ["aa30dfc8918cb78da958a3c19df59df25ddca61a"]
+at = 2026-12-22T12:45:41Z
+seq = 3505
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0851"
+commits = ["52759b2ed509470d54c71bc434563d264151d04f"]
+at = 2026-12-22T12:45:41Z
+seq = 3506
+
+[[approved]]
+task = "DT-SECRETS-TASK-0472"
+commits = ["3a1c0e674d824f0d972965037e95b734b48693cc"]
+at = 2026-12-22T12:45:42Z
+seq = 3507
+
+[[approved]]
+task = "DT-NET-TASK-0053"
+commits = ["633fff98640537caafa0a663cbff649c2ee5ee2a"]
+at = 2026-12-22T12:45:42Z
+seq = 3508
+
+[[approved]]
+task = "DT-NET-TASK-0054"
+commits = ["3ea60df85b301612cd53157493f50c58c82adb28"]
+at = 2026-12-22T12:45:43Z
+seq = 3509
+
+[[approved]]
+task = "DT-NET-TASK-0077"
+commits = ["787a3da135f569f1cb874388cdc83fa42b34233a", "5b8615263fb10310c649c31a1ced6dd0ce9a81e2", "25bfb514ccf5469c063be22704ecc398ac82445c"]
+at = 2026-12-22T12:45:43Z
+seq = 3510
+
+[[approved]]
+task = "DT-INSTALL-TASK-0034"
+commits = ["65ce502112e19b5a9e83f409417295209ec17c61", "8b4a2f0f7419a7921c9bdc21286babe53f0e8d89", "d860048d9084512e954ae704a3cf0a92dd7347f0"]
+at = 2026-12-22T12:45:43Z
+seq = 3511
+
+[[approved]]
+task = "DT-NET-TASK-0064"
+commits = ["9e0bf3fcc99a6917d4d34acba999d7ba2c70727e"]
+by = "dt-office"
+report = "01MAEWT8YWWT3ENH5PHXG4P2VF"
+at = 2026-12-22T12:49:56Z
+seq = 3512
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0852"
+commits = ["633ddbe262ec7a362798cb9977ba73677317db4a", "d6ce888949f89db394a46e179208345148e3a35d"]
+at = 2026-12-22T13:38:25Z
+seq = 3517
+
+[[approved]]
+task = "DT-DESKTOP-TASK-0490"
+commits = ["d07cd6d62b857f76f4f7158b9db6c588b2cace05"]
+at = 2026-12-22T13:38:45Z
+seq = 3518
+
+[[approved]]
+task = "DT-NET-TASK-0055"
+commits = ["93fa257883bbac530f5f175bb6d6caede5d31973", "df707a9e93a68da82a20e1660018aa5a8f87853b", "09bf769971be3c190ef886069858b8944c17f7da"]
+at = 2026-12-22T13:38:52Z
+seq = 3519
+
+[[approved]]
+task = "DT-INSTALL-TASK-0035"
+commits = ["324822f2fcc1f59a5d4021935cdb573cd85734c4", "732bd87b4071f22f7861b8780de4ca70d838d278", "1b5b0fe71f82a23542a263d5f5708cd2ec9a01e8"]
+at = 2026-12-22T13:39:00Z
+seq = 3520
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0859"
+commits = ["8efe29db792e621af5921e8285f46c6138a62042", "947e76ef8172432b123898e2b6d0aaf050ba7f1e", "97935c6020b12db8ffd5e52c9bd2461da4428677"]
+at = 2026-12-22T14:40:23Z
+seq = 3521
+
+[[approved]]
+task = "DT-SECRETS-TASK-0495"
+commits = ["f5f5b0922a091bc0c1d0b2eef0d851260e7760dc", "c4f0b5703f32a83f713922e1b5e7d6fd334b22c1", "59412fb29c8b7c6e6c474db597ed966a3a06654c", "1c69f9bf488daaa3918aa1970b2bb9daaf358351", "24c0bab4942fe7dae00afa70b68a92401321f07a"]
+at = 2026-12-22T14:40:25Z
+seq = 3522
+
+[[approved]]
+task = "DT-DESKTOP-TASK-0428"
+commits = ["0cefff25ef81b28ea3ed0be5d2efa9587341e4fd"]
+at = 2026-12-22T14:40:26Z
+seq = 3523
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0860"
+commits = ["336a56627a65773e36ac659ace038d1a4449b441", "2b180ba737639aafc819e353d17b53b690c25a17"]
+at = 2026-12-22T16:26:34Z
+seq = 3525
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0861"
+commits = ["9a22d816a755ca6fdd7fdd15cdb63df7a2d3eb48", "8543ed2fec87233b60b0bfcb3ea30327f7ef8552"]
+at = 2026-12-22T16:26:35Z
+seq = 3526
+
+[[approved]]
+task = "DT-SECRETS-TASK-0505"
+commits = ["b6190842e22cd3a23bf175ee3275e7c9b155513a"]
+at = 2026-12-22T16:26:36Z
+seq = 3527
+
+[[approved]]
+task = "DT-SECRETS-TASK-0506"
+commits = ["7870985406460e9cf09b33f42da269c638460f68"]
+at = 2026-12-22T16:26:37Z
+seq = 3528
+
+[[approved]]
+task = "DT-SHARED-TASK-0582"
+commits = ["49de00876b27f56c55cb3408a4d7625be591a828"]
+by = "dt-office"
+report = "01MAFA3332DEVQXTKG63X5G17M"
+at = 2026-12-22T16:41:57Z
+seq = 3529
+
+[[approved]]
+task = "DT-SECRETS-TASK-0484"
+commits = ["bfd94007fbf57602bca8376e9dedadcae5b61d3c"]
+by = "dt-office"
+report = "01MAFEGYVP79Q08QG94686ANMM"
+at = 2026-12-22T17:59:25Z
+seq = 3531
+
+[[approved]]
+task = "DT-SECRETS-TASK-0484"
+commits = ["c5eec0e1210ee84b42c2b1417feb13cdbd767e2e", "bfd94007fbf57602bca8376e9dedadcae5b61d3c"]
+by = "dt-office"
+report = "01MAFHG3YFX2NCJKBPRJT2S1W9"
+at = 2026-12-22T18:51:24Z
+seq = 3533
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0821"
+commits = ["ca77a0f5aa85948532763c3cc4aee9cffcd4d24d", "3bc4021b739914b81e17318538a274d7a117960d"]
+by = "dt-office"
+report = "01MAFHNBGGTAEGN9TNTRN19TPX"
+at = 2026-12-22T18:54:15Z
+seq = 3535
+
+[[approved]]
+task = "DT-NET-TASK-0080"
+commits = ["0801c3075bb8862045159ae112d3dbfa8c9ba20a"]
+by = "dt-office"
+report = "01MAFHPBG1M28CQGNKGS2B0V95"
+at = 2026-12-22T18:54:48Z
+seq = 3536
+
+[[approved]]
+task = "DT-INSTALL-TASK-0036"
+commits = ["9d1a0ca6942ef7825e2549e0dd105572e1aa28ce"]
+by = "dt-office"
+report = "01MAFHPKVTJW55G5C7RPM480WJ"
+at = 2026-12-22T18:54:57Z
+seq = 3537
+
+[[approved]]
+task = "DT-SECRETS-TASK-0511"
+commits = ["94b16f6078eb0ad324ed623bff75398fa3a12bf5", "cea379323d1082358d8735c82d44055bb1a459ad", "e5dead04b44197c1a059954898ca87ba1c9b543e"]
+by = "dt-office"
+report = "01MAFKK3QZ674SJE1DPVJ7X7RA"
+at = 2026-12-22T19:27:59Z
+seq = 3540
+
+[[approved]]
+task = "DT-SECRETS-TASK-0446"
+commits = ["d43af15dd1d796ba3e58696a9d86c7d0d7ad1b79"]
+at = 2026-12-22T20:47:21Z
+seq = 3542
+
+[[approved]]
+task = "DT-SECRETS-TASK-0508"
+commits = ["121ca0ac89d18f91866a7a94123d17d7d98940c1", "b545f903f8705d10e62429f42cd8564845767313"]
+at = 2026-12-22T20:47:21Z
+seq = 3543
+
+[[approved]]
+task = "DT-SECRETS-TASK-0509"
+commits = ["771fbcc6fd72f5f84e9c0fdf15c2fdfa00c96e13"]
+at = 2026-12-22T20:47:22Z
+seq = 3544
+
+[[approved]]
+task = "DT-DESKTOP-TASK-0491"
+commits = ["c3ffcfe8b1668f9c5ccba96c5e35bed3c4516a76"]
+at = 2026-12-22T20:47:23Z
+seq = 3545
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0865"
+commits = ["e582f46cc205324d5905562cb19b8085ec861753"]
+at = 2026-12-22T22:17:01Z
+seq = 3549
+
+[[approved]]
+task = "DT-CONFIG-TASK-0065"
+commits = ["d48ec7cd683316d94aa261896bbc6f3d0ad24abf"]
+by = "dt-office"
+report = "01MAFXJC4PDE9H7PFBESHNN57J"
+at = 2026-12-22T22:22:20Z
+seq = 3550
+
+[[approved]]
+task = "DT-CONFIG-TASK-0066"
+commits = ["d9d72206e3e7ffc7120a872cd61a5d014c108c04"]
+by = "dt-office"
+report = "01MAFXY2VAPPCBXTX2E71QR918"
+at = 2026-12-22T22:28:44Z
+seq = 3551
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0847"
+commits = ["a6b1fb5f8d4bc0ab91f37eca1f422f3d5835665a", "18c057ca905b69839b7b2b7dc299ae4269dc07b9", "4d099002690f707f1057c9e5eb5d5064aebb6a60", "5cde7977543250197554750f86e963033c7e23d3", "6fd1bea22fd30d7cfd7073759dd1598c7a9c06f0", "0ae8e02fdd5244a774d6b35c7bb9882d818cfad9"]
+at = 2026-12-23T00:01:21Z
+seq = 3553
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0822"
+commits = ["c10062f81c1f4cc6a82bf84b0b3a4394dcb248b1", "b4486e2c683d6d6fed5caac5188781621dbebeda", "c8424f869ac222d4df16f4240095896e92eb9948"]
+at = 2026-12-23T00:01:22Z
+seq = 3554
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0895"
+commits = ["a4de766d07856b63d4ea260af853848acf0234e6", "9e5fa6de39f99e6b4298ca56ba3eb4a7d1c1655a", "6e3684966e06f4965fade9d87714e97f4a4622c0", "bc09e176058476cc4c9b4071e37864a3589b07fa"]
+at = 2026-12-23T00:01:25Z
+seq = 3555
+
+[[approved]]
+task = "DT-SECRETS-TASK-0491"
+commits = ["3f26491e2c4dcbf60fedc625842a9dacec4e6e28"]
+at = 2026-12-23T00:01:27Z
+seq = 3556
+
+[[approved]]
+task = "DT-SECRETS-TASK-0496"
+commits = ["d8ddc624af8de1f1863852f15c1da972d31f40fd", "b2e19caaa0bd9242ebe9b7694cdbb3124be222b7", "fa9cb6a2b6ad0f9bcc155181ea68d4de37bddf03", "1a873951ac07c6fd7950ea028e5bc8d6a64c5476", "918f6cd04902a849b53444cc2eb862a1a03795c8", "79dc54e229f115246a90a48a88d593c62e6909ec"]
+at = 2026-12-23T00:01:30Z
+seq = 3557
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0821"
+commits = ["ca77a0f5aa85948532763c3cc4aee9cffcd4d24d", "3bc4021b739914b81e17318538a274d7a117960d"]
+at = 2026-12-23T01:24:54Z
+seq = 3561
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0824"
+commits = ["d48593bd6114191e79099f2e9a2351c42f1eded5", "06a8579c0630a0d18809061c8d5e60f00b011279"]
+at = 2026-12-23T01:24:55Z
+seq = 3562
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0825"
+commits = ["e1a946d2042c29a30f748c14357b0affb3e23cf4", "4b5d551825be86f26881ea3a75567f71d87d0280"]
+at = 2026-12-23T01:24:57Z
+seq = 3563
+
+[[approved]]
+task = "DT-SECRETS-TASK-0447"
+commits = ["983a55228054c6b59f621c57de6470882c9bbee4"]
+at = 2026-12-23T01:25:19Z
+seq = 3564
+
+[[approved]]
+task = "DT-SECRETS-TASK-0510"
+commits = ["d68ef423f3013ab42412fac70279c64a4301dbf2", "83e01f738d8f4c0bbc9dd3c55e41f3b47c3bcbf2", "40bdcfcaefcbde9edc211b48799fc0246159b416", "d2a0b4da790539306ba72db5ab3b5bd8f777e607"]
+at = 2026-12-23T02:52:58Z
+seq = 3566
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0823"
+commits = ["fe23988152a07ebb2015ba552bc65179c4b345c8", "bd037ff07777921d18994c92c17b27245ae8d354", "c03f68b5a8d275511edc4d65ee9c85860c23227a"]
+at = 2026-12-23T02:53:16Z
+seq = 3567
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0892"
+commits = ["dcbccb9f4aafcc59d3502351ed88cd19df7e28d8", "df484fce5eb62b07d84c7d654a92396788ad7f73", "ee475e8b0b7d6e03bd0891f18eaf9c55a9aae3b6"]
+by = "dt-office"
+report = "01MAGDPEYG5BGQ2ZBBSRTB6SWD"
+at = 2026-12-23T03:04:12Z
+seq = 3568
+
+[[approved]]
+task = "DT-SECRETS-TASK-0494"
+commits = ["c2699b1a39b2003560670176cace3e3f0e6bbac6", "eb6aa4fc674df37d805c21e0b4849dc549a951e6", "3fc39def68cbfc192ff077385e8767c111c3184e", "d668a5c8a35f55d1138cb4419661d517b35b05fe"]
+at = 2026-12-23T03:32:23Z
+seq = 3577
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0887"
+commits = ["82701ff14638381ea0bcf99583fc2cd2b5825dd4", "2a01893c3e621a3e1faeacfdc1b75b2a6a9caeb5"]
+by = "dt-office"
+report = "01MAGYM5B2XXFF6KR4T1BBBRJS"
+at = 2026-12-23T08:00:02Z
+seq = 3588
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0844"
+commits = ["7f899d2e782b5ecd4b8221773267272bace52db6", "fb61c6be319d12b27eedde843722588305aa90c4", "72b8b78c5df49e0383fb8b5ad02d4ecd4970450b"]
+at = 2026-12-23T10:34:22Z
+seq = 3592
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0764"
+commits = ["e7e28f9f8ac1b7316b81ffca8ef3c0bbc6622909", "e6901e42f1fe543126b8a31e5b5b75ae72795bbe", "b8b11f0d544ad18f2023f3bc6c8614dcf101efbf", "6e7d28e3940945217d4f3e9da382d9038b62c7ae", "ae1820f45bd1c267af4b2540ac5599ba6283cfb9", "8bd46193b4a2e9c6faceeaea704c774a5cd014cd", "47d795dcf658dbda10811c7786393840f88637af"]
+at = 2026-12-23T10:34:24Z
+seq = 3593
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0765"
+commits = ["b8b11f0d544ad18f2023f3bc6c8614dcf101efbf", "ae1820f45bd1c267af4b2540ac5599ba6283cfb9", "f44d9a93a8f36f63dd8478dcd4865a1813fb368f"]
+at = 2026-12-23T10:34:24Z
+seq = 3594
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0879"
+commits = ["37c4be5548cb1b723b04e606c7688e1b34c975ea", "2739a59203885d4cdd6f19360553b716cc91ad9d", "818a09c7205c4d882ea24c2b8acf640a2873d08f"]
+at = 2026-12-23T10:34:25Z
+seq = 3595
+
+[[approved]]
+task = "DT-SECRETS-TASK-0492"
+commits = ["5f52e48328829084accd96a654eff5ad46f512fc", "049dc73aec65ab1ff41ce64b94f69d25624b29e5"]
+at = 2026-12-23T10:48:48Z
+seq = 3597
+
+[[approved]]
+task = "DT-SECRETS-TASK-0497"
+commits = ["584e6537c08f922639c7f77c35cb4ff107293cc4", "8292571ab9784f646d931f54606b8094d2fe4d15"]
+at = 2026-12-23T10:48:49Z
+seq = 3598
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0768"
+commits = ["5c162c2f4ab2eff065db742944a5611476bfd111", "df6990502047cca642cca0506e04a29301e99271", "1e70345aaf0ceacf7c4ba764b2d01a4af2f102f7", "c9aaefd2f74b335c5947a727f6b3c0b3aa032bf0"]
+by = "dt-office"
+report = "01MAHGNCB6R4H7WQM0Q64819TM"
+at = 2026-12-23T13:15:16Z
+seq = 3604
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0766"
+commits = ["5449e0cbb4b97f5ff7f18a84b37641358ecce031", "833676507d23c55e07e601c293fd1650a83d1c30"]
+by = "dt-office"
+report = "01MAHJGFQ093P0SCTJ44J1XY5D"
+at = 2026-12-23T13:47:33Z
+seq = 3606
+
+[[approved]]
+task = "DT-SECRETS-TASK-0497"
+commits = ["31d79ae055bdc55e3b894e77cae9a151f615811f", "e78beb2c822fb9cf58499be2c204b6d63d25b5ce", "584e6537c08f922639c7f77c35cb4ff107293cc4", "8292571ab9784f646d931f54606b8094d2fe4d15"]
+at = 2026-12-23T16:17:19Z
+seq = 3609
+
+[[approved]]
+task = "DT-SECRETS-TASK-0492"
+commits = ["e78beb2c822fb9cf58499be2c204b6d63d25b5ce", "fdca4dac4a9abc1a89c3745ca6b313978de4e47a", "5f52e48328829084accd96a654eff5ad46f512fc", "049dc73aec65ab1ff41ce64b94f69d25624b29e5"]
+at = 2026-12-23T16:21:37Z
+seq = 3611
+
+[[approved]]
+task = "DT-DESKTOP-TASK-0493"
+commits = ["2daf65b1f07891e6f75bf90f7f34cc686ab778fe"]
+by = "dt-office"
+report = "01MAHY6HXV1EF8QEQFT75PDD6H"
+at = 2026-12-23T17:11:51Z
+seq = 3612
+
+[[approved]]
+task = "DT-DESKTOP-TASK-0500"
+commits = ["329b955c3c87f00e1b7345a8318fa10c7b3ea251"]
+by = "dt-office"
+report = "01MAHY6K4CGHYREHKJH6Q8TPZK"
+at = 2026-12-23T17:11:52Z
+seq = 3613
+
+[[approved]]
+task = "DT-DESKTOP-TASK-0432"
+commits = ["0cd76cf48c1100a993a7ea29f9b285ad606ca18c", "fc9f9a5534bf0d72da9a0a66d6817c31c25e2012", "4cfa2a6eb0c1c0ed543d86dbadeaf7989d7c5c83"]
+at = 2026-12-23T17:44:09Z
+seq = 3621
+
+[[approved]]
+task = "DT-DESKTOP-TASK-0433"
+commits = ["18de7f70899e84795593b8935527ebc2a50425c1", "a7ff81ba95e0834b75e76452312a67de927cbd09", "e15f49bf2f66ccf69f731735003e67a22a43ea9d", "6f258aa2a5296f0614e5fd7102c968f1540a2a37"]
+at = 2026-12-23T17:44:10Z
+seq = 3622
+
+[[approved]]
+task = "DT-DESKTOP-TASK-0492"
+commits = ["57125145067c1b3d7a0f6077f89574ea06a7c1b7", "6633b6e9fa24c92b3c0f2cd93718214aeea80c1e", "2a56c64cef9e4e4cb7e7de5f84e66c08a46b9148", "9f95dc94196bdbdbc19f1179e6e738fcdd90e1e8", "f26062be07b629afce149cf027ddf6775aab2c19", "2ce20c2e9cb396b6956c28cd1e1c9af4ba42d971", "8dd171274487384558ca9ec184cf29a767e3d36e"]
+at = 2026-12-23T17:44:10Z
+seq = 3623
+
+[[approved]]
+task = "DT-DESKTOP-TASK-0494"
+commits = ["5373ab590ee01491446f440e0098112b70027dcd", "42247f7e6a399b91e7b69c5828eea9d967f0720a", "36ccfcf76622f7e7e9fb284b936dce9b8914e857", "092e3550105ca5a51bfcc5c67a0aea31777244c1", "5bd939a12f3a0e9b6ad2f8027fc48cd187b3c7fb"]
+at = 2026-12-23T17:44:11Z
+seq = 3624
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0870"
+commits = ["bef23f247eec4c89def6cce240c4b22f1b8fcea4", "ad4af9173a5f0fd1823d94de0b8eb94a18581473", "6889c79b2fe22065c1141da09c8d8b76138feb10", "b14c6c7148c59c07273e6be646d33710bfc75e79", "7dc888f807e3bf8bf366d99be1bc0836ff568f90", "bda40508fef46dc2cdb2e1b3b8a32039012bbcde", "1eaf7905a24229d3ddd034215b9b23602c8bd94e", "f0a195f40b8b89f3013776f35da3124f5c2fb2fc", "11cd85aaa4cedbaa569aa4f922ac3bde90fa16e1"]
+at = 2026-12-24T02:07:00Z
+seq = 3642
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0884"
+commits = ["fb216e6f53f2ecd6edb827caea3d02f5934f3c60", "479500e2e809a14d33cce5dd115bb8c1f81a98a0", "377ef5ff372a38b1f9804a98d21f91f4163a051f", "79b1b725a557a5e4ecb87d3d80f9b27cca443e15"]
+at = 2026-12-24T02:07:02Z
+seq = 3643
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0897"
+commits = ["c6e8ba557cb36eaa8c0d095cf412912a6111889d", "3e7a9ee70551e71d857940098aa56a8039d48f7e", "65acedc054169e6339ea0f4ec5b95a70500dd55c", "ccce6bb1747f6e15c70f7afe70a72b6589e8f045", "f4fe33870a324fb73db1d51d3bbe6a10db8d060d", "1cfa4fb3a6f9632b4677e400ab6194d664c14505", "d346c4265ef2cee6a1249084de432fa976f3aad8", "5d787d7efe4ed23e5c1f02d9253106dbe861ebc2", "4af83fac3b275185c5df892c700769744e4b6efd", "65b4d78a4a5cb93e9ee056319ed01e35170b78a0", "5a06d507147b5ac069e0ffb46a6a84f2d1ada51f", "3f1d3d7e76c6a5fb7b1cf183613a79a4af725136"]
+at = 2026-12-24T02:07:03Z
+seq = 3644
+
+[[approved]]
+task = "DT-ARKIV-TASK-0291"
+commits = ["301f0eb234539a460e4715e1aadaa846cb922143", "19d0fba64576ec52f7d166129b43730fbc8a1710", "2b2abad97cc9d5fa55970d3a5fbf15502f5ad92b", "9a6b5ee4b2402ebb1101a8d06845b1f79cec954d", "6b65667e04bc2e57a7d015c5e6b3c4a878336899", "2d7b2778822c6d123eeac5806cba931f1cc4afcc", "5f430619dfceb8749192192175aa3e1967123d76"]
+at = 2026-12-24T02:07:06Z
+seq = 3645
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0870"
+commits = ["55f4a17e33d63ffe6065870a7c038b6c9a9cb7fe", "264746cfae304626bb791342c7fb71657f649a57", "bef23f247eec4c89def6cce240c4b22f1b8fcea4", "ad4af9173a5f0fd1823d94de0b8eb94a18581473", "6889c79b2fe22065c1141da09c8d8b76138feb10", "b14c6c7148c59c07273e6be646d33710bfc75e79", "7dc888f807e3bf8bf366d99be1bc0836ff568f90", "bda40508fef46dc2cdb2e1b3b8a32039012bbcde", "1eaf7905a24229d3ddd034215b9b23602c8bd94e", "f0a195f40b8b89f3013776f35da3124f5c2fb2fc", "11cd85aaa4cedbaa569aa4f922ac3bde90fa16e1"]
+at = 2026-12-24T02:44:08Z
+seq = 3646
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0897"
+commits = ["0ae1a5b0ddbf53cd11b412f4136c8de5a406bc94", "c6e8ba557cb36eaa8c0d095cf412912a6111889d", "3e7a9ee70551e71d857940098aa56a8039d48f7e", "65acedc054169e6339ea0f4ec5b95a70500dd55c", "ccce6bb1747f6e15c70f7afe70a72b6589e8f045", "f4fe33870a324fb73db1d51d3bbe6a10db8d060d", "1cfa4fb3a6f9632b4677e400ab6194d664c14505", "d346c4265ef2cee6a1249084de432fa976f3aad8", "5d787d7efe4ed23e5c1f02d9253106dbe861ebc2", "4af83fac3b275185c5df892c700769744e4b6efd", "65b4d78a4a5cb93e9ee056319ed01e35170b78a0", "5a06d507147b5ac069e0ffb46a6a84f2d1ada51f", "3f1d3d7e76c6a5fb7b1cf183613a79a4af725136"]
+at = 2026-12-24T02:44:09Z
+seq = 3647
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0932"
+commits = ["711db755532fd911e8f7812af9958e1bc297b843", "9281ea8d08480bf4b630543c60a9a500989cbbd1", "297d2601e55e92b41bb9e70b31e29b9425dbc4f7"]
+at = 2026-12-24T02:44:11Z
+seq = 3648
+
+[[approved]]
+task = "DT-NET-TASK-0092"
+commits = ["733555beb22d8f0ae09109f8abeea454d8c095b4", "11c24bef4e31f3cf29b5453b3b7e23330b631eff", "eb915994c4b9922ed2dd51d9dfc5dc5a63e45b85", "095d096511e291dbe14375f1531c1b11bf7b1891", "87ff2b94e9de9048b5bf5b3389d93d38fb5baf1f", "0b438359474affad87e1bd21eb19bc31e750e8ad", "2dc126fe40cd0338cffcd854d15cffe98042011c", "d3a6872010031c6720f27119db42c9cd78bf1c2b", "49dcdd12269c929560970b6ab962b9433cd04b25", "cc8c4d9d4de5ee98573b1b8abd7f4b3749d31be1", "31386a7f30f0b1647c758695276d796ff7b5ed14", "e2730639cde91a882153763e525e6f50cf9e9ba8"]
+at = 2026-12-24T02:44:30Z
+seq = 3649
+
+[[approved]]
+task = "DT-NET-TASK-0097"
+commits = ["7163079b9ef7f4c8a0ea7928057314238a01daaa", "61e13da832e4c66cd6a09de9d17460f4ff1d65ed", "8705d2396dad549fe2b353c446406075d1c545c1"]
+at = 2026-12-24T02:57:03Z
+seq = 3650
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0870"
+commits = ["e0db0a535abd345b95682946b9fe072e5cf285f9", "55f4a17e33d63ffe6065870a7c038b6c9a9cb7fe", "264746cfae304626bb791342c7fb71657f649a57", "bef23f247eec4c89def6cce240c4b22f1b8fcea4", "ad4af9173a5f0fd1823d94de0b8eb94a18581473", "6889c79b2fe22065c1141da09c8d8b76138feb10", "b14c6c7148c59c07273e6be646d33710bfc75e79", "7dc888f807e3bf8bf366d99be1bc0836ff568f90", "bda40508fef46dc2cdb2e1b3b8a32039012bbcde", "1eaf7905a24229d3ddd034215b9b23602c8bd94e", "f0a195f40b8b89f3013776f35da3124f5c2fb2fc", "11cd85aaa4cedbaa569aa4f922ac3bde90fa16e1"]
+at = 2026-12-24T03:01:41Z
+seq = 3654
+
+[[approved]]
+task = "DT-NET-TASK-0098"
+commits = ["e9beb559ed447b1a97a39419244070e8911eb20f"]
+at = 2026-12-24T03:01:44Z
+seq = 3655
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0843"
+commits = ["1133a30e6fda7f7eca2edc590884d5e6ba8207d8"]
+by = "dt-office"
+report = "01MAK3HGW5ETW253NV0KP7D3S7"
+at = 2026-12-24T04:04:27Z
+seq = 3659
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0932"
+commits = ["c4b8bc40509d22160803bbc630977d549cddff2e", "b6940c9368f06a0c568264e366abdb52f7a77ee6", "711db755532fd911e8f7812af9958e1bc297b843", "9281ea8d08480bf4b630543c60a9a500989cbbd1", "297d2601e55e92b41bb9e70b31e29b9425dbc4f7"]
+at = 2026-12-24T05:13:16Z
+seq = 3668
+
+[[approved]]
+task = "DT-OFFICE-TASK-0176"
+commits = ["487169129d009f6a4a246cc430a087deb76ca7bf", "af469345d8c10a7e51cea3df1c5cea290b0b23dc", "6accbf8a5dd6ee6b4196e3fbd0a3740fe69bbd0a", "36fc9ac55b1f0c8c33a4f7f7fdaac39952e8cac4", "4f26ad0f523556da888920a47eb71db129fe0434", "e9696200deb95ac3dff66a5d59dbeaf60e523723", "6dad73526c54a8bf1c6c376d2577a2a974f53085", "11345a52c1df7a2bd772224c0cd3f1fb2893ed5e", "6929d25b822e6d0f39bdfb9d4942881dbb0635ec", "5663622f06ad57b8867b3ef9e826bf63bd3fe2a0", "6136daabf3be263812c0a320056191f702f5a839", "1c1688a9f686f4ec528af1f1d2366882502956bf", "39a6422ae76d6710f0f3792bc9d9295ba23678e4", "a3ea4f34327fc271ab6e7d24f97c09375fcf538e", "19b9c2acf1c9961178b32f7696f8b9244d927e88", "79e5638c0b78bf6c6a2e207e95212f9674ad82b0", "e539bf179d66733cdb68459cda742ae095704cbc", "33b50a8614a737f3734fe5ddc5bedd544eec3528", "a25b90f8aefe244149d60852a34f46d1faf8c770", "caf5609b04cd04e50f8bb4923f7e2dfe42ec45a5", "0b017a111ed4a594b9677cc591069a655f3e2939", "d967f29e4a71ff5941b97cca2f89afedeb8fd595", "17a91ac66f45b8e46c85992a21051b7a88990e59", "39d083f1b955c4b0b602be10b15db639ffa2871c", "0c875f693cf13ecfdc222bcd0e34d7fa0d626830", "9dc794f897da38157b83bfcad5d8d45866da5228", "63957a1f9f4ba58565e7b62b0eaa63ddb8e03d01", "88e21f9de6a0a579d7d2b12839a0d564b39ae2c3", "fd0406409dfaaa4ed0bfd4b09ae9733213b235e0"]
+at = 2026-12-24T05:43:15Z
+seq = 3673
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0767"
+commits = ["01adb50d2816b3bdf85dd4df71c644287b2a5b12", "821294a0ffca2e2385b1b0f33187df1931bf9697", "79bf05b2a614047045bf4409ccdef9fbe987ab5d", "f07414b5fdc684f29c2c0162024ca6bdba623a0a"]
+at = 2026-12-24T05:43:16Z
+seq = 3674
+
+[[approved]]
+task = "DT-NET-TASK-0115"
+commits = ["6889ceb057dc5c534cd0154d83c7c80bb4587358"]
+at = 2026-12-24T05:43:17Z
+seq = 3675
+
+[[approved]]
+task = "DT-OFFICE-TASK-0176"
+commits = ["d3e7167091889173d778e8d34591037300d11d7a", "487169129d009f6a4a246cc430a087deb76ca7bf", "af469345d8c10a7e51cea3df1c5cea290b0b23dc", "6accbf8a5dd6ee6b4196e3fbd0a3740fe69bbd0a", "36fc9ac55b1f0c8c33a4f7f7fdaac39952e8cac4", "4f26ad0f523556da888920a47eb71db129fe0434", "e9696200deb95ac3dff66a5d59dbeaf60e523723", "6dad73526c54a8bf1c6c376d2577a2a974f53085", "11345a52c1df7a2bd772224c0cd3f1fb2893ed5e", "6929d25b822e6d0f39bdfb9d4942881dbb0635ec", "5663622f06ad57b8867b3ef9e826bf63bd3fe2a0", "6136daabf3be263812c0a320056191f702f5a839", "1c1688a9f686f4ec528af1f1d2366882502956bf", "39a6422ae76d6710f0f3792bc9d9295ba23678e4", "a3ea4f34327fc271ab6e7d24f97c09375fcf538e", "19b9c2acf1c9961178b32f7696f8b9244d927e88", "79e5638c0b78bf6c6a2e207e95212f9674ad82b0", "e539bf179d66733cdb68459cda742ae095704cbc", "33b50a8614a737f3734fe5ddc5bedd544eec3528", "a25b90f8aefe244149d60852a34f46d1faf8c770", "caf5609b04cd04e50f8bb4923f7e2dfe42ec45a5", "0b017a111ed4a594b9677cc591069a655f3e2939", "d967f29e4a71ff5941b97cca2f89afedeb8fd595", "17a91ac66f45b8e46c85992a21051b7a88990e59", "39d083f1b955c4b0b602be10b15db639ffa2871c", "0c875f693cf13ecfdc222bcd0e34d7fa0d626830", "9dc794f897da38157b83bfcad5d8d45866da5228", "63957a1f9f4ba58565e7b62b0eaa63ddb8e03d01", "88e21f9de6a0a579d7d2b12839a0d564b39ae2c3", "fd0406409dfaaa4ed0bfd4b09ae9733213b235e0"]
+at = 2026-12-24T05:48:04Z
+seq = 3683
+
+[[approved]]
+task = "DT-OFFICE-TASK-0171"
+commits = ["0829f2332940d80fc291a033670121b50638d2b0", "693929b33f604fff4d9ed6fc4636382bce07649c"]
+at = 2026-12-24T05:55:05Z
+seq = 3684
+
+[[approved]]
+task = "DT-OFFICE-TASK-0172"
+commits = ["d213eed3c96738c512536860fe49d71902d88eab"]
+at = 2026-12-24T05:55:07Z
+seq = 3685
+
+[[approved]]
+task = "DT-OFFICE-TASK-0175"
+commits = ["d4666297c75cb5794205d87ef0137ef321513580"]
+at = 2026-12-24T05:55:08Z
+seq = 3686
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0761"
+commits = ["a8fdfbfdd213f12ea693514e0287485ced91915a", "83603b4e98e839158821f70092da233f20c2c927", "8703887614a7cd5fe2e1fa1feeccb017307a17b8"]
+at = 2026-12-24T05:55:11Z
+seq = 3687
+
+[[approved]]
+task = "DT-OFFICE-TASK-0174"
+commits = ["4c59f87fb5a5b2fd0865e519cfcc4ee60e0df71e"]
+at = 2026-12-24T05:55:15Z
+seq = 3688
+
+[[approved]]
+task = "DT-OFFICE-TASK-0176"
+commits = ["486c2c7053686e51d7e06ffe6c7cb219bb50743e", "3efe2fff2f34b6b96abc1317d6f7c4f5c91e0ed6", "d3e7167091889173d778e8d34591037300d11d7a", "487169129d009f6a4a246cc430a087deb76ca7bf", "af469345d8c10a7e51cea3df1c5cea290b0b23dc", "6accbf8a5dd6ee6b4196e3fbd0a3740fe69bbd0a", "36fc9ac55b1f0c8c33a4f7f7fdaac39952e8cac4", "4f26ad0f523556da888920a47eb71db129fe0434", "e9696200deb95ac3dff66a5d59dbeaf60e523723", "6dad73526c54a8bf1c6c376d2577a2a974f53085", "11345a52c1df7a2bd772224c0cd3f1fb2893ed5e", "6929d25b822e6d0f39bdfb9d4942881dbb0635ec", "5663622f06ad57b8867b3ef9e826bf63bd3fe2a0", "6136daabf3be263812c0a320056191f702f5a839", "1c1688a9f686f4ec528af1f1d2366882502956bf", "39a6422ae76d6710f0f3792bc9d9295ba23678e4", "a3ea4f34327fc271ab6e7d24f97c09375fcf538e", "19b9c2acf1c9961178b32f7696f8b9244d927e88", "79e5638c0b78bf6c6a2e207e95212f9674ad82b0", "e539bf179d66733cdb68459cda742ae095704cbc", "33b50a8614a737f3734fe5ddc5bedd544eec3528", "a25b90f8aefe244149d60852a34f46d1faf8c770", "caf5609b04cd04e50f8bb4923f7e2dfe42ec45a5", "0b017a111ed4a594b9677cc591069a655f3e2939", "d967f29e4a71ff5941b97cca2f89afedeb8fd595", "17a91ac66f45b8e46c85992a21051b7a88990e59", "39d083f1b955c4b0b602be10b15db639ffa2871c", "0c875f693cf13ecfdc222bcd0e34d7fa0d626830", "9dc794f897da38157b83bfcad5d8d45866da5228", "63957a1f9f4ba58565e7b62b0eaa63ddb8e03d01", "88e21f9de6a0a579d7d2b12839a0d564b39ae2c3", "fd0406409dfaaa4ed0bfd4b09ae9733213b235e0"]
+at = 2026-12-24T06:00:54Z
+seq = 3690
+
+[[approved]]
+task = "DT-NET-TASK-0114"
+commits = ["2754de8bd2f6d2b470c11183ccb3928051d37fb3", "f47faa855fa982c026838a923b4af49b7004f0d6"]
+at = 2026-12-24T06:00:55Z
+seq = 3691
+
+[[approved]]
+task = "DT-OFFICE-TASK-0176"
+commits = ["dc0de349ed2317190e52eb4178b16e21dd4e8e9b", "87d8eca7c63b05cd188a14099ab81f5bca33cc5a", "486c2c7053686e51d7e06ffe6c7cb219bb50743e", "3efe2fff2f34b6b96abc1317d6f7c4f5c91e0ed6", "d3e7167091889173d778e8d34591037300d11d7a", "487169129d009f6a4a246cc430a087deb76ca7bf", "af469345d8c10a7e51cea3df1c5cea290b0b23dc", "6accbf8a5dd6ee6b4196e3fbd0a3740fe69bbd0a", "36fc9ac55b1f0c8c33a4f7f7fdaac39952e8cac4", "4f26ad0f523556da888920a47eb71db129fe0434", "e9696200deb95ac3dff66a5d59dbeaf60e523723", "6dad73526c54a8bf1c6c376d2577a2a974f53085", "11345a52c1df7a2bd772224c0cd3f1fb2893ed5e", "6929d25b822e6d0f39bdfb9d4942881dbb0635ec", "5663622f06ad57b8867b3ef9e826bf63bd3fe2a0", "6136daabf3be263812c0a320056191f702f5a839", "1c1688a9f686f4ec528af1f1d2366882502956bf", "39a6422ae76d6710f0f3792bc9d9295ba23678e4", "a3ea4f34327fc271ab6e7d24f97c09375fcf538e", "19b9c2acf1c9961178b32f7696f8b9244d927e88", "79e5638c0b78bf6c6a2e207e95212f9674ad82b0", "e539bf179d66733cdb68459cda742ae095704cbc", "33b50a8614a737f3734fe5ddc5bedd544eec3528", "a25b90f8aefe244149d60852a34f46d1faf8c770", "caf5609b04cd04e50f8bb4923f7e2dfe42ec45a5", "0b017a111ed4a594b9677cc591069a655f3e2939", "d967f29e4a71ff5941b97cca2f89afedeb8fd595", "17a91ac66f45b8e46c85992a21051b7a88990e59", "39d083f1b955c4b0b602be10b15db639ffa2871c", "0c875f693cf13ecfdc222bcd0e34d7fa0d626830", "9dc794f897da38157b83bfcad5d8d45866da5228", "63957a1f9f4ba58565e7b62b0eaa63ddb8e03d01", "88e21f9de6a0a579d7d2b12839a0d564b39ae2c3", "fd0406409dfaaa4ed0bfd4b09ae9733213b235e0"]
+at = 2026-12-24T06:09:00Z
+seq = 3695
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0935"
+commits = ["55a29c6c3875f54ca9ae86a035fc88e83f61fb95", "9ec30c274ba98e2cb3cddccd9c4dd21937e1ce8b", "fc7762913495a1e0208ddf3ec278a04d78009add"]
+at = 2026-12-24T06:09:04Z
+seq = 3696
+
+[[approved]]
+task = "DT-CONFIG-TASK-0070"
+commits = ["d20634c25b08ebfadf3042621a55fbb04eaaa0a9", "bdd0e8ae09163ae4fe378c58d1baacc02e00e6e3", "3994be141c48055aa83b2fcdce89cda3726707aa"]
+at = 2026-12-24T10:14:17Z
+seq = 3708
+
+[[approved]]
+task = "DT-CONFIG-TASK-0072"
+commits = ["06f04524e374b9e6fe3763a4978a0b99b8d6991b", "bdd0e8ae09163ae4fe378c58d1baacc02e00e6e3", "8ffa80931a43aaeaf8fea9669e5c797adfdd28e6"]
+at = 2026-12-24T10:14:21Z
+seq = 3709
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0883"
+commits = ["9ec6c2a6ee09b9f8fd2fcbed8f470ed0e40ed7e4"]
+by = "dt-office"
+report = "01MAKVRH1BKTA3595MJGT226P2"
+at = 2026-12-24T11:07:43Z
+seq = 3715
+
+[[approved]]
+task = "SKILLS-TASK-0331"
+commits = ["ec0e21de613d761fcd87d2c35c3050cc4f2ad0db", "fc797c3a7642508e3dc563081f9fb71c4ac60ca6", "6b09932acb91518e3eb3686cf68072f21e3ee205"]
+by = "dt-office"
+report = "01MAKYNV9PNK90NKSSQ1TWKXHJ"
+at = 2026-12-24T11:58:41Z
+seq = 3719
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0886"
+commits = ["a30b6dfe95cfad8d89e06e9a460d6f30fee256bf", "d780e56af91e60eae17caf3b8e9c6da9ad526109"]
+by = "dt-office"
+report = "01MAMARJFQANP2XJBKP72ETYZB"
+at = 2026-12-24T15:29:53Z
+seq = 3725
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0947"
+commits = ["88585eca3bc2e468949d0391a56f2fefd5546bc7"]
+by = "dt-office"
+report = "01MAMB252FNZNNA78710VBE544"
+at = 2026-12-24T15:35:07Z
+seq = 3728
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0883"
+commits = ["44640d91a1593b4a77de2388b21768401cc9238e", "9ec6c2a6ee09b9f8fd2fcbed8f470ed0e40ed7e4"]
+by = "dt-office"
+report = "01MAMDQ274Z5BRS99HQ5MYQ7W1"
+at = 2026-12-24T16:21:29Z
+seq = 3729
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0854"
+commits = ["78112a14b6475fed5b026e64ae145204a3d250fc", "dd4e48b1fc67c931e3e66ca211ccee5b41636db7", "64d98839087e07039d5788af878183e8e4080017", "474a18fcbf5708204a2e19bde1041f2edcad0011"]
+by = "dt-office"
+report = "01MAMKXCP92F0JAJJFN5X137CQ"
+at = 2026-12-24T18:09:48Z
+seq = 3734
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0832"
+commits = ["8ade899aa4c981e04dac33b53e797f490973dbd9", "0f4e3955b1fc2be822294ab2072437876ce26d1c", "1536213b7074186b7cc7e8e474b0a0d951c94fe8"]
+by = "dt-office"
+report = "01MAMV8EF77Y8HZP6MJ09C8ZAC"
+at = 2026-12-24T20:18:10Z
+seq = 3740
+
+[[approved]]
+task = "SKILLS-TASK-0331"
+commits = ["d1df51c74b6308c9ba35ba465c64dc2a37c8fda0", "830d5bf6ebed134fe4f93d6cf1c96110dc6300b7", "ec0e21de613d761fcd87d2c35c3050cc4f2ad0db", "fc797c3a7642508e3dc563081f9fb71c4ac60ca6", "6b09932acb91518e3eb3686cf68072f21e3ee205"]
+at = 2026-12-24T20:22:04Z
+seq = 3741
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0942"
+commits = ["c8f19846962d40826fc327a663a2623bd578373b", "528fd61449623d4f9a91225525ee2858f10b1a47", "26a7a014d92457ab2782a095ebaba0bf6d13d9ba", "03fa0ae49500069fd4ddc6df78a45d3bfc9b8b30"]
+at = 2026-12-24T20:22:07Z
+seq = 3742
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0943"
+commits = ["b9a75059707edd839d091653aaa597f62df90ba2", "95814abb822764507d0dccdb227ca21f104fa59a"]
+by = "dt-office"
+report = "01MAMVRQWRGQKWGQQZZSQ53CEQ"
+at = 2026-12-24T20:27:04Z
+seq = 3743
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0888"
+commits = ["5f2f43c1d85ea3bfba2b36a0a4d51dd15dbec6e8", "1f31d4e6843f57c994efc4ac9513845b55a99d47", "bda9a714dce173d63cfa2507064c6e780896dbe9", "6ffd4861ee993a9d7c63ebd9df211d03b4fa7a22", "12e821ee2e6f21c5b6fcde28c681b6658878885e", "377cbacd86eddb08a6225b0f27ef0e233fb440d9", "254aa6b153012e0b088fed5685d0bb330632b0db", "b8d0198913803b1be34986335bb40b33dc02aa58"]
+by = "dt-office"
+report = "01MAND3X84W48P2CHK2GWZR2RD"
+at = 2026-12-25T01:30:16Z
+seq = 3745
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0889"
+commits = ["918aacb79535e4062897d2cff358b01bbca710e7", "a70d2831dbf214a6e4c9414918ff5cb6d196e748"]
+by = "dt-office"
+report = "01MAND43WD2TRQTQ81A6ZC4ATS"
+at = 2026-12-25T01:30:23Z
+seq = 3746
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0951"
+commits = ["1d19c584071c9f2dd685b63a525dce13cc451acf"]
+by = "dt-office"
+report = "01MANDFEVKB121YKGQ71V5THW0"
+at = 2026-12-25T01:36:34Z
+seq = 3747
+
+[[approved]]
+task = "DT-INSTALL-TASK-0046"
+commits = ["a231b62dfcd791d8b7031b3d2e57c716d18c8d4c"]
+by = "dt-office"
+report = "01MANDFNA84KWG8SZJ97DVCC11"
+at = 2026-12-25T01:36:41Z
+seq = 3748
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0878"
+commits = ["d251883766236770f0a908d8733646491cf86b87", "f62f48cb23567324cc789a6d2e9d95f81df2dab7", "404bbbadbb387bc53f92157c01c99c0adc7d0287", "44640d91a1593b4a77de2388b21768401cc9238e", "d908475cc9b59d0ba832390e319c6d4245d43112", "9981fb49add55d177b83d9adb9fd81c648ace914"]
+at = 2026-12-25T02:29:28Z
+seq = 3749
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0882"
+commits = ["1827e684a6fcb2d1a38acb64c40e6e2a55b5689a", "1976ea425d5e8175369fa7eb202fbdcebedb63dc", "5241611ed66ddcd54bad0ccdb86cb5164b63b73d"]
+at = 2026-12-25T02:29:40Z
+seq = 3750
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0885"
+commits = ["dd33f876113dcc9d38bcc1bb73a51675dc7ba4b9", "2a3f426ff30bbc2cb55b1ac923fa34770ca3ba9c", "8393e720402c62f47f94eefb7bf0efe684aac47b", "c70affe859cfe4994fa60cc6e9059f68ae663053"]
+at = 2026-12-25T02:29:49Z
+seq = 3751
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0891"
+commits = ["02285ae3d26f2dfbede9ff87f3932422c15dfbf4", "dc637bd673f9076bf320d4b6aa73cf25882b2ff1", "466c225d678e6f5ecae3743e58c14e3c817c6233", "f1d7a01999c5b82525b21efbe58be8a6d1faa354"]
+at = 2026-12-25T02:29:56Z
+seq = 3752
+
+[[approved]]
+task = "DT-OFFICE-TASK-0183"
+commits = ["ad703c7dfc94f28e53b198ca93099fc9d9128ac3", "3be7f7a7d8e8339bf011d5460460d476ad5752c4"]
+at = 2026-12-25T02:38:46Z
+seq = 3754
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0890"
+commits = ["7fa29ed037ff19b5b12b31aec278ade8ced0fc51", "9fef442713cc335e9a91155154a6a79c19f3e69a", "0b491419a2f04e3f368fd7d0de04911d81961556", "7e2713c4f5e41451812a0d06a6ca6ee3775cf545", "c4dce812e0c3592034400d717c477ffe268c565b", "8c6faebd88bf7932d8a47a93afb911d30fdadf1c"]
+at = 2026-12-25T02:38:50Z
+seq = 3755
+
+[[approved]]
+task = "DT-OFFICE-TASK-0183"
+commits = ["ce56dd2e8639503c6079ed966040dd82440d739d", "ad703c7dfc94f28e53b198ca93099fc9d9128ac3", "3be7f7a7d8e8339bf011d5460460d476ad5752c4"]
+at = 2026-12-25T02:42:26Z
+seq = 3756
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0946"
+commits = ["038bc8fe836dc3585a43c31a1e9e87cae5e966ec", "24505632c07f438a7805ea70c37a17da40c4f65c", "fb47e78e9f5bbdb9b4966c56e92ec769bd812db6"]
+at = 2026-12-25T03:48:13Z
+seq = 3759
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0728"
+commits = ["8988524fdcfc561623688c9fe2033811161501ac", "a81d9153de3da7d514997496b837cbe18ed8a47c"]
+at = 2026-12-25T04:41:22Z
+seq = 3760
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0855"
+commits = ["23607a4b2ff0da82b582f8e9774c5cc805bacdaa", "0a2466240028f7829ca666e939e2378a5ee41f47"]
+at = 2026-12-25T11:06:11Z
+seq = 3763
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0726"
+commits = ["ef0381373487d8061c1b7fa7d16c3b2e96656705", "54ad8d2ae985494836259793d9e7aaa0760eb324", "a68e0e926b9b567c6b24236327ddf394383c8952", "6a8243cb20173792c5d0f59ae9d9de169ececa02", "fc023d4e05c774e857b5f1f8e6a54d438f7796df", "4f70857f4e71a505d5b81ad060089e62951fa6e5", "596195968eddf85636ac255f915aa72615ea9801", "b15503657b85902791919428871c834adfc2ad8e", "48cbb999e35b4cd58f7df4a7b6c078c0bcb367cf", "a33291d44fb6d11291f143c8ddad499da3ad2a95", "9959114fc732205e36cc900cfa0cb93c097fc0bf", "be34932ec116d19385d59cc7835f9a77d1392331", "6dadcfe12d8af0e1b34d7a6f6061bf3df21a6fcd", "4b8f87b4266bfd99b28fee7fbc0039f4c9b7cffb", "29b1b014c4dbf23bb35c536bc676dd2617753fd9", "f94f9a9c9e4b425bb5306e60f7469aa3c5c9a4b9", "6833a53e64e470432b7241c64ec07430190d33c7", "ad903e36e74aa4f726e476a8e582d2ae7072d5f8", "e0d7f1649dd088ea46d7f65c300fe9ee695b7caf", "0847be4dfc7edfe71be34159d1045fbc0aec6381"]
+by = "dt-office"
+report = "01MAPPQ2YN2RW2RBPD0AMMH20P"
+at = 2026-12-25T13:37:16Z
+seq = 3764
+
+[[approved]]
+task = "DT-DESKTOP-TASK-0428"
+commits = ["0cefff25ef81b28ea3ed0be5d2efa9587341e4fd"]
+at = 2026-12-25T14:32:10Z
+seq = 3766
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0759"
+commits = ["679b9abe571608abec048ff1bce48041772c1044", "8482c30f6753e47947a15c191a9390865323cc1a", "3873d19a0ea9345d90b83b1043851eed4eefbb44", "27a0ac3c47c816615be8ef2459834c2b3754c283", "464505ce093663dc46ae1ec78ba167daad3a412f", "870bf7ee5b95d573afb6185a3f247501b3a7a4d4", "8c3ad3aa56c1d4c8d307550cae5d79b30b9e7eb1", "fe205731cb7ad26c7836c59e2ec4e8ad9ff5943f", "e486193525f951faec7855fa040a3069c7f4aacb", "09e9975618600e5c95f148c10bf82d34b39ca576", "b90a726d8c840235720c847eae1ce3ae30e1db05", "9a7b1ee7c436246ba5b31a9674447c0a48e210db", "80c5ab3ec5ae3be8b2d16ca23b0280a52287e320"]
+at = 2026-12-25T14:32:12Z
+seq = 3767
+
+[[approved]]
+task = "DT-DESKTOP-TASK-0526"
+commits = ["7b13e213b6d6e1c7699936b31eba06516c4c277c"]
+by = "dt-office"
+report = "01MAQJM8ZG9YEJVPZ9D60B0Z7W"
+at = 2026-12-25T21:45:04Z
+seq = 3772
+
+[[approved]]
+task = "DT-NET-TASK-0125"
+commits = ["0f122e7eaae788580eba6e23f2ed5fb0c083f98a"]
+by = "dt-office"
+report = "01MAQJMAJ8W4KAZT02FXVSBEQC"
+at = 2026-12-25T21:45:05Z
+seq = 3773
+
+[[approved]]
+task = "DT-SECRETS-TASK-0561"
+commits = ["03d426f294c1e7cee1d443bd601b7c99af899104", "33053e05d9c19ce71741956eede40dfdd6321386"]
+by = "dt-office"
+report = "01MAQJNHHM4ER8NFVG48TWHPQZ"
+at = 2026-12-25T21:45:45Z
+seq = 3774
+
+[[approved]]
+task = "DT-ARKIV-TASK-0293"
+commits = ["851f17698593aa413d8ea61c58c16e5e0cb31148"]
+by = "dt-office"
+report = "01MAQJP77G77NG85KHD1228XK1"
+at = 2026-12-25T21:46:08Z
+seq = 3775
+
+[[approved]]
+task = "DT-NET-TASK-0081"
+commits = ["a801776bf1f0aa5b0d6f9fbee57bb7e0bbaab141"]
+by = "dt-office"
+report = "01MAQQM438X2GRHE1K5EX7SG3W"
+at = 2026-12-25T23:12:22Z
+seq = 3777
+
+[[approved]]
+task = "DT-DESKTOP-TASK-0496"
+commits = ["b8810095c3553f900194b1616c95de36766b08ac"]
+by = "dt-office"
+report = "01MAQRQQ5FK7BX5E83EMY451F9"
+at = 2026-12-25T23:31:49Z
+seq = 3780
+
+[[approved]]
+task = "DT-NET-TASK-0126"
+commits = ["d4687e348810d2dd6d0e3918d4e86b3e111cd966"]
+by = "dt-office"
+report = "01MAQSXZBSM30R1VJK2HXK844M"
+at = 2026-12-25T23:52:42Z
+seq = 3782
+
+[[approved]]
+task = "DT-ARKIV-TASK-0281"
+commits = ["36598cc09118de919fe52b578d90171c019e4958"]
+by = "dt-office"
+report = "01MAQTS2MKZKK7DVHJ03QFNT6A"
+at = 2026-12-26T00:07:30Z
+seq = 3785
+
+[[approved]]
+task = "DT-ARKIV-TASK-0280"
+commits = ["c944ad2baa86bb4ecd4bcceef9af4f2829cf266c", "c1cccb6ae5d66dba61cb88a524394e881478bb1f", "5e0e561772692a87d8e9ef748417b6dc2c1fb1bc"]
+by = "dt-office"
+report = "01MAQV9XRMWDGW8HQY9BPEBYVR"
+at = 2026-12-26T00:16:42Z
+seq = 3787
+
+[[approved]]
+task = "DT-INSTALL-TASK-0037"
+commits = ["41ab8cb33669a357fb6887b8e507534d9ed36b4e", "d0ffc0f6eeb7b37b46e0a9d30d4d0dcf5a4427ff"]
+by = "dt-office"
+report = "01MAQX7B2YAN6DD584X5JXDSW3"
+at = 2026-12-26T00:50:15Z
+seq = 3788
+
+[[approved]]
+task = "DT-INSTALL-TASK-0037"
+commits = ["1a872699e408cab990109afc6880cec94fe42699", "41ab8cb33669a357fb6887b8e507534d9ed36b4e", "d0ffc0f6eeb7b37b46e0a9d30d4d0dcf5a4427ff"]
+by = "dt-office"
+report = "01MAQXEBDGC73X4VXF4JKWT5E9"
+at = 2026-12-26T00:54:05Z
+seq = 3790
+
+[[approved]]
+task = "DT-INSTALL-TASK-0038"
+commits = ["a66529a8249fa5e570c5b85e94ccbaf3619ef839", "75598dba521efcdf715758320fe6ba99cd91375c"]
+by = "dt-office"
+report = "01MAQXEPVY7DJE8CK25530B71R"
+at = 2026-12-26T00:54:16Z
+seq = 3791
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0968"
+commits = ["2a06987eb1d37a7d210041a0216632a4cd816903", "47582b2a5faf61b047c7bf31c0fa7a34531c9475"]
+by = "dt-office"
+report = "01MAQXV9XZBM0ZPVN22NXACEP2"
+at = 2026-12-26T01:01:09Z
+seq = 3792
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0969"
+commits = ["13ab913d3b26973d5b6f7d0a42d3e0d8f515421d", "98966e756ff2fe19f242ca804ab5c2e76e5cb731", "8557eab06addc5b4f278d8043739e8366a5e84a9"]
+at = 2026-12-26T04:15:29Z
+seq = 3804
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0970"
+commits = ["8c354145a6706258dd64d4e645018b2ce19260b8", "445a78ef8b3e96a1d703dc706e4b4ab7428e6a35", "f182124a0627864ebc80e54c559fd195298199ce", "83088705ace10a0f178ae988e3cb3d4c688c9122"]
+at = 2026-12-26T04:15:31Z
+seq = 3805
+
+[[approved]]
+task = "DT-DESKTOP-TASK-0497"
+commits = ["4046031762e231e7277acac2de51d1390056aa1f"]
+by = "dt-office"
+report = "01MARA0MSFPYF08C0YGRVZZWCD"
+at = 2026-12-26T04:33:46Z
+seq = 3808
+
+[[approved]]
+task = "DT-DESKTOP-TASK-0498"
+commits = ["62e24f9d9ae3c7c509256a73d31b01992ee54032", "4046031762e231e7277acac2de51d1390056aa1f"]
+by = "dt-office"
+report = "01MARBZRY15TD0PWAWK8H7WS19"
+at = 2026-12-26T05:08:15Z
+seq = 3809
+
+[[approved]]
+task = "DT-DESKTOP-TASK-0495"
+commits = ["4355480bdb617ea92ae0732dd5bc97fb70917e9e", "4046031762e231e7277acac2de51d1390056aa1f"]
+by = "dt-office"
+report = "01MARBZT2678YF6T1JEH30E6GE"
+at = 2026-12-26T05:08:16Z
+seq = 3810
+
+[[approved]]
+task = "DT-DESKTOP-TASK-0369"
+commits = ["ec03ce8843cd177d1aa8ef6c452e1ff7d72b69f5", "e3d66de69bf72e7a46545ad3f4efc0bb534bc51c", "954a23840ff54d74dd0b95e9a575a9bf489b13ca"]
+at = 2026-12-26T05:16:42Z
+seq = 3811
+
+[[approved]]
+task = "DT-DESKTOP-TASK-0478"
+commits = ["9036d442361be61011eb3774d703ce4e95ff5ece", "704bbfe8dcf644f9a8872737cc28029af662f5e6"]
+at = 2026-12-26T05:16:43Z
+seq = 3812
+
+[[approved]]
+task = "DT-SHARED-TASK-0611"
+commits = ["f7dee06507e8ad5af4f29f06130b53c14426c77c"]
+by = "dt-office"
+report = "01MARYKH0R44C4GR9KTCDE9RD0"
+at = 2026-12-26T10:33:37Z
+seq = 3819
+
+[[approved]]
+task = "DT-SECRETS-TASK-0567"
+commits = ["320c42eb567d405a9c62499d0a533c072789d4da"]
+by = "dt-office"
+report = "01MARYNDF19KWHTSBE79GS44T0"
+at = 2026-12-26T10:34:38Z
+seq = 3821
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0997"
+commits = ["14605b5677957ce44a49a0bfd5357b8a1a76dd48"]
+by = "dt-office"
+report = "01MARYR066NWGPQT003YHQC03W"
+at = 2026-12-26T10:36:03Z
+seq = 3824
+
+[[approved]]
+task = "DT-SHARED-TASK-0611"
+commits = ["b998313b4f26c68dc3ee138b88b1b3b34a182e98", "f7dee06507e8ad5af4f29f06130b53c14426c77c"]
+by = "dt-office"
+report = "01MARYTCN3W8CZD0M5J4WQ3BBW"
+at = 2026-12-26T10:37:22Z
+seq = 3826
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0996"
+commits = ["2daf97905b0118840b35c43f926cd3dd5318644d", "e3a24e46f50c6aad8d6f8006079281e67f2e8927", "9e669ae35709efa60deb49912a676293f5112173"]
+by = "dt-office"
+report = "01MARZBKGTFG0PX1A7SHDMYSDQ"
+at = 2026-12-26T10:46:46Z
+seq = 3827
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-1019"
+commits = ["f12afcd71280ce6c53eaa0dd179be3536f0ffa49"]
+by = "dt-office"
+report = "01MASH8616E8KQKW26AZHV8S5R"
+at = 2026-12-26T15:59:28Z
+seq = 3828
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-1019"
+commits = ["72748163fd9a6360e39851ed06aae91b21448ab2", "f12afcd71280ce6c53eaa0dd179be3536f0ffa49"]
+by = "dt-office"
+report = "01MASHE3AV0DXM8KTTX9DNB9GE"
+at = 2026-12-26T16:02:42Z
+seq = 3830
+
+[[approved]]
+task = "DT-INSTALL-TASK-0048"
+commits = ["4a6523a189d7772ef4c39be19479f8a4548a151e"]
+by = "dt-office"
+report = "01MASVS9KVCZKRN9G27N6YB9BH"
+at = 2026-12-26T19:03:34Z
+seq = 3831
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-1020"
+commits = ["f1a3fc707de80af7c2df90005c738fa3ebf15df3"]
+by = "dt-office"
+report = "01MASZRCJSYSWS9ZM4TFHBKFE8"
+at = 2026-12-26T20:12:59Z
+seq = 3840
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-1021"
+commits = ["88bd4f68bd8e98a105f3bb837c59b087883241b7"]
+by = "dt-office"
+report = "01MAT00BETNJDWZD05QPJR2Q87"
+at = 2026-12-26T20:17:20Z
+seq = 3841
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-1022"
+commits = ["553054690855779bbe4e65de7b0000084dcba9ac"]
+by = "dt-office"
+report = "01MAT09FWXW7BED2EZPEBZTJZQ"
+at = 2026-12-26T20:22:19Z
+seq = 3842
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0976"
+commits = ["56c11b5fcd434b0b2ec1bf1fb6a962b11031aefb"]
+by = "dt-office"
+report = "01MATADJVR7BZR6S6RWT9XP5FH"
+at = 2026-12-26T23:19:19Z
+seq = 3844
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0957"
+commits = ["bbd665feef0065d36ae51639d0cde07f0f702b8b", "0f03864bf4aa7392af623595ba21291f0b55eb2c"]
+by = "dt-office"
+report = "01MATCEERMYF6EQAHRF2YHE5MY"
+at = 2026-12-26T23:54:45Z
+seq = 3846
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0956"
+commits = ["5ecb421e7be5d1511b44426c499ca32180205161"]
+by = "dt-office"
+report = "01MATCEGHW2P7ZGYKMRQVEBVE2"
+at = 2026-12-26T23:54:47Z
+seq = 3847
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-1023"
+commits = ["c08de36bc5e343c08024486c98ae158468995f0f", "9b0b45a9f7a543b483cb8f25078e85b02c72c089"]
+by = "dt-office"
+report = "01MATCZV7BBK5V6STAFZCEAMJ7"
+at = 2026-12-27T00:04:15Z
+seq = 3848
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-1006"
+commits = ["b6dc1ca7a7ca6c062c54839bb133bb1dca02fab2"]
+by = "dt-office"
+report = "01MATDZEHEWGTEJQTM494X4S2J"
+at = 2026-12-27T00:21:30Z
+seq = 3849
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-1002"
+commits = ["a82391f68afe32c5f889de95997885f7d44875cc"]
+by = "dt-office"
+report = "01MATE3T0W0M4WWG6G3SJXRTAQ"
+at = 2026-12-27T00:23:53Z
+seq = 3850
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-1055"
+commits = ["b302fa84c1368a8d0f47387616c3ffa9cd44df26"]
+by = "dt-office"
+report = "01MATJJM3TSM726CFPP0PJBXRB"
+at = 2026-12-27T01:41:53Z
+seq = 3851
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-0998"
+commits = ["5d19bc21f3b0b3405ec6e469d6967b6f7a7458d9"]
+by = "dt-office"
+report = "01MATJZ15RPQV739YVVG306G9K"
+at = 2026-12-27T01:48:40Z
+seq = 3852
+
+[[approved]]
+task = "DT-INSTALL-TASK-0050"
+commits = ["6eeea35e42890bc4d4e2c33587d8469f97e0e7d2"]
+by = "dt-office"
+report = "01MAVPKHPWX2JZQW7G5FH0STZ9"
+at = 2026-12-27T12:11:32Z
+seq = 3853
+
+[[approved]]
+task = "DT-WORKSPACE-TASK-1088"
+commits = ["344813886dbd0cc9d0a6295695c5393da6129063"]
+by = "dt-office"
+report = "01MAWBRHAB5WY8W1XMV2NSCQ8H"
+at = 2026-12-27T18:21:16Z
+seq = 3863
+
+[[sent_back]]
+task = "DT-SHARED-TASK-0564"
+comment = "01MADKZMFEJ85WYKJZ7A3PT7JV"
+commits = ["0c5b072dd327cdc2642c041a1c88ee6a019baf15", "a1bf8e9dfb3fe935d913211782edd15699f8ea3d"]
+by = "dt-office"
+at = 2026-12-22T00:56:20Z
+seq = 3397
+
+[[sent_back]]
+task = "DT-CONFIG-TASK-0013"
+comment = "01MADM21TYKWG62RQJ4ZYJ0RS6"
+commits = ["851b274b611cfd15ef931e4a48ff4dde3eeec691"]
+by = "dt-office"
+at = 2026-12-22T00:57:40Z
+seq = 3400
+
+[[sent_back]]
+task = "DT-CONFIG-TASK-0040"
+comment = "01MADM26PEG1KD5AKCZGNX0J4X"
+commits = ["cc25b347ee589dc39df459daec8da63cac3428eb"]
+by = "dt-office"
+at = 2026-12-22T00:57:44Z
+seq = 3401
+
+[[sent_back]]
+task = "DT-SECRETS-TASK-0490"
+comment = "01MADMXQ775X7591ANPC61CWD2"
+commits = ["f3a12f8d355a0badb2fec81311d04a5b8d1e28a8"]
+by = "dt-office"
+at = 2026-12-22T01:12:46Z
+seq = 3408
+
+[[sent_back]]
+task = "DT-SECRETS-TASK-0490"
+comment = "01MAE0XNQBXSGHNJV87YPPGVPX"
+commits = ["c6b9b297cf017438ba7903f60ccfdf9d848c091a", "f3a12f8d355a0badb2fec81311d04a5b8d1e28a8"]
+by = "dt-office"
+at = 2026-12-22T04:42:28Z
+seq = 3424
+
+[[sent_back]]
+task = "DT-ARKIV-TASK-0212"
+comment = "01MAEFPZ88JXKHP7BRSMA81KP2"
+commits = ["efceb11008b3d5ff32e6bd50033daa839cdd0f55"]
+by = "dt-office"
+at = 2026-12-22T09:00:57Z
+seq = 3463
+
+[[sent_back]]
+task = "DT-ARKIV-TASK-0212"
+comment = "01MAEJ00J05GJ6F8XD3CS5VA1P"
+commits = ["c185b3665424f6cd18a4c8d7ab48f199b227deae", "efceb11008b3d5ff32e6bd50033daa839cdd0f55"]
+by = "dt-office"
+at = 2026-12-22T09:40:50Z
+seq = 3474
+
+[[sent_back]]
+task = "DT-NET-TASK-0077"
+comment = "01MAEP55535C0D8Q0M0MYVHH3R"
+commits = ["25bfb514ccf5469c063be22704ecc398ac82445c"]
+by = "dt-office"
+at = 2026-12-22T10:53:33Z
+seq = 3490
+
+[[sent_back]]
+task = "DT-INSTALL-TASK-0034"
+comment = "01MAESYE8XRVT070PJFNWTYYJ4"
+commits = ["d860048d9084512e954ae704a3cf0a92dd7347f0"]
+by = "dt-office"
+at = 2026-12-22T11:59:47Z
+seq = 3501
+
+[[sent_back]]
+task = "DT-NET-TASK-0077"
+comment = "01MAETTSMJXEK9D0Z8KK5X8KZV"
+commits = ["5b8615263fb10310c649c31a1ced6dd0ce9a81e2", "25bfb514ccf5469c063be22704ecc398ac82445c"]
+by = "dt-office"
+at = 2026-12-22T12:15:16Z
+seq = 3502
+
+[[sent_back]]
+task = "DT-INSTALL-TASK-0034"
+comment = "01MAETWEX7KS5YQNWXF4JSBGY7"
+commits = ["8b4a2f0f7419a7921c9bdc21286babe53f0e8d89", "d860048d9084512e954ae704a3cf0a92dd7347f0"]
+by = "dt-office"
+at = 2026-12-22T12:16:11Z
+seq = 3503
+
+[[sent_back]]
+task = "DT-INSTALL-TASK-0035"
+comment = "01MAEX30K216Y20B2GWM7AWYG9"
+commits = ["1b5b0fe71f82a23542a263d5f5708cd2ec9a01e8"]
+by = "dt-office"
+at = 2026-12-22T12:54:43Z
+seq = 3513
+
+[[sent_back]]
+task = "DT-NET-TASK-0055"
+comment = "01MAEXKN3SZKCJ5JXGFX7FA5A5"
+commits = ["09bf769971be3c190ef886069858b8944c17f7da"]
+by = "dt-office"
+at = 2026-12-22T13:03:48Z
+seq = 3514
+
+[[sent_back]]
+task = "DT-INSTALL-TASK-0035"
+comment = "01MAEXXCVSAG56D9E99VQFY58M"
+commits = ["732bd87b4071f22f7861b8780de4ca70d838d278", "1b5b0fe71f82a23542a263d5f5708cd2ec9a01e8"]
+by = "dt-office"
+at = 2026-12-22T13:09:07Z
+seq = 3515
+
+[[sent_back]]
+task = "DT-NET-TASK-0055"
+comment = "01MAEY4AS2RPJ54J6MSEEHJR3M"
+commits = ["df707a9e93a68da82a20e1660018aa5a8f87853b", "09bf769971be3c190ef886069858b8944c17f7da"]
+by = "dt-office"
+at = 2026-12-22T13:12:54Z
+seq = 3516
+
+[[sent_back]]
+task = "DT-DESKTOP-TASK-0492"
+comment = "01MAF6WAXW89CQX0K6VG7AE4J4"
+commits = ["8dd171274487384558ca9ec184cf29a767e3d36e"]
+by = "dt-office"
+at = 2026-12-22T15:45:50Z
+seq = 3524
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0821"
+comment = "01MAFCBAFEN5590XTRYABMST7S"
+commits = ["3bc4021b739914b81e17318538a274d7a117960d"]
+by = "dt-office"
+at = 2026-12-22T17:21:23Z
+seq = 3530
+
+[[sent_back]]
+task = "DT-SECRETS-TASK-0511"
+comment = "01MAFGQBBCPZ8GMFJ6QN2BZTNF"
+commits = ["e5dead04b44197c1a059954898ca87ba1c9b543e"]
+by = "dt-office"
+at = 2026-12-22T18:37:52Z
+seq = 3532
+
+[[sent_back]]
+task = "DT-DESKTOP-TASK-0492"
+comment = "01MAFHKQPYMPGCYYQ5SPYGRB47"
+commits = ["2ce20c2e9cb396b6956c28cd1e1c9af4ba42d971", "8dd171274487384558ca9ec184cf29a767e3d36e"]
+by = "dt-office"
+at = 2026-12-22T18:53:22Z
+seq = 3534
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0895"
+comment = "01MAFHSQFNT0DYNRNEHVTY9K9H"
+commits = ["6e3684966e06f4965fade9d87714e97f4a4622c0", "bc09e176058476cc4c9b4071e37864a3589b07fa"]
+by = "dt-office"
+at = 2026-12-22T18:56:39Z
+seq = 3538
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0847"
+comment = "01MAFKG5M03JT5A2EVHSJK9B37"
+commits = ["4d099002690f707f1057c9e5eb5d5064aebb6a60", "5cde7977543250197554750f86e963033c7e23d3", "6fd1bea22fd30d7cfd7073759dd1598c7a9c06f0", "0ae8e02fdd5244a774d6b35c7bb9882d818cfad9"]
+by = "dt-office"
+at = 2026-12-22T19:26:22Z
+seq = 3539
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0822"
+comment = "01MAFKQSYD3NKP0YZTCR3GP2CD"
+commits = ["c8424f869ac222d4df16f4240095896e92eb9948"]
+by = "dt-office"
+at = 2026-12-22T19:30:33Z
+seq = 3541
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0895"
+comment = "01MAFVHAMVNDPP984VAHQJ72AD"
+commits = ["9e5fa6de39f99e6b4298ca56ba3eb4a7d1c1655a", "6e3684966e06f4965fade9d87714e97f4a4622c0", "bc09e176058476cc4c9b4071e37864a3589b07fa"]
+by = "dt-office"
+at = 2026-12-22T21:46:49Z
+seq = 3546
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0822"
+comment = "01MAFVJ4VJHAVE96XHBHR30R3A"
+commits = ["b4486e2c683d6d6fed5caac5188781621dbebeda", "c8424f869ac222d4df16f4240095896e92eb9948"]
+by = "dt-office"
+at = 2026-12-22T21:47:16Z
+seq = 3547
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0847"
+comment = "01MAFVJFNR2BSADYKSQHJSZX5H"
+commits = ["18c057ca905b69839b7b2b7dc299ae4269dc07b9", "4d099002690f707f1057c9e5eb5d5064aebb6a60", "5cde7977543250197554750f86e963033c7e23d3", "6fd1bea22fd30d7cfd7073759dd1598c7a9c06f0", "0ae8e02fdd5244a774d6b35c7bb9882d818cfad9"]
+by = "dt-office"
+at = 2026-12-22T21:47:27Z
+seq = 3548
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0823"
+comment = "01MAG350NWHS0XVQ9G6Q2SXB4T"
+commits = ["c03f68b5a8d275511edc4d65ee9c85860c23227a"]
+by = "dt-office"
+at = 2026-12-22T23:59:54Z
+seq = 3552
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0824"
+comment = "01MAG52TDX2425GWMND21W2B05"
+commits = ["06a8579c0630a0d18809061c8d5e60f00b011279"]
+by = "dt-office"
+at = 2026-12-23T00:33:39Z
+seq = 3558
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0825"
+comment = "01MAG57W0V25B5GHYR2JN2FC3B"
+commits = ["4b5d551825be86f26881ea3a75567f71d87d0280"]
+by = "dt-office"
+at = 2026-12-23T00:36:25Z
+seq = 3559
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0823"
+comment = "01MAG6DPM5G3ZZ02N9GGJMRCKV"
+commits = ["bd037ff07777921d18994c92c17b27245ae8d354", "c03f68b5a8d275511edc4d65ee9c85860c23227a"]
+by = "dt-office"
+at = 2026-12-23T00:57:05Z
+seq = 3560
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0892"
+comment = "01MAG93M8P883M9SMNKB7N728M"
+commits = ["ee475e8b0b7d6e03bd0891f18eaf9c55a9aae3b6"]
+by = "dt-office"
+at = 2026-12-23T01:44:00Z
+seq = 3565
+
+[[sent_back]]
+task = "DT-DESKTOP-TASK-0492"
+comment = "01MAGFKCS7ZWQ4BF6Y4AGXPWHN"
+commits = ["f26062be07b629afce149cf027ddf6775aab2c19", "2ce20c2e9cb396b6956c28cd1e1c9af4ba42d971", "8dd171274487384558ca9ec184cf29a767e3d36e"]
+by = "dt-office"
+at = 2026-12-23T03:37:28Z
+seq = 3578
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0844"
+comment = "01MAGFQ5QHSSE3WBFWX0VZC21V"
+commits = ["72b8b78c5df49e0383fb8b5ad02d4ecd4970450b"]
+by = "dt-office"
+at = 2026-12-23T03:39:32Z
+seq = 3582
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0844"
+comment = "01MAGJBDRD78MDN0C543YGPDQ4"
+commits = ["fb61c6be319d12b27eedde843722588305aa90c4", "72b8b78c5df49e0383fb8b5ad02d4ecd4970450b"]
+by = "dt-office"
+at = 2026-12-23T04:25:33Z
+seq = 3583
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0764"
+comment = "01MAGR20393PHQKQ5P1871EHYD"
+commits = ["8bd46193b4a2e9c6faceeaea704c774a5cd014cd", "47d795dcf658dbda10811c7786393840f88637af"]
+by = "dt-office"
+at = 2026-12-23T06:05:16Z
+seq = 3584
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0765"
+comment = "01MAGTF02HRD7255WR8CTGVPZZ"
+commits = ["f44d9a93a8f36f63dd8478dcd4865a1813fb368f"]
+by = "dt-office"
+at = 2026-12-23T06:47:18Z
+seq = 3585
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0887"
+comment = "01MAGTFQSAN7F9192X98C03CSZ"
+commits = ["2a01893c3e621a3e1faeacfdc1b75b2a6a9caeb5"]
+by = "dt-office"
+at = 2026-12-23T06:47:43Z
+seq = 3586
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0879"
+comment = "01MAGYKFP23858TJNXZYGXXAM9"
+commits = ["818a09c7205c4d882ea24c2b8acf640a2873d08f"]
+by = "dt-office"
+at = 2026-12-23T07:59:40Z
+seq = 3587
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0764"
+comment = "01MAGZANMHHV6553XZAMSPX1C9"
+commits = ["6e7d28e3940945217d4f3e9da382d9038b62c7ae", "ae1820f45bd1c267af4b2540ac5599ba6283cfb9", "8bd46193b4a2e9c6faceeaea704c774a5cd014cd", "47d795dcf658dbda10811c7786393840f88637af"]
+by = "dt-office"
+at = 2026-12-23T08:12:20Z
+seq = 3589
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0765"
+comment = "01MAGZAV692A1N66ES2BXAT5XK"
+commits = ["ae1820f45bd1c267af4b2540ac5599ba6283cfb9", "f44d9a93a8f36f63dd8478dcd4865a1813fb368f"]
+by = "dt-office"
+at = 2026-12-23T08:12:25Z
+seq = 3590
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0879"
+comment = "01MAH0KWTD4MQ1Z3BVH5RZNN60"
+commits = ["2739a59203885d4cdd6f19360553b716cc91ad9d", "818a09c7205c4d882ea24c2b8acf640a2873d08f"]
+by = "dt-office"
+at = 2026-12-23T08:34:50Z
+seq = 3591
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0766"
+comment = "01MAH7SDPDDSSSTJBNWWP9SG8M"
+commits = ["833676507d23c55e07e601c293fd1650a83d1c30"]
+by = "dt-office"
+at = 2026-12-23T10:40:12Z
+seq = 3596
+
+[[sent_back]]
+task = "DT-SECRETS-TASK-0492"
+comment = "01MAH95H57WMRT2FVX4W3KNPH5"
+commits = ["5f52e48328829084accd96a654eff5ad46f512fc", "049dc73aec65ab1ff41ce64b94f69d25624b29e5"]
+by = "dt-office"
+at = 2026-12-23T11:04:17Z
+seq = 3600
+
+[[sent_back]]
+task = "DT-SECRETS-TASK-0497"
+comment = "01MAH96MX86NV0780X088A6EQT"
+commits = ["584e6537c08f922639c7f77c35cb4ff107293cc4", "8292571ab9784f646d931f54606b8094d2fe4d15"]
+by = "dt-office"
+at = 2026-12-23T11:04:54Z
+seq = 3601
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0768"
+comment = "01MAH9WCS4PMR3C4XVMV4H9HFE"
+commits = ["df6990502047cca642cca0506e04a29301e99271", "1e70345aaf0ceacf7c4ba764b2d01a4af2f102f7", "c9aaefd2f74b335c5947a727f6b3c0b3aa032bf0"]
+by = "dt-office"
+at = 2026-12-23T11:16:46Z
+seq = 3602
+
+[[sent_back]]
+task = "DT-SECRETS-TASK-0497"
+comment = "01MAHBF0TFZ7A472N232GDSY5X"
+commits = ["e78beb2c822fb9cf58499be2c204b6d63d25b5ce", "584e6537c08f922639c7f77c35cb4ff107293cc4", "8292571ab9784f646d931f54606b8094d2fe4d15"]
+by = "dt-office"
+at = 2026-12-23T11:44:25Z
+seq = 3603
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0897"
+comment = "01MAHGQ78Z48W4VB35VDPBBG7K"
+commits = ["65b4d78a4a5cb93e9ee056319ed01e35170b78a0", "5a06d507147b5ac069e0ffb46a6a84f2d1ada51f", "3f1d3d7e76c6a5fb7b1cf183613a79a4af725136"]
+by = "dt-office"
+at = 2026-12-23T13:16:17Z
+seq = 3605
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0884"
+comment = "01MAHKJPEKNK6Y8P39ES12EBEJ"
+commits = ["79b1b725a557a5e4ecb87d3d80f9b27cca443e15"]
+by = "dt-office"
+at = 2026-12-23T14:06:14Z
+seq = 3607
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0870"
+comment = "01MAHT2G66DAVRJ5K2HSA2F06E"
+commits = ["1eaf7905a24229d3ddd034215b9b23602c8bd94e", "f0a195f40b8b89f3013776f35da3124f5c2fb2fc", "11cd85aaa4cedbaa569aa4f922ac3bde90fa16e1"]
+by = "dt-office"
+at = 2026-12-23T15:59:44Z
+seq = 3608
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0897"
+comment = "01MAHV3CE5XJHA398579ZBFHG1"
+commits = ["4af83fac3b275185c5df892c700769744e4b6efd", "65b4d78a4a5cb93e9ee056319ed01e35170b78a0", "5a06d507147b5ac069e0ffb46a6a84f2d1ada51f", "3f1d3d7e76c6a5fb7b1cf183613a79a4af725136"]
+by = "dt-office"
+at = 2026-12-23T16:17:41Z
+seq = 3610
+
+[[sent_back]]
+task = "DT-DESKTOP-TASK-0494"
+comment = "01MAHY6M2HPS00JNEKB6N53799"
+commits = ["5bd939a12f3a0e9b6ad2f8027fc48cd187b3c7fb"]
+by = "dt-office"
+at = 2026-12-23T17:11:53Z
+seq = 3614
+
+[[sent_back]]
+task = "DT-DESKTOP-TASK-0432"
+comment = "01MAHY6N0S3WH8RFJKBTXGHKQ1"
+commits = ["4cfa2a6eb0c1c0ed543d86dbadeaf7989d7c5c83"]
+by = "dt-office"
+at = 2026-12-23T17:11:54Z
+seq = 3615
+
+[[sent_back]]
+task = "DT-DESKTOP-TASK-0433"
+comment = "01MAHY6P002ZJ2JJ5YBPHPT73A"
+commits = ["6f258aa2a5296f0614e5fd7102c968f1540a2a37"]
+by = "dt-office"
+at = 2026-12-23T17:11:55Z
+seq = 3616
+
+[[sent_back]]
+task = "DT-DESKTOP-TASK-0432"
+comment = "01MAHZ7F02AFHRDC29C1HRGP1H"
+commits = ["fc9f9a5534bf0d72da9a0a66d6817c31c25e2012", "4cfa2a6eb0c1c0ed543d86dbadeaf7989d7c5c83"]
+by = "dt-office"
+at = 2026-12-23T17:29:49Z
+seq = 3617
+
+[[sent_back]]
+task = "DT-DESKTOP-TASK-0433"
+comment = "01MAHZ7G2APMEEEPHHY95T8109"
+commits = ["e15f49bf2f66ccf69f731735003e67a22a43ea9d", "6f258aa2a5296f0614e5fd7102c968f1540a2a37"]
+by = "dt-office"
+at = 2026-12-23T17:29:50Z
+seq = 3618
+
+[[sent_back]]
+task = "DT-DESKTOP-TASK-0494"
+comment = "01MAHZ7Z2STFJ5YGW428ME9CP8"
+commits = ["36ccfcf76622f7e7e9fb284b936dce9b8914e857", "092e3550105ca5a51bfcc5c67a0aea31777244c1", "5bd939a12f3a0e9b6ad2f8027fc48cd187b3c7fb"]
+by = "dt-office"
+at = 2026-12-23T17:30:05Z
+seq = 3619
+
+[[sent_back]]
+task = "DT-DESKTOP-TASK-0492"
+comment = "01MAHZ802C7D65VQPXETDHHPY6"
+commits = ["2a56c64cef9e4e4cb7e7de5f84e66c08a46b9148", "9f95dc94196bdbdbc19f1179e6e738fcdd90e1e8", "f26062be07b629afce149cf027ddf6775aab2c19", "2ce20c2e9cb396b6956c28cd1e1c9af4ba42d971", "8dd171274487384558ca9ec184cf29a767e3d36e"]
+by = "dt-office"
+at = 2026-12-23T17:30:06Z
+seq = 3620
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0884"
+comment = "01MAJ681RD7TCKNM6VVB0E8X57"
+commits = ["377ef5ff372a38b1f9804a98d21f91f4163a051f", "79b1b725a557a5e4ecb87d3d80f9b27cca443e15"]
+by = "dt-office"
+at = 2026-12-23T19:32:28Z
+seq = 3625
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0870"
+comment = "01MAJADZ6MR8AF63AXS587VWY3"
+commits = ["7dc888f807e3bf8bf366d99be1bc0836ff568f90", "bda40508fef46dc2cdb2e1b3b8a32039012bbcde", "1eaf7905a24229d3ddd034215b9b23602c8bd94e", "f0a195f40b8b89f3013776f35da3124f5c2fb2fc", "11cd85aaa4cedbaa569aa4f922ac3bde90fa16e1"]
+by = "dt-office"
+at = 2026-12-23T20:45:37Z
+seq = 3635
+
+[[sent_back]]
+task = "DT-ARKIV-TASK-0291"
+comment = "01MAJCK4XVJW4BE48CGWAGKVK4"
+commits = ["2d7b2778822c6d123eeac5806cba931f1cc4afcc", "5f430619dfceb8749192192175aa3e1967123d76"]
+by = "dt-office"
+at = 2026-12-23T21:23:23Z
+seq = 3636
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0932"
+comment = "01MAJCWXG1P9AHP9MP62F49AKN"
+commits = ["297d2601e55e92b41bb9e70b31e29b9425dbc4f7"]
+by = "dt-office"
+at = 2026-12-23T21:28:44Z
+seq = 3637
+
+[[sent_back]]
+task = "DT-ARKIV-TASK-0291"
+comment = "01MAJFDKCD8GBX0JAEKJKGQ6XB"
+commits = ["6b65667e04bc2e57a7d015c5e6b3c4a878336899", "2d7b2778822c6d123eeac5806cba931f1cc4afcc", "5f430619dfceb8749192192175aa3e1967123d76"]
+by = "dt-office"
+at = 2026-12-23T22:12:47Z
+seq = 3638
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0932"
+comment = "01MAK04MFZH3XAKH5EKSQVYRG5"
+commits = ["b6940c9368f06a0c568264e366abdb52f7a77ee6", "711db755532fd911e8f7812af9958e1bc297b843", "9281ea8d08480bf4b630543c60a9a500989cbbd1", "297d2601e55e92b41bb9e70b31e29b9425dbc4f7"]
+by = "dt-office"
+at = 2026-12-24T03:04:59Z
+seq = 3656
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0761"
+comment = "01MAK05N7XK8XPHKS6V1A3Z0KA"
+commits = ["8703887614a7cd5fe2e1fa1feeccb017307a17b8"]
+by = "dt-office"
+at = 2026-12-24T03:05:33Z
+seq = 3657
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0767"
+comment = "01MAK28HC02H5KM3XPE28K9SDR"
+commits = ["79bf05b2a614047045bf4409ccdef9fbe987ab5d", "f07414b5fdc684f29c2c0162024ca6bdba623a0a"]
+by = "dt-office"
+at = 2026-12-24T03:42:04Z
+seq = 3658
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0935"
+comment = "01MAK3N1WDF30201G9SQAR0MGP"
+commits = ["fc7762913495a1e0208ddf3ec278a04d78009add"]
+by = "dt-office"
+at = 2026-12-24T04:06:23Z
+seq = 3660
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0761"
+comment = "01MAK79CKXPHP3CW161BPS9PPK"
+commits = ["83603b4e98e839158821f70092da233f20c2c927", "8703887614a7cd5fe2e1fa1feeccb017307a17b8"]
+by = "dt-office"
+at = 2026-12-24T05:09:55Z
+seq = 3666
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0767"
+comment = "01MAK7AHQSEWMH2ZWJRY73Y0ZR"
+commits = ["821294a0ffca2e2385b1b0f33187df1931bf9697", "79bf05b2a614047045bf4409ccdef9fbe987ab5d", "f07414b5fdc684f29c2c0162024ca6bdba623a0a"]
+by = "dt-office"
+at = 2026-12-24T05:10:33Z
+seq = 3667
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0935"
+comment = "01MAK895WMRSQ4R8TTNDJB3WSH"
+commits = ["9ec30c274ba98e2cb3cddccd9c4dd21937e1ce8b", "fc7762913495a1e0208ddf3ec278a04d78009add"]
+by = "dt-office"
+at = 2026-12-24T05:27:17Z
+seq = 3672
+
+[[sent_back]]
+task = "DT-CONFIG-TASK-0070"
+comment = "01MAKB084N7P3NCF2214AV0BYX"
+commits = ["3994be141c48055aa83b2fcdce89cda3726707aa"]
+by = "dt-office"
+at = 2026-12-24T06:14:50Z
+seq = 3698
+
+[[sent_back]]
+task = "DT-CONFIG-TASK-0072"
+comment = "01MAKB09C51645096BCHSBY1QH"
+commits = ["8ffa80931a43aaeaf8fea9669e5c797adfdd28e6"]
+by = "dt-office"
+at = 2026-12-24T06:14:51Z
+seq = 3699
+
+[[sent_back]]
+task = "DT-CONFIG-TASK-0070"
+comment = "01MAKBK9SQFZ29DF09VWW2TDP8"
+commits = ["bdd0e8ae09163ae4fe378c58d1baacc02e00e6e3", "3994be141c48055aa83b2fcdce89cda3726707aa"]
+by = "dt-office"
+at = 2026-12-24T06:25:14Z
+seq = 3700
+
+[[sent_back]]
+task = "DT-CONFIG-TASK-0072"
+comment = "01MAKBKJJDSB0FZSMK40FVCHCE"
+commits = ["bdd0e8ae09163ae4fe378c58d1baacc02e00e6e3", "8ffa80931a43aaeaf8fea9669e5c797adfdd28e6"]
+by = "dt-office"
+at = 2026-12-24T06:25:23Z
+seq = 3701
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0854"
+comment = "01MAKVQ4TJ32QMGV3MTC7PBJ16"
+commits = ["474a18fcbf5708204a2e19bde1041f2edcad0011"]
+by = "dt-office"
+at = 2026-12-24T11:06:58Z
+seq = 3711
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0878"
+comment = "01MAKVQDBWSKZPFYP8WM6JP1S5"
+commits = ["d908475cc9b59d0ba832390e319c6d4245d43112", "9981fb49add55d177b83d9adb9fd81c648ace914"]
+by = "dt-office"
+at = 2026-12-24T11:07:06Z
+seq = 3712
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0886"
+comment = "01MAKVQRZTFH644PHW7HV4SZQJ"
+commits = ["d780e56af91e60eae17caf3b8e9c6da9ad526109"]
+by = "dt-office"
+at = 2026-12-24T11:07:18Z
+seq = 3713
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0891"
+comment = "01MAKVR4EFRSGR8Y2A3SJETWKB"
+commits = ["f1d7a01999c5b82525b21efbe58be8a6d1faa354"]
+by = "dt-office"
+at = 2026-12-24T11:07:30Z
+seq = 3714
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0882"
+comment = "01MAKX7Y15GSVPF67RTZWY6ADS"
+commits = ["5241611ed66ddcd54bad0ccdb86cb5164b63b73d"]
+by = "dt-office"
+at = 2026-12-24T11:33:36Z
+seq = 3716
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0885"
+comment = "01MAKX7ZM07K0MP61D89PRHA2D"
+commits = ["8393e720402c62f47f94eefb7bf0efe684aac47b", "c70affe859cfe4994fa60cc6e9059f68ae663053"]
+by = "dt-office"
+at = 2026-12-24T11:33:38Z
+seq = 3717
+
+[[sent_back]]
+task = "SKILLS-TASK-0331"
+comment = "01MAKXCJFNH4T9NGJK3PKZC7HT"
+commits = ["fc797c3a7642508e3dc563081f9fb71c4ac60ca6", "6b09932acb91518e3eb3686cf68072f21e3ee205"]
+by = "dt-office"
+at = 2026-12-24T11:36:08Z
+seq = 3718
+
+[[sent_back]]
+task = "SKILLS-TASK-0331"
+comment = "01MAKYYCS6PN2ZB2GC0SSVZV12"
+commits = ["830d5bf6ebed134fe4f93d6cf1c96110dc6300b7", "ec0e21de613d761fcd87d2c35c3050cc4f2ad0db", "fc797c3a7642508e3dc563081f9fb71c4ac60ca6", "6b09932acb91518e3eb3686cf68072f21e3ee205"]
+by = "dt-office"
+at = 2026-12-24T12:03:21Z
+seq = 3722
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0942"
+comment = "01MAM9YGG17N36JWKPG8GXGQNQ"
+commits = ["03fa0ae49500069fd4ddc6df78a45d3bfc9b8b30"]
+by = "dt-office"
+at = 2026-12-24T15:15:39Z
+seq = 3723
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0943"
+comment = "01MAM9YXEKQ71V50F44CW33T5X"
+commits = ["95814abb822764507d0dccdb227ca21f104fa59a"]
+by = "dt-office"
+at = 2026-12-24T15:15:52Z
+seq = 3724
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0889"
+comment = "01MAMB1P28FB3V1NP7RTSJBYBS"
+commits = ["a70d2831dbf214a6e4c9414918ff5cb6d196e748"]
+by = "dt-office"
+at = 2026-12-24T15:34:51Z
+seq = 3726
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0946"
+comment = "01MAMB22DB0W068SCZFJ8Z6893"
+commits = ["24505632c07f438a7805ea70c37a17da40c4f65c", "fb47e78e9f5bbdb9b4966c56e92ec769bd812db6"]
+by = "dt-office"
+at = 2026-12-24T15:35:04Z
+seq = 3727
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0890"
+comment = "01MAMDTTPXJB885ZKJZ0JC9VQY"
+commits = ["c4dce812e0c3592034400d717c477ffe268c565b", "8c6faebd88bf7932d8a47a93afb911d30fdadf1c"]
+by = "dt-office"
+at = 2026-12-24T16:23:32Z
+seq = 3730
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0832"
+comment = "01MAMEGYHE2NHYYGC3Y64GR6E8"
+commits = ["1536213b7074186b7cc7e8e474b0a0d951c94fe8"]
+by = "dt-office"
+at = 2026-12-24T16:35:37Z
+seq = 3731
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0882"
+comment = "01MAMGGNV3QEZW4BDJQJHSZVGF"
+commits = ["1976ea425d5e8175369fa7eb202fbdcebedb63dc", "5241611ed66ddcd54bad0ccdb86cb5164b63b73d"]
+by = "dt-office"
+at = 2026-12-24T17:10:26Z
+seq = 3732
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0888"
+comment = "01MAMKVCMACBAZGG8VD209Y5XZ"
+commits = ["6ffd4861ee993a9d7c63ebd9df211d03b4fa7a22", "12e821ee2e6f21c5b6fcde28c681b6658878885e", "377cbacd86eddb08a6225b0f27ef0e233fb440d9", "254aa6b153012e0b088fed5685d0bb330632b0db", "b8d0198913803b1be34986335bb40b33dc02aa58"]
+by = "dt-office"
+at = 2026-12-24T18:08:42Z
+seq = 3733
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0891"
+comment = "01MAMKXN2PJA322N06QXRCYSEK"
+commits = ["dc637bd673f9076bf320d4b6aa73cf25882b2ff1", "466c225d678e6f5ecae3743e58c14e3c817c6233", "f1d7a01999c5b82525b21efbe58be8a6d1faa354"]
+by = "dt-office"
+at = 2026-12-24T18:09:56Z
+seq = 3735
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0942"
+comment = "01MAMNS46FESEDZ5W77EQ3TJAN"
+commits = ["528fd61449623d4f9a91225525ee2858f10b1a47", "26a7a014d92457ab2782a095ebaba0bf6d13d9ba", "03fa0ae49500069fd4ddc6df78a45d3bfc9b8b30"]
+by = "dt-office"
+at = 2026-12-24T18:42:25Z
+seq = 3736
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0885"
+comment = "01MAMRMET2PT4SH1XFZT0KYN7R"
+commits = ["2a3f426ff30bbc2cb55b1ac923fa34770ca3ba9c", "8393e720402c62f47f94eefb7bf0efe684aac47b", "c70affe859cfe4994fa60cc6e9059f68ae663053"]
+by = "dt-office"
+at = 2026-12-24T19:32:18Z
+seq = 3737
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0878"
+comment = "01MAMRRF0Z4XGCAZFYDD3YJENK"
+commits = ["f62f48cb23567324cc789a6d2e9d95f81df2dab7", "404bbbadbb387bc53f92157c01c99c0adc7d0287", "44640d91a1593b4a77de2388b21768401cc9238e", "d908475cc9b59d0ba832390e319c6d4245d43112", "9981fb49add55d177b83d9adb9fd81c648ace914"]
+by = "dt-office"
+at = 2026-12-24T19:34:29Z
+seq = 3738
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0890"
+comment = "01MAMRWJ3BV8X16KGAK68SPY85"
+commits = ["0b491419a2f04e3f368fd7d0de04911d81961556", "7e2713c4f5e41451812a0d06a6ca6ee3775cf545", "c4dce812e0c3592034400d717c477ffe268c565b", "8c6faebd88bf7932d8a47a93afb911d30fdadf1c"]
+by = "dt-office"
+at = 2026-12-24T19:36:43Z
+seq = 3739
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0759"
+comment = "01MANT93JRG312TE3CRF755EHK"
+commits = ["e486193525f951faec7855fa040a3069c7f4aacb", "09e9975618600e5c95f148c10bf82d34b39ca576", "b90a726d8c840235720c847eae1ce3ae30e1db05", "9a7b1ee7c436246ba5b31a9674447c0a48e210db", "80c5ab3ec5ae3be8b2d16ca23b0280a52287e320"]
+by = "dt-office"
+at = 2026-12-25T05:20:18Z
+seq = 3761
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0726"
+comment = "01MANW3FA52SXTY5PFXA63CCQB"
+commits = ["a68e0e926b9b567c6b24236327ddf394383c8952", "6a8243cb20173792c5d0f59ae9d9de169ececa02", "fc023d4e05c774e857b5f1f8e6a54d438f7796df", "4f70857f4e71a505d5b81ad060089e62951fa6e5", "596195968eddf85636ac255f915aa72615ea9801", "b15503657b85902791919428871c834adfc2ad8e", "48cbb999e35b4cd58f7df4a7b6c078c0bcb367cf", "a33291d44fb6d11291f143c8ddad499da3ad2a95", "9959114fc732205e36cc900cfa0cb93c097fc0bf", "be34932ec116d19385d59cc7835f9a77d1392331", "6dadcfe12d8af0e1b34d7a6f6061bf3df21a6fcd", "4b8f87b4266bfd99b28fee7fbc0039f4c9b7cffb", "29b1b014c4dbf23bb35c536bc676dd2617753fd9", "f94f9a9c9e4b425bb5306e60f7469aa3c5c9a4b9", "6833a53e64e470432b7241c64ec07430190d33c7", "ad903e36e74aa4f726e476a8e582d2ae7072d5f8", "e0d7f1649dd088ea46d7f65c300fe9ee695b7caf", "0847be4dfc7edfe71be34159d1045fbc0aec6381"]
+by = "dt-office"
+at = 2026-12-25T05:52:10Z
+seq = 3762
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0759"
+comment = "01MAPPW65DWCT69PHNWBJQ7QKW"
+commits = ["8482c30f6753e47947a15c191a9390865323cc1a", "3873d19a0ea9345d90b83b1043851eed4eefbb44", "27a0ac3c47c816615be8ef2459834c2b3754c283", "464505ce093663dc46ae1ec78ba167daad3a412f", "870bf7ee5b95d573afb6185a3f247501b3a7a4d4", "8c3ad3aa56c1d4c8d307550cae5d79b30b9e7eb1", "fe205731cb7ad26c7836c59e2ec4e8ad9ff5943f", "e486193525f951faec7855fa040a3069c7f4aacb", "09e9975618600e5c95f148c10bf82d34b39ca576", "b90a726d8c840235720c847eae1ce3ae30e1db05", "9a7b1ee7c436246ba5b31a9674447c0a48e210db", "80c5ab3ec5ae3be8b2d16ca23b0280a52287e320"]
+by = "dt-office"
+at = 2026-12-25T13:40:03Z
+seq = 3765
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0968"
+comment = "01MAQRFZCH5YRW0P17S6A188V2"
+commits = ["47582b2a5faf61b047c7bf31c0fa7a34531c9475"]
+by = "dt-office"
+at = 2026-12-25T23:27:35Z
+seq = 3779
+
+[[sent_back]]
+task = "DT-INSTALL-TASK-0037"
+comment = "01MAQTH29X379Y0TGDTGAFQ02T"
+commits = ["d0ffc0f6eeb7b37b46e0a9d30d4d0dcf5a4427ff"]
+by = "dt-office"
+at = 2026-12-26T00:03:08Z
+seq = 3784
+
+[[sent_back]]
+task = "DT-ARKIV-TASK-0280"
+comment = "01MAQTSSQ9Z61N7W2JWCN6WKBX"
+commits = ["c1cccb6ae5d66dba61cb88a524394e881478bb1f", "5e0e561772692a87d8e9ef748417b6dc2c1fb1bc"]
+by = "dt-office"
+at = 2026-12-26T00:07:54Z
+seq = 3786
+
+[[sent_back]]
+task = "DT-INSTALL-TASK-0038"
+comment = "01MAQX7TPT9GCWMS5971K206RQ"
+commits = ["75598dba521efcdf715758320fe6ba99cd91375c"]
+by = "dt-office"
+at = 2026-12-26T00:50:31Z
+seq = 3789
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0970"
+comment = "01MAR1FZ796JWBBFCKA9BCHRD0"
+commits = ["f182124a0627864ebc80e54c559fd195298199ce", "83088705ace10a0f178ae988e3cb3d4c688c9122"]
+by = "dt-office"
+at = 2026-12-26T02:04:51Z
+seq = 3794
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0969"
+comment = "01MAR2H0E2GJKXJMSHEWC2YQSE"
+commits = ["8557eab06addc5b4f278d8043739e8366a5e84a9"]
+by = "dt-office"
+at = 2026-12-26T02:22:54Z
+seq = 3795
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0970"
+comment = "01MAR4P5APZPYNN84SP5FMS1CX"
+commits = ["445a78ef8b3e96a1d703dc706e4b4ab7428e6a35", "f182124a0627864ebc80e54c559fd195298199ce", "83088705ace10a0f178ae988e3cb3d4c688c9122"]
+by = "dt-office"
+at = 2026-12-26T03:00:40Z
+seq = 3802
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0969"
+comment = "01MAR6AK4WR3VEHJPZVGK9A0K3"
+commits = ["98966e756ff2fe19f242ca804ab5c2e76e5cb731", "8557eab06addc5b4f278d8043739e8366a5e84a9"]
+by = "dt-office"
+at = 2026-12-26T03:29:18Z
+seq = 3803
+
+[[sent_back]]
+task = "DT-DESKTOP-TASK-0498"
+comment = "01MARA05EMVSZDA2TT12DWYS07"
+commits = ["4046031762e231e7277acac2de51d1390056aa1f"]
+by = "dt-office"
+at = 2026-12-26T04:33:31Z
+seq = 3806
+
+[[sent_back]]
+task = "DT-DESKTOP-TASK-0495"
+comment = "01MARA0DAZX2H1V8XV77D7ZNRQ"
+commits = ["4046031762e231e7277acac2de51d1390056aa1f"]
+by = "dt-office"
+at = 2026-12-26T04:33:39Z
+seq = 3807
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0996"
+comment = "01MARYQYSFS1M09G9FT64FD6WM"
+commits = ["e3a24e46f50c6aad8d6f8006079281e67f2e8927", "9e669ae35709efa60deb49912a676293f5112173"]
+by = "dt-office"
+at = 2026-12-26T10:36:02Z
+seq = 3823
+
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-1023"
+comment = "01MATA4PX1FADA2JWGH5JMX5FC"
+commits = ["9b0b45a9f7a543b483cb8f25078e85b02c72c089"]
+by = "dt-office"
+at = 2026-12-26T23:14:28Z
+seq = 3843
+
+[[postponed]]
+task = "DT-WORKSPACE-TASK-0795"
+to = 19
+at = 2026-12-24T05:07:50Z
+seq = 3663
+
+[[assigned]]
+commit = "33053e05d9c19ce71741956eede40dfdd6321386"
+task = "DT-SECRETS-TASK-0561"
+at = 2026-12-25T21:32:14Z
+seq = 3770
+
+[[release_started]]
+key = "01MAEFKVG0VHMSHZ5XJD3PQ8PS"
+member = "skills"
+main = "2049cba144a8c2cdaf53425cda472adfbf4089b5"
+approved = ["a2254fc0147c5963348ba2e7c62509c392743056", "bc2877eeea369ccd474cc3360c141ceb4a4269ca", "54a9d5bab7044ec0c394956e6c98ace7fb48e050", "0e830d788f1375673ae93615d4ed92dcee438491", "c87d53a5061aa62556d44589014532ea8e890b0a", "e14ec20fc92b1d16f8a674f9f80e137ad50f320a"]
+revert = []
+untasked = ["97d880a83ce03483bc083433c8ba1cc75d1ae4c7"]
+postponed = []
+removed = []
+at = 2026-12-22T08:59:10Z
+
+[[release_started]]
+key = "01MAEJVDR9FXQ5DX883CKB6KCY"
+member = "dt-office"
+main = "00dc815cd7c42c363d4940ffac2829ac04482691"
+approved = ["a89b982f787c47e518b2fc112603626b5bbfc124", "073d8f8381193e6afeaa492bccc7e105fad6c584", "27623693eb0ff724a7a30f89a3fe6a7ff77bee4f", "dfd7a2b8479b8a5781b88aa836a845c2dce0238f", "d919005d1418cfe644785e0f16eaa8ac362ec91c", "5779caf1420bd68deafd2acc3acb397b622df2f3", "c69dc8d2bfe8795713def646100137279ef6e786", "5b676d000bd9fdda9c8fb378ed3b5bcdbc314752", "88b10ca55124a3df97eed1029baab7af6f50a73c", "5779caf1420bd68deafd2acc3acb397b622df2f3", "09b3685acb5acc921a3df2da02fdc59f74517e79", "724f3d8104a0078bee26e447436e12511587f1f3", "5d2478745b0c06ae39745ef8150b32173ea38c79", "d919005d1418cfe644785e0f16eaa8ac362ec91c", "865bf3c86e907e89ab27a46f235454c0a031852c", "d919005d1418cfe644785e0f16eaa8ac362ec91c", "390d7ab0def1b158b928da24bd24faef40138719", "02bc61b14414f7e1091931985834bb324f7af493", "17c97fc324e6896f7304f07e3619dd3b3a4eb6cb", "334c191d5996510518068456a5b355f7a325f788"]
+revert = ["777970e39a14c93a087acb14c8b6a1ce2390cb52", "cafcf9a020fb87ecc7379b73bc7379d08fc1de50", "a97318c0873e3d7a50c0729c1536b43c8ad73742"]
+untasked = ["8ac7c177f760249a3f666106cf83fb9023764167"]
+postponed = ["DT-OFFICE-TASK-0138", "DT-OFFICE-TASK-0146"]
+removed = ["DT-OFFICE-TASK-0154"]
+at = 2026-12-22T09:54:50Z
+
+[[release_started]]
+key = "01MAFA41RCMQSNKR4P3Q2PHVD4"
+member = "dt-shared"
+main = "b74b6d06406bfcb631dc032dc5aaf62936db5895"
+approved = ["8cd505fb2478041d2963bb263694627925572829", "faab073bcbae2435b0a330e635fa64bfc763c803", "7959bd938a08d0c661a019de6b86299fc062cb9c", "79db280cbc755d293ab7fa23a4f9f5c916d3f8c6", "0c5b072dd327cdc2642c041a1c88ee6a019baf15", "a1bf8e9dfb3fe935d913211782edd15699f8ea3d", "fc097eac6ef7aede4231ec7026b1b2884abb545f", "b04de73223a679ca1347c98d6bf0ba230ba9a2fc", "429a3315a0977779be965417349554493230a388", "34a265a5009b5525fef05cec24c1dc7b7e0f52f4", "c669671d18ebbd73a417bea9a2679b74a0672907", "cf33d2ee309074ccfb317a38e1e639139f714448", "7e1821c77c09e2527175011cc248b49ce23e8863", "d54f151d322252b125b88280866074b8c0b52ec2", "49de00876b27f56c55cb3408a4d7625be591a828", "71863011f8d6e5e6ffc30ddf725d28f4feaf218b"]
+revert = []
+untasked = ["03285973b1e0a2af5dc1b76ed1966ddcafe007fe"]
+postponed = []
+removed = []
+at = 2026-12-22T16:41:59Z
+
+[[release_started]]
+key = "01MAFXYV97KK9SJA3BV6TT825G"
+member = "dt-config"
+main = "f1c532c70c774d56d4d001a6e668db15d42e525a"
+approved = ["bf52e203d6281c8633f23bfe7b0fc83d43db84a5", "851b274b611cfd15ef931e4a48ff4dde3eeec691", "a5b714ba9d18b7de47a3938086637957824a5797", "1962a168a518bcd7aefecd25ac4f3438cbb7b014", "cc25b347ee589dc39df459daec8da63cac3428eb", "1fb6dc989c930951a82e236a9eda403b01c7dfbb", "d9d72206e3e7ffc7120a872cd61a5d014c108c04", "d48ec7cd683316d94aa261896bbc6f3d0ad24abf"]
+revert = []
+untasked = ["607e3558e8c51faf76ec4f221043abba55a0ab6d"]
+postponed = []
+removed = []
+at = 2026-12-22T22:28:53Z
+
+[[release_started]]
+key = "01MAK9WKHEN4YJMZFG9ENKKVBD"
+member = "dt-office"
+main = "6f015bc8a38cf70d7c3851882e4ec8dfd78927ab"
+approved = ["d3e7167091889173d778e8d34591037300d11d7a", "487169129d009f6a4a246cc430a087deb76ca7bf", "af469345d8c10a7e51cea3df1c5cea290b0b23dc", "6accbf8a5dd6ee6b4196e3fbd0a3740fe69bbd0a", "36fc9ac55b1f0c8c33a4f7f7fdaac39952e8cac4", "4f26ad0f523556da888920a47eb71db129fe0434", "e9696200deb95ac3dff66a5d59dbeaf60e523723", "6dad73526c54a8bf1c6c376d2577a2a974f53085", "11345a52c1df7a2bd772224c0cd3f1fb2893ed5e", "6929d25b822e6d0f39bdfb9d4942881dbb0635ec", "5663622f06ad57b8867b3ef9e826bf63bd3fe2a0", "6136daabf3be263812c0a320056191f702f5a839", "1c1688a9f686f4ec528af1f1d2366882502956bf", "39a6422ae76d6710f0f3792bc9d9295ba23678e4", "a3ea4f34327fc271ab6e7d24f97c09375fcf538e", "19b9c2acf1c9961178b32f7696f8b9244d927e88", "79e5638c0b78bf6c6a2e207e95212f9674ad82b0", "e539bf179d66733cdb68459cda742ae095704cbc", "33b50a8614a737f3734fe5ddc5bedd544eec3528", "a25b90f8aefe244149d60852a34f46d1faf8c770", "caf5609b04cd04e50f8bb4923f7e2dfe42ec45a5", "0b017a111ed4a594b9677cc591069a655f3e2939", "d967f29e4a71ff5941b97cca2f89afedeb8fd595", "17a91ac66f45b8e46c85992a21051b7a88990e59", "39d083f1b955c4b0b602be10b15db639ffa2871c", "0c875f693cf13ecfdc222bcd0e34d7fa0d626830", "9dc794f897da38157b83bfcad5d8d45866da5228", "63957a1f9f4ba58565e7b62b0eaa63ddb8e03d01", "88e21f9de6a0a579d7d2b12839a0d564b39ae2c3", "fd0406409dfaaa4ed0bfd4b09ae9733213b235e0", "0829f2332940d80fc291a033670121b50638d2b0", "693929b33f604fff4d9ed6fc4636382bce07649c", "d213eed3c96738c512536860fe49d71902d88eab", "4c59f87fb5a5b2fd0865e519cfcc4ee60e0df71e", "d4666297c75cb5794205d87ef0137ef321513580"]
+revert = ["16e72e875d4688f0da27459873fc4205f859e056", "d1bb9c66d73d064d0a666c1b0c959a5c6a6ead8c", "248a2c574174c11394bee065b31ab2419929df73", "573f81bd127104c35ea38cba3395a367972ae249", "cbec0a3e0494a572d746080b6d57a4f0e829f5df", "72d2ff1f4373748fc4957746bb2e04318d059f0d", "b4856172c0acf20888c2fe2843c0eef16ffaf82d", "1a8315fdbfff993ecc8484be2659a858d4581e56", "080676ca88b82d8e4900975fc8dd2fbe8aae97fa", "545f9d4d522a0c4e60f7e4c2d73cc60b64f82f11", "62c8a599839681bc07ab82591383f6b16d8a4185", "7d137892d106d3c09fdbc7e89c7f7337e6a7f8fe", "987712f411c593d532cef106a8f6554dd5087252", "716a7b310a8b662704cff670a3246d03bb45cba7", "3aeaf82dd2a849e35d93afedc7701c81f79dc4ec", "f02fc1a191bedff58e060017964bb399ae77aadf", "cba09cf36f3a76e919de09fec6a543cb05dcb717", "394655123a41cc47998f565b92b69161f8409fef", "85dee25b63e86ade368b3fe1a9c504ebc336b572", "eb52298c3b2491a95d3a90c09ef5ac1a9e87b0ba"]
+untasked = ["a7c03abdcda76f230b1c4fda312effa4031e7bbf"]
+postponed = ["DT-OFFICE-TASK-0138", "DT-OFFICE-TASK-0146"]
+removed = []
+at = 2026-12-24T05:55:17Z
+
+[[release_started]]
+key = "01MAKAC7P2Y69NNRAARVQ8W7BB"
+member = "dt-office"
+main = "6f015bc8a38cf70d7c3851882e4ec8dfd78927ab"
+approved = ["486c2c7053686e51d7e06ffe6c7cb219bb50743e", "3efe2fff2f34b6b96abc1317d6f7c4f5c91e0ed6", "d3e7167091889173d778e8d34591037300d11d7a", "487169129d009f6a4a246cc430a087deb76ca7bf", "af469345d8c10a7e51cea3df1c5cea290b0b23dc", "6accbf8a5dd6ee6b4196e3fbd0a3740fe69bbd0a", "36fc9ac55b1f0c8c33a4f7f7fdaac39952e8cac4", "4f26ad0f523556da888920a47eb71db129fe0434", "e9696200deb95ac3dff66a5d59dbeaf60e523723", "6dad73526c54a8bf1c6c376d2577a2a974f53085", "11345a52c1df7a2bd772224c0cd3f1fb2893ed5e", "6929d25b822e6d0f39bdfb9d4942881dbb0635ec", "5663622f06ad57b8867b3ef9e826bf63bd3fe2a0", "6136daabf3be263812c0a320056191f702f5a839", "1c1688a9f686f4ec528af1f1d2366882502956bf", "39a6422ae76d6710f0f3792bc9d9295ba23678e4", "a3ea4f34327fc271ab6e7d24f97c09375fcf538e", "19b9c2acf1c9961178b32f7696f8b9244d927e88", "79e5638c0b78bf6c6a2e207e95212f9674ad82b0", "e539bf179d66733cdb68459cda742ae095704cbc", "33b50a8614a737f3734fe5ddc5bedd544eec3528", "a25b90f8aefe244149d60852a34f46d1faf8c770", "caf5609b04cd04e50f8bb4923f7e2dfe42ec45a5", "0b017a111ed4a594b9677cc591069a655f3e2939", "d967f29e4a71ff5941b97cca2f89afedeb8fd595", "17a91ac66f45b8e46c85992a21051b7a88990e59", "39d083f1b955c4b0b602be10b15db639ffa2871c", "0c875f693cf13ecfdc222bcd0e34d7fa0d626830", "9dc794f897da38157b83bfcad5d8d45866da5228", "63957a1f9f4ba58565e7b62b0eaa63ddb8e03d01", "88e21f9de6a0a579d7d2b12839a0d564b39ae2c3", "fd0406409dfaaa4ed0bfd4b09ae9733213b235e0", "0829f2332940d80fc291a033670121b50638d2b0", "693929b33f604fff4d9ed6fc4636382bce07649c", "d213eed3c96738c512536860fe49d71902d88eab", "4c59f87fb5a5b2fd0865e519cfcc4ee60e0df71e", "d4666297c75cb5794205d87ef0137ef321513580"]
+revert = ["16e72e875d4688f0da27459873fc4205f859e056", "d1bb9c66d73d064d0a666c1b0c959a5c6a6ead8c", "248a2c574174c11394bee065b31ab2419929df73", "cbec0a3e0494a572d746080b6d57a4f0e829f5df", "72d2ff1f4373748fc4957746bb2e04318d059f0d", "b4856172c0acf20888c2fe2843c0eef16ffaf82d", "1a8315fdbfff993ecc8484be2659a858d4581e56", "080676ca88b82d8e4900975fc8dd2fbe8aae97fa", "545f9d4d522a0c4e60f7e4c2d73cc60b64f82f11", "62c8a599839681bc07ab82591383f6b16d8a4185", "7d137892d106d3c09fdbc7e89c7f7337e6a7f8fe", "987712f411c593d532cef106a8f6554dd5087252", "716a7b310a8b662704cff670a3246d03bb45cba7", "3aeaf82dd2a849e35d93afedc7701c81f79dc4ec", "f02fc1a191bedff58e060017964bb399ae77aadf", "cba09cf36f3a76e919de09fec6a543cb05dcb717", "394655123a41cc47998f565b92b69161f8409fef", "85dee25b63e86ade368b3fe1a9c504ebc336b572", "eb52298c3b2491a95d3a90c09ef5ac1a9e87b0ba"]
+untasked = ["a7c03abdcda76f230b1c4fda312effa4031e7bbf"]
+postponed = ["DT-OFFICE-TASK-0138", "DT-OFFICE-TASK-0146"]
+removed = []
+at = 2026-12-24T06:03:17Z
+
+[[release_started]]
+key = "01MAKARVWF4HH843F5E14BYW5B"
+member = "dt-office"
+main = "6f015bc8a38cf70d7c3851882e4ec8dfd78927ab"
+approved = ["dc0de349ed2317190e52eb4178b16e21dd4e8e9b", "87d8eca7c63b05cd188a14099ab81f5bca33cc5a", "486c2c7053686e51d7e06ffe6c7cb219bb50743e", "3efe2fff2f34b6b96abc1317d6f7c4f5c91e0ed6", "d3e7167091889173d778e8d34591037300d11d7a", "487169129d009f6a4a246cc430a087deb76ca7bf", "af469345d8c10a7e51cea3df1c5cea290b0b23dc", "6accbf8a5dd6ee6b4196e3fbd0a3740fe69bbd0a", "36fc9ac55b1f0c8c33a4f7f7fdaac39952e8cac4", "4f26ad0f523556da888920a47eb71db129fe0434", "e9696200deb95ac3dff66a5d59dbeaf60e523723", "6dad73526c54a8bf1c6c376d2577a2a974f53085", "11345a52c1df7a2bd772224c0cd3f1fb2893ed5e", "6929d25b822e6d0f39bdfb9d4942881dbb0635ec", "5663622f06ad57b8867b3ef9e826bf63bd3fe2a0", "6136daabf3be263812c0a320056191f702f5a839", "1c1688a9f686f4ec528af1f1d2366882502956bf", "39a6422ae76d6710f0f3792bc9d9295ba23678e4", "a3ea4f34327fc271ab6e7d24f97c09375fcf538e", "19b9c2acf1c9961178b32f7696f8b9244d927e88", "79e5638c0b78bf6c6a2e207e95212f9674ad82b0", "e539bf179d66733cdb68459cda742ae095704cbc", "33b50a8614a737f3734fe5ddc5bedd544eec3528", "a25b90f8aefe244149d60852a34f46d1faf8c770", "caf5609b04cd04e50f8bb4923f7e2dfe42ec45a5", "0b017a111ed4a594b9677cc591069a655f3e2939", "d967f29e4a71ff5941b97cca2f89afedeb8fd595", "17a91ac66f45b8e46c85992a21051b7a88990e59", "39d083f1b955c4b0b602be10b15db639ffa2871c", "0c875f693cf13ecfdc222bcd0e34d7fa0d626830", "9dc794f897da38157b83bfcad5d8d45866da5228", "63957a1f9f4ba58565e7b62b0eaa63ddb8e03d01", "88e21f9de6a0a579d7d2b12839a0d564b39ae2c3", "fd0406409dfaaa4ed0bfd4b09ae9733213b235e0", "0829f2332940d80fc291a033670121b50638d2b0", "693929b33f604fff4d9ed6fc4636382bce07649c", "d213eed3c96738c512536860fe49d71902d88eab", "4c59f87fb5a5b2fd0865e519cfcc4ee60e0df71e", "d4666297c75cb5794205d87ef0137ef321513580"]
+revert = ["16e72e875d4688f0da27459873fc4205f859e056", "d1bb9c66d73d064d0a666c1b0c959a5c6a6ead8c"]
+untasked = ["a7c03abdcda76f230b1c4fda312effa4031e7bbf"]
+postponed = ["DT-OFFICE-TASK-0138", "DT-OFFICE-TASK-0146"]
+removed = []
+at = 2026-12-24T06:10:43Z
+
+[[release_started]]
+key = "01MAKRR28MXR9CEXR27VSRV63Y"
+member = "dt-config"
+main = "d07f2fb0a5902e948c5e77b8a84e2c860d986b47"
+approved = ["d20634c25b08ebfadf3042621a55fbb04eaaa0a9", "bdd0e8ae09163ae4fe378c58d1baacc02e00e6e3", "3994be141c48055aa83b2fcdce89cda3726707aa", "06f04524e374b9e6fe3763a4978a0b99b8d6991b", "bdd0e8ae09163ae4fe378c58d1baacc02e00e6e3", "8ffa80931a43aaeaf8fea9669e5c797adfdd28e6"]
+revert = []
+untasked = ["a06415d098e7a8a421251f81e7895a55071aba18"]
+postponed = []
+removed = []
+at = 2026-12-24T10:14:42Z
+
+[[release_started]]
+key = "01MANHC25WT93J2ECGED7V5FV8"
+member = "dt-office"
+main = "2bfd9da7706eca40e36b201ad94f30fbb6235ec0"
+approved = ["ce56dd2e8639503c6079ed966040dd82440d739d", "ad703c7dfc94f28e53b198ca93099fc9d9128ac3", "3be7f7a7d8e8339bf011d5460460d476ad5752c4"]
+revert = []
+untasked = ["bd0dfc6da283ba93ec00716626481212c07ba926"]
+postponed = ["DT-OFFICE-TASK-0138", "DT-OFFICE-TASK-0146"]
+removed = []
+at = 2026-12-25T02:43:28Z
+
+[[release_started]]
+key = "01MAPSX6E35E05YGY89F1FHYPB"
+member = "dt-workspace"
+main = "43095e06e5d088fe0467aca2fedd5175ee4ec1fa"
+approved = ["d78f763e375f69f32e827c013fad0d8d064be554", "1553c0f81d8ea014fabc4124c50ffb088bd484f5", "693646b6c02303ebc7f2de4d401158c7d1fe6f25", "f830cd6cedeb2a27ddfb18fe27762048b20001db", "fef9712944ec11629687cce6cf33b5867cd89f24", "438a6b22ea9ec1e4bfda226154fb174c3f57ce8f", "a8fdfbfdd213f12ea693514e0287485ced91915a", "83603b4e98e839158821f70092da233f20c2c927", "8703887614a7cd5fe2e1fa1feeccb017307a17b8", "7f947b31c01ace7ae2b46e131efee6dda214b108", "22141c7b1c7b2889097ac263230d07c07d74af0e", "69b581236c70989f10a5b66cb75ec573b8dc0274", "05e66234b346e1958a5c27e8ce2b84e5b801c8b1", "3bc6ac0e911b00970d16c7a4f6d7c00842538e06", "4e3310188c8f43109711ecc88f27050b4d9a60b9", "d462ff8fa6a850350205b2ffd7e3d4d653441575", "05ed08f26880110f5e86a8596eec2e4d9bb3674b", "d2c3baf7fad598c4fe452e2f71b501c12725d880", "cce3ba49951a8efa690527317410bc7fe3571d0d", "a6b1fb5f8d4bc0ab91f37eca1f422f3d5835665a", "18c057ca905b69839b7b2b7dc299ae4269dc07b9", "4d099002690f707f1057c9e5eb5d5064aebb6a60", "5cde7977543250197554750f86e963033c7e23d3", "6fd1bea22fd30d7cfd7073759dd1598c7a9c06f0", "0ae8e02fdd5244a774d6b35c7bb9882d818cfad9", "1133a30e6fda7f7eca2edc590884d5e6ba8207d8", "4f1b2034b7f3797e0e449eff12c5ce6d8ada49ce", "aa30dfc8918cb78da958a3c19df59df25ddca61a", "52759b2ed509470d54c71bc434563d264151d04f", "633ddbe262ec7a362798cb9977ba73677317db4a", "d6ce888949f89db394a46e179208345148e3a35d", "8efe29db792e621af5921e8285f46c6138a62042", "947e76ef8172432b123898e2b6d0aaf050ba7f1e", "97935c6020b12db8ffd5e52c9bd2461da4428677", "336a56627a65773e36ac659ace038d1a4449b441", "2b180ba737639aafc819e353d17b53b690c25a17", "9a22d816a755ca6fdd7fdd15cdb63df7a2d3eb48", "8543ed2fec87233b60b0bfcb3ea30327f7ef8552", "ca77a0f5aa85948532763c3cc4aee9cffcd4d24d", "3bc4021b739914b81e17318538a274d7a117960d", "c10062f81c1f4cc6a82bf84b0b3a4394dcb248b1", "b4486e2c683d6d6fed5caac5188781621dbebeda", "c8424f869ac222d4df16f4240095896e92eb9948", "fe23988152a07ebb2015ba552bc65179c4b345c8", "bd037ff07777921d18994c92c17b27245ae8d354", "c03f68b5a8d275511edc4d65ee9c85860c23227a", "d48593bd6114191e79099f2e9a2351c42f1eded5", "06a8579c0630a0d18809061c8d5e60f00b011279", "e1a946d2042c29a30f748c14357b0affb3e23cf4", "4b5d551825be86f26881ea3a75567f71d87d0280", "7f899d2e782b5ecd4b8221773267272bace52db6", "fb61c6be319d12b27eedde843722588305aa90c4", "72b8b78c5df49e0383fb8b5ad02d4ecd4970450b", "e7e28f9f8ac1b7316b81ffca8ef3c0bbc6622909", "e6901e42f1fe543126b8a31e5b5b75ae72795bbe", "b8b11f0d544ad18f2023f3bc6c8614dcf101efbf", "6e7d28e3940945217d4f3e9da382d9038b62c7ae", "ae1820f45bd1c267af4b2540ac5599ba6283cfb9", "8bd46193b4a2e9c6faceeaea704c774a5cd014cd", "47d795dcf658dbda10811c7786393840f88637af", "b8b11f0d544ad18f2023f3bc6c8614dcf101efbf", "ae1820f45bd1c267af4b2540ac5599ba6283cfb9", "f44d9a93a8f36f63dd8478dcd4865a1813fb368f", "5449e0cbb4b97f5ff7f18a84b37641358ecce031", "833676507d23c55e07e601c293fd1650a83d1c30", "01adb50d2816b3bdf85dd4df71c644287b2a5b12", "821294a0ffca2e2385b1b0f33187df1931bf9697", "79bf05b2a614047045bf4409ccdef9fbe987ab5d", "f07414b5fdc684f29c2c0162024ca6bdba623a0a", "5c162c2f4ab2eff065db742944a5611476bfd111", "df6990502047cca642cca0506e04a29301e99271", "1e70345aaf0ceacf7c4ba764b2d01a4af2f102f7", "c9aaefd2f74b335c5947a727f6b3c0b3aa032bf0", "ef0381373487d8061c1b7fa7d16c3b2e96656705", "54ad8d2ae985494836259793d9e7aaa0760eb324", "a68e0e926b9b567c6b24236327ddf394383c8952", "6a8243cb20173792c5d0f59ae9d9de169ececa02", "fc023d4e05c774e857b5f1f8e6a54d438f7796df", "4f70857f4e71a505d5b81ad060089e62951fa6e5", "596195968eddf85636ac255f915aa72615ea9801", "b15503657b85902791919428871c834adfc2ad8e", "48cbb999e35b4cd58f7df4a7b6c078c0bcb367cf", "a33291d44fb6d11291f143c8ddad499da3ad2a95", "9959114fc732205e36cc900cfa0cb93c097fc0bf", "be34932ec116d19385d59cc7835f9a77d1392331", "6dadcfe12d8af0e1b34d7a6f6061bf3df21a6fcd", "4b8f87b4266bfd99b28fee7fbc0039f4c9b7cffb", "29b1b014c4dbf23bb35c536bc676dd2617753fd9", "f94f9a9c9e4b425bb5306e60f7469aa3c5c9a4b9", "6833a53e64e470432b7241c64ec07430190d33c7", "ad903e36e74aa4f726e476a8e582d2ae7072d5f8", "e0d7f1649dd088ea46d7f65c300fe9ee695b7caf", "0847be4dfc7edfe71be34159d1045fbc0aec6381", "8988524fdcfc561623688c9fe2033811161501ac", "a81d9153de3da7d514997496b837cbe18ed8a47c", "78112a14b6475fed5b026e64ae145204a3d250fc", "dd4e48b1fc67c931e3e66ca211ccee5b41636db7", "64d98839087e07039d5788af878183e8e4080017", "474a18fcbf5708204a2e19bde1041f2edcad0011", "23607a4b2ff0da82b582f8e9774c5cc805bacdaa", "0a2466240028f7829ca666e939e2378a5ee41f47", "679b9abe571608abec048ff1bce48041772c1044", "8482c30f6753e47947a15c191a9390865323cc1a", "3873d19a0ea9345d90b83b1043851eed4eefbb44", "27a0ac3c47c816615be8ef2459834c2b3754c283", "464505ce093663dc46ae1ec78ba167daad3a412f", "870bf7ee5b95d573afb6185a3f247501b3a7a4d4", "8c3ad3aa56c1d4c8d307550cae5d79b30b9e7eb1", "fe205731cb7ad26c7836c59e2ec4e8ad9ff5943f", "e486193525f951faec7855fa040a3069c7f4aacb", "09e9975618600e5c95f148c10bf82d34b39ca576", "b90a726d8c840235720c847eae1ce3ae30e1db05", "9a7b1ee7c436246ba5b31a9674447c0a48e210db", "80c5ab3ec5ae3be8b2d16ca23b0280a52287e320", "e0db0a535abd345b95682946b9fe072e5cf285f9", "55f4a17e33d63ffe6065870a7c038b6c9a9cb7fe", "264746cfae304626bb791342c7fb71657f649a57", "bef23f247eec4c89def6cce240c4b22f1b8fcea4", "ad4af9173a5f0fd1823d94de0b8eb94a18581473", "6889c79b2fe22065c1141da09c8d8b76138feb10", "b14c6c7148c59c07273e6be646d33710bfc75e79", "7dc888f807e3bf8bf366d99be1bc0836ff568f90", "bda40508fef46dc2cdb2e1b3b8a32039012bbcde", "1eaf7905a24229d3ddd034215b9b23602c8bd94e", "f0a195f40b8b89f3013776f35da3124f5c2fb2fc", "11cd85aaa4cedbaa569aa4f922ac3bde90fa16e1", "d251883766236770f0a908d8733646491cf86b87", "f62f48cb23567324cc789a6d2e9d95f81df2dab7", "404bbbadbb387bc53f92157c01c99c0adc7d0287", "44640d91a1593b4a77de2388b21768401cc9238e", "d908475cc9b59d0ba832390e319c6d4245d43112", "9981fb49add55d177b83d9adb9fd81c648ace914", "37c4be5548cb1b723b04e606c7688e1b34c975ea", "2739a59203885d4cdd6f19360553b716cc91ad9d", "818a09c7205c4d882ea24c2b8acf640a2873d08f", "1827e684a6fcb2d1a38acb64c40e6e2a55b5689a", "1976ea425d5e8175369fa7eb202fbdcebedb63dc", "5241611ed66ddcd54bad0ccdb86cb5164b63b73d", "44640d91a1593b4a77de2388b21768401cc9238e", "9ec6c2a6ee09b9f8fd2fcbed8f470ed0e40ed7e4", "fb216e6f53f2ecd6edb827caea3d02f5934f3c60", "479500e2e809a14d33cce5dd115bb8c1f81a98a0", "377ef5ff372a38b1f9804a98d21f91f4163a051f", "79b1b725a557a5e4ecb87d3d80f9b27cca443e15", "dd33f876113dcc9d38bcc1bb73a51675dc7ba4b9", "2a3f426ff30bbc2cb55b1ac923fa34770ca3ba9c", "8393e720402c62f47f94eefb7bf0efe684aac47b", "c70affe859cfe4994fa60cc6e9059f68ae663053", "a30b6dfe95cfad8d89e06e9a460d6f30fee256bf", "d780e56af91e60eae17caf3b8e9c6da9ad526109", "82701ff14638381ea0bcf99583fc2cd2b5825dd4", "2a01893c3e621a3e1faeacfdc1b75b2a6a9caeb5", "5f2f43c1d85ea3bfba2b36a0a4d51dd15dbec6e8", "1f31d4e6843f57c994efc4ac9513845b55a99d47", "bda9a714dce173d63cfa2507064c6e780896dbe9", "6ffd4861ee993a9d7c63ebd9df211d03b4fa7a22", "12e821ee2e6f21c5b6fcde28c681b6658878885e", "377cbacd86eddb08a6225b0f27ef0e233fb440d9", "254aa6b153012e0b088fed5685d0bb330632b0db", "b8d0198913803b1be34986335bb40b33dc02aa58", "918aacb79535e4062897d2cff358b01bbca710e7", "a70d2831dbf214a6e4c9414918ff5cb6d196e748", "7fa29ed037ff19b5b12b31aec278ade8ced0fc51", "9fef442713cc335e9a91155154a6a79c19f3e69a", "0b491419a2f04e3f368fd7d0de04911d81961556", "7e2713c4f5e41451812a0d06a6ca6ee3775cf545", "c4dce812e0c3592034400d717c477ffe268c565b", "8c6faebd88bf7932d8a47a93afb911d30fdadf1c", "02285ae3d26f2dfbede9ff87f3932422c15dfbf4", "dc637bd673f9076bf320d4b6aa73cf25882b2ff1", "466c225d678e6f5ecae3743e58c14e3c817c6233", "f1d7a01999c5b82525b21efbe58be8a6d1faa354", "e582f46cc205324d5905562cb19b8085ec861753", "dcbccb9f4aafcc59d3502351ed88cd19df7e28d8", "df484fce5eb62b07d84c7d654a92396788ad7f73", "ee475e8b0b7d6e03bd0891f18eaf9c55a9aae3b6", "0ae1a5b0ddbf53cd11b412f4136c8de5a406bc94", "c6e8ba557cb36eaa8c0d095cf412912a6111889d", "3e7a9ee70551e71d857940098aa56a8039d48f7e", "65acedc054169e6339ea0f4ec5b95a70500dd55c", "ccce6bb1747f6e15c70f7afe70a72b6589e8f045", "f4fe33870a324fb73db1d51d3bbe6a10db8d060d", "1cfa4fb3a6f9632b4677e400ab6194d664c14505", "d346c4265ef2cee6a1249084de432fa976f3aad8", "5d787d7efe4ed23e5c1f02d9253106dbe861ebc2", "4af83fac3b275185c5df892c700769744e4b6efd", "65b4d78a4a5cb93e9ee056319ed01e35170b78a0", "5a06d507147b5ac069e0ffb46a6a84f2d1ada51f", "3f1d3d7e76c6a5fb7b1cf183613a79a4af725136", "c4b8bc40509d22160803bbc630977d549cddff2e", "b6940c9368f06a0c568264e366abdb52f7a77ee6", "711db755532fd911e8f7812af9958e1bc297b843", "9281ea8d08480bf4b630543c60a9a500989cbbd1", "297d2601e55e92b41bb9e70b31e29b9425dbc4f7", "55a29c6c3875f54ca9ae86a035fc88e83f61fb95", "9ec30c274ba98e2cb3cddccd9c4dd21937e1ce8b", "fc7762913495a1e0208ddf3ec278a04d78009add", "c8f19846962d40826fc327a663a2623bd578373b", "528fd61449623d4f9a91225525ee2858f10b1a47", "26a7a014d92457ab2782a095ebaba0bf6d13d9ba", "03fa0ae49500069fd4ddc6df78a45d3bfc9b8b30", "8ade899aa4c981e04dac33b53e797f490973dbd9", "0f4e3955b1fc2be822294ab2072437876ce26d1c", "1536213b7074186b7cc7e8e474b0a0d951c94fe8", "b9a75059707edd839d091653aaa597f62df90ba2", "95814abb822764507d0dccdb227ca21f104fa59a", "038bc8fe836dc3585a43c31a1e9e87cae5e966ec", "24505632c07f438a7805ea70c37a17da40c4f65c", "fb47e78e9f5bbdb9b4966c56e92ec769bd812db6", "88585eca3bc2e468949d0391a56f2fefd5546bc7", "a4de766d07856b63d4ea260af853848acf0234e6", "9e5fa6de39f99e6b4298ca56ba3eb4a7d1c1655a", "6e3684966e06f4965fade9d87714e97f4a4622c0", "bc09e176058476cc4c9b4071e37864a3589b07fa", "da96bfe19ce9d7a25ef88088d17ec8d6a0c81323", "1d19c584071c9f2dd685b63a525dce13cc451acf"]
+revert = []
+untasked = ["85d7da954b31b1161b5c09eb2de37560284b326e"]
+postponed = ["DT-WORKSPACE-TASK-0842"]
+removed = []
+at = 2026-12-25T14:32:14Z
+
+[[release_started]]
+key = "01MAPTK7CHZ69ABYTPSPQA1SYF"
+member = "dt-secrets"
+main = "c383673dbf4f6dd79376ec8edc754bcf3f2e62af"
+approved = ["bebe9bc1c944a4549e21bfae44f6fe62e6c4b546", "cbaec6bd0a5a7b617062f3ecbe833ca12b91c346", "388ff7b1f89ebfc5704164e530efa1c4bc8e41b7", "c6b9b297cf017438ba7903f60ccfdf9d848c091a", "f3a12f8d355a0badb2fec81311d04a5b8d1e28a8", "3f26491e2c4dcbf60fedc625842a9dacec4e6e28", "e78beb2c822fb9cf58499be2c204b6d63d25b5ce", "fdca4dac4a9abc1a89c3745ca6b313978de4e47a", "5f52e48328829084accd96a654eff5ad46f512fc", "049dc73aec65ab1ff41ce64b94f69d25624b29e5", "f5f5b0922a091bc0c1d0b2eef0d851260e7760dc", "c4f0b5703f32a83f713922e1b5e7d6fd334b22c1", "59412fb29c8b7c6e6c474db597ed966a3a06654c", "1c69f9bf488daaa3918aa1970b2bb9daaf358351", "24c0bab4942fe7dae00afa70b68a92401321f07a", "d0c16e5f074754979a1b3ae37925d37523da4b6a", "845825c9ff3b653ee8d5757bb06230edcd5fc123", "1c71249f8d0d848ca23167adc4ac90fd1304def5", "e9a777ba50f4b06c3c1020c4af9d6386d5d77742", "2fe1f7c5c408405b2c61abf5829f35743ca8d652", "932cfcaafd692f0986e88e8618a1a82797d23e30", "45bbb829a912e55084a9e81cee0b79f0aba6753b", "b5d19c89897c6bfc8c24b6ae263056cf8820e3e7", "3da8b2083542677341f5f83b504b1f887b7a78f5", "8c08378b44401d03f2e0d5630a59dc4e785b4d30", "3a1c0e674d824f0d972965037e95b734b48693cc", "d43af15dd1d796ba3e58696a9d86c7d0d7ad1b79", "983a55228054c6b59f621c57de6470882c9bbee4", "c2699b1a39b2003560670176cace3e3f0e6bbac6", "eb6aa4fc674df37d805c21e0b4849dc549a951e6", "3fc39def68cbfc192ff077385e8767c111c3184e", "d668a5c8a35f55d1138cb4419661d517b35b05fe", "d8ddc624af8de1f1863852f15c1da972d31f40fd", "b2e19caaa0bd9242ebe9b7694cdbb3124be222b7", "fa9cb6a2b6ad0f9bcc155181ea68d4de37bddf03", "1a873951ac07c6fd7950ea028e5bc8d6a64c5476", "918f6cd04902a849b53444cc2eb862a1a03795c8", "79dc54e229f115246a90a48a88d593c62e6909ec", "31d79ae055bdc55e3b894e77cae9a151f615811f", "e78beb2c822fb9cf58499be2c204b6d63d25b5ce", "584e6537c08f922639c7f77c35cb4ff107293cc4", "8292571ab9784f646d931f54606b8094d2fe4d15", "6fd9d1551af9db2566056d649bb3999ee490a2fb", "b6190842e22cd3a23bf175ee3275e7c9b155513a", "7870985406460e9cf09b33f42da269c638460f68", "121ca0ac89d18f91866a7a94123d17d7d98940c1", "b545f903f8705d10e62429f42cd8564845767313", "771fbcc6fd72f5f84e9c0fdf15c2fdfa00c96e13", "d68ef423f3013ab42412fac70279c64a4301dbf2", "83e01f738d8f4c0bbc9dd3c55e41f3b47c3bcbf2", "40bdcfcaefcbde9edc211b48799fc0246159b416", "d2a0b4da790539306ba72db5ab3b5bd8f777e607", "c5eec0e1210ee84b42c2b1417feb13cdbd767e2e", "bfd94007fbf57602bca8376e9dedadcae5b61d3c", "94b16f6078eb0ad324ed623bff75398fa3a12bf5", "cea379323d1082358d8735c82d44055bb1a459ad", "e5dead04b44197c1a059954898ca87ba1c9b543e", "859931354444f1aead1b9d8adbe1d45cb61c98d6"]
+revert = ["33053e05d9c19ce71741956eede40dfdd6321386"]
+untasked = ["b946f274311cca062a0665d7ae89289c26f431c1"]
+postponed = []
+removed = []
+at = 2026-12-25T14:44:29Z
+
+[[release_started]]
+key = "01MAQJQ8A7WMW42BAEEZ9ZFJQX"
+member = "dt-secrets"
+main = "c383673dbf4f6dd79376ec8edc754bcf3f2e62af"
+approved = ["bebe9bc1c944a4549e21bfae44f6fe62e6c4b546", "cbaec6bd0a5a7b617062f3ecbe833ca12b91c346", "388ff7b1f89ebfc5704164e530efa1c4bc8e41b7", "c6b9b297cf017438ba7903f60ccfdf9d848c091a", "f3a12f8d355a0badb2fec81311d04a5b8d1e28a8", "3f26491e2c4dcbf60fedc625842a9dacec4e6e28", "e78beb2c822fb9cf58499be2c204b6d63d25b5ce", "fdca4dac4a9abc1a89c3745ca6b313978de4e47a", "5f52e48328829084accd96a654eff5ad46f512fc", "049dc73aec65ab1ff41ce64b94f69d25624b29e5", "f5f5b0922a091bc0c1d0b2eef0d851260e7760dc", "c4f0b5703f32a83f713922e1b5e7d6fd334b22c1", "59412fb29c8b7c6e6c474db597ed966a3a06654c", "1c69f9bf488daaa3918aa1970b2bb9daaf358351", "24c0bab4942fe7dae00afa70b68a92401321f07a", "d0c16e5f074754979a1b3ae37925d37523da4b6a", "845825c9ff3b653ee8d5757bb06230edcd5fc123", "1c71249f8d0d848ca23167adc4ac90fd1304def5", "e9a777ba50f4b06c3c1020c4af9d6386d5d77742", "2fe1f7c5c408405b2c61abf5829f35743ca8d652", "932cfcaafd692f0986e88e8618a1a82797d23e30", "45bbb829a912e55084a9e81cee0b79f0aba6753b", "b5d19c89897c6bfc8c24b6ae263056cf8820e3e7", "3da8b2083542677341f5f83b504b1f887b7a78f5", "8c08378b44401d03f2e0d5630a59dc4e785b4d30", "3a1c0e674d824f0d972965037e95b734b48693cc", "d43af15dd1d796ba3e58696a9d86c7d0d7ad1b79", "983a55228054c6b59f621c57de6470882c9bbee4", "c2699b1a39b2003560670176cace3e3f0e6bbac6", "eb6aa4fc674df37d805c21e0b4849dc549a951e6", "3fc39def68cbfc192ff077385e8767c111c3184e", "d668a5c8a35f55d1138cb4419661d517b35b05fe", "d8ddc624af8de1f1863852f15c1da972d31f40fd", "b2e19caaa0bd9242ebe9b7694cdbb3124be222b7", "fa9cb6a2b6ad0f9bcc155181ea68d4de37bddf03", "1a873951ac07c6fd7950ea028e5bc8d6a64c5476", "918f6cd04902a849b53444cc2eb862a1a03795c8", "79dc54e229f115246a90a48a88d593c62e6909ec", "31d79ae055bdc55e3b894e77cae9a151f615811f", "e78beb2c822fb9cf58499be2c204b6d63d25b5ce", "584e6537c08f922639c7f77c35cb4ff107293cc4", "8292571ab9784f646d931f54606b8094d2fe4d15", "6fd9d1551af9db2566056d649bb3999ee490a2fb", "b6190842e22cd3a23bf175ee3275e7c9b155513a", "7870985406460e9cf09b33f42da269c638460f68", "121ca0ac89d18f91866a7a94123d17d7d98940c1", "b545f903f8705d10e62429f42cd8564845767313", "771fbcc6fd72f5f84e9c0fdf15c2fdfa00c96e13", "d68ef423f3013ab42412fac70279c64a4301dbf2", "83e01f738d8f4c0bbc9dd3c55e41f3b47c3bcbf2", "40bdcfcaefcbde9edc211b48799fc0246159b416", "d2a0b4da790539306ba72db5ab3b5bd8f777e607", "c5eec0e1210ee84b42c2b1417feb13cdbd767e2e", "bfd94007fbf57602bca8376e9dedadcae5b61d3c", "03d426f294c1e7cee1d443bd601b7c99af899104", "33053e05d9c19ce71741956eede40dfdd6321386", "94b16f6078eb0ad324ed623bff75398fa3a12bf5", "cea379323d1082358d8735c82d44055bb1a459ad", "e5dead04b44197c1a059954898ca87ba1c9b543e", "859931354444f1aead1b9d8adbe1d45cb61c98d6"]
+revert = []
+untasked = ["b946f274311cca062a0665d7ae89289c26f431c1"]
+postponed = []
+removed = []
+at = 2026-12-25T21:46:30Z
+
+[[release_started]]
+key = "01MAQQR6A88PMBD9AD2QGQ9A4Z"
+member = "dt-net"
+main = "82268460502082f6ad5fdb581cc5927b4ab2f3ca"
+approved = ["6a2b18dba032a29b0e31fb9192df6780d55124ef", "7d5dafddd11c120a7466f1dbebc845524722d26e", "434a0da6f24d1483988dbb47b02bcadb1f08553c", "633fff98640537caafa0a663cbff649c2ee5ee2a", "3ea60df85b301612cd53157493f50c58c82adb28", "93fa257883bbac530f5f175bb6d6caede5d31973", "df707a9e93a68da82a20e1660018aa5a8f87853b", "09bf769971be3c190ef886069858b8944c17f7da", "787a3da135f569f1cb874388cdc83fa42b34233a", "5b8615263fb10310c649c31a1ced6dd0ce9a81e2", "25bfb514ccf5469c063be22704ecc398ac82445c", "9e0bf3fcc99a6917d4d34acba999d7ba2c70727e", "733555beb22d8f0ae09109f8abeea454d8c095b4", "11c24bef4e31f3cf29b5453b3b7e23330b631eff", "eb915994c4b9922ed2dd51d9dfc5dc5a63e45b85", "095d096511e291dbe14375f1531c1b11bf7b1891", "87ff2b94e9de9048b5bf5b3389d93d38fb5baf1f", "0b438359474affad87e1bd21eb19bc31e750e8ad", "2dc126fe40cd0338cffcd854d15cffe98042011c", "d3a6872010031c6720f27119db42c9cd78bf1c2b", "49dcdd12269c929560970b6ab962b9433cd04b25", "cc8c4d9d4de5ee98573b1b8abd7f4b3749d31be1", "31386a7f30f0b1647c758695276d796ff7b5ed14", "e2730639cde91a882153763e525e6f50cf9e9ba8", "7163079b9ef7f4c8a0ea7928057314238a01daaa", "61e13da832e4c66cd6a09de9d17460f4ff1d65ed", "8705d2396dad549fe2b353c446406075d1c545c1", "e9beb559ed447b1a97a39419244070e8911eb20f", "6889ceb057dc5c534cd0154d83c7c80bb4587358", "2754de8bd2f6d2b470c11183ccb3928051d37fb3", "f47faa855fa982c026838a923b4af49b7004f0d6", "0f122e7eaae788580eba6e23f2ed5fb0c083f98a", "0801c3075bb8862045159ae112d3dbfa8c9ba20a", "a801776bf1f0aa5b0d6f9fbee57bb7e0bbaab141", "b5ee0ba4b8824c574d3b66434d600f2fb58c86fc"]
+revert = ["8d0a194d264eee949051f2414718bd9b37f71c7a"]
+untasked = ["7162e0ef8fc176aacd51b42ab1aabfead6541901"]
+postponed = []
+removed = []
+at = 2026-12-25T23:13:15Z
+
+[[release_started]]
+key = "01MAQT2XAQ70TM0NPZWFTRJDVV"
+member = "dt-net"
+main = "82268460502082f6ad5fdb581cc5927b4ab2f3ca"
+approved = ["6a2b18dba032a29b0e31fb9192df6780d55124ef", "7d5dafddd11c120a7466f1dbebc845524722d26e", "434a0da6f24d1483988dbb47b02bcadb1f08553c", "633fff98640537caafa0a663cbff649c2ee5ee2a", "3ea60df85b301612cd53157493f50c58c82adb28", "93fa257883bbac530f5f175bb6d6caede5d31973", "df707a9e93a68da82a20e1660018aa5a8f87853b", "09bf769971be3c190ef886069858b8944c17f7da", "787a3da135f569f1cb874388cdc83fa42b34233a", "5b8615263fb10310c649c31a1ced6dd0ce9a81e2", "25bfb514ccf5469c063be22704ecc398ac82445c", "9e0bf3fcc99a6917d4d34acba999d7ba2c70727e", "733555beb22d8f0ae09109f8abeea454d8c095b4", "11c24bef4e31f3cf29b5453b3b7e23330b631eff", "eb915994c4b9922ed2dd51d9dfc5dc5a63e45b85", "095d096511e291dbe14375f1531c1b11bf7b1891", "87ff2b94e9de9048b5bf5b3389d93d38fb5baf1f", "0b438359474affad87e1bd21eb19bc31e750e8ad", "2dc126fe40cd0338cffcd854d15cffe98042011c", "d3a6872010031c6720f27119db42c9cd78bf1c2b", "49dcdd12269c929560970b6ab962b9433cd04b25", "cc8c4d9d4de5ee98573b1b8abd7f4b3749d31be1", "31386a7f30f0b1647c758695276d796ff7b5ed14", "e2730639cde91a882153763e525e6f50cf9e9ba8", "7163079b9ef7f4c8a0ea7928057314238a01daaa", "61e13da832e4c66cd6a09de9d17460f4ff1d65ed", "8705d2396dad549fe2b353c446406075d1c545c1", "e9beb559ed447b1a97a39419244070e8911eb20f", "6889ceb057dc5c534cd0154d83c7c80bb4587358", "2754de8bd2f6d2b470c11183ccb3928051d37fb3", "f47faa855fa982c026838a923b4af49b7004f0d6", "0f122e7eaae788580eba6e23f2ed5fb0c083f98a", "d4687e348810d2dd6d0e3918d4e86b3e111cd966", "0801c3075bb8862045159ae112d3dbfa8c9ba20a", "a801776bf1f0aa5b0d6f9fbee57bb7e0bbaab141", "b5ee0ba4b8824c574d3b66434d600f2fb58c86fc"]
+revert = ["8d0a194d264eee949051f2414718bd9b37f71c7a"]
+untasked = ["7162e0ef8fc176aacd51b42ab1aabfead6541901"]
+postponed = []
+removed = []
+at = 2026-12-25T23:53:55Z
+
+[[release_started]]
+key = "01MAQVD6P06121P6149BB7ACBF"
+member = "dt-arkiv"
+main = "07dcde039a0954d7299b26d5236882569c69c659"
+approved = ["b17f9296bcc872daf397951b03b50035aff6f0df", "13182ae6c8126306f2d65fdad1f7fa480136a7cf", "c9d6eb6153cfe89aabdcd78cb1447925dc7eaa7e", "312a983c53be317315a828aa6b027233d290a412", "3b38699cef37f30017885f93264be1b91ac9ea9a", "75e7f273ba775307826140ba54d4e099ad41ea8f", "3d15cb11f90f6d98d53b363758cf5ad60e1d19a4", "639518634f0c53926af9c610e7970b7573f03fe9", "8cc11fd3ccd263c23d6970489aacb725efb1ea8d", "5781fe5141990de5b096a79917ae7404b29749c5", "854d7d7626a544215ce93743a14c37a03a2ac62c", "c185b3665424f6cd18a4c8d7ab48f199b227deae", "efceb11008b3d5ff32e6bd50033daa839cdd0f55", "301f0eb234539a460e4715e1aadaa846cb922143", "19d0fba64576ec52f7d166129b43730fbc8a1710", "2b2abad97cc9d5fa55970d3a5fbf15502f5ad92b", "9a6b5ee4b2402ebb1101a8d06845b1f79cec954d", "6b65667e04bc2e57a7d015c5e6b3c4a878336899", "2d7b2778822c6d123eeac5806cba931f1cc4afcc", "5f430619dfceb8749192192175aa3e1967123d76", "851f17698593aa413d8ea61c58c16e5e0cb31148", "c944ad2baa86bb4ecd4bcceef9af4f2829cf266c", "c1cccb6ae5d66dba61cb88a524394e881478bb1f", "5e0e561772692a87d8e9ef748417b6dc2c1fb1bc", "36598cc09118de919fe52b578d90171c019e4958", "665748bfc72173871323350b28b6093530809eff"]
+revert = []
+untasked = ["b881540fd6a53c04d8310787b478491b1b5a24a8"]
+postponed = []
+removed = []
+at = 2026-12-26T00:17:07Z
+
+[[release_started]]
+key = "01MAQXGMNTH72AB81D3GAGHN3H"
+member = "dt-install"
+main = "c0988796db70a52b777a143d824a439dfa2da7db"
+approved = ["51fe604c2d788d5453406b19bb02e2dcdc383a0d", "49ff9d18405a9dbf528a6c64e3bdbd7f940ef8bc", "634a55f01ec4ff3e8f3cd379704dbcb94e4b4d69", "65ce502112e19b5a9e83f409417295209ec17c61", "8b4a2f0f7419a7921c9bdc21286babe53f0e8d89", "d860048d9084512e954ae704a3cf0a92dd7347f0", "324822f2fcc1f59a5d4021935cdb573cd85734c4", "732bd87b4071f22f7861b8780de4ca70d838d278", "1b5b0fe71f82a23542a263d5f5708cd2ec9a01e8", "669d7b3e15fbe8d9bc52888534fb69a2b621b171", "a231b62dfcd791d8b7031b3d2e57c716d18c8d4c", "9d1a0ca6942ef7825e2549e0dd105572e1aa28ce", "1a872699e408cab990109afc6880cec94fe42699", "41ab8cb33669a357fb6887b8e507534d9ed36b4e", "d0ffc0f6eeb7b37b46e0a9d30d4d0dcf5a4427ff", "a66529a8249fa5e570c5b85e94ccbaf3619ef839", "75598dba521efcdf715758320fe6ba99cd91375c", "f4d3f604ed904cce4efe9d25c505994177df520e"]
+revert = []
+untasked = ["6e59a227cbc870bf8b7578107d60bdbf0eef5898"]
+postponed = []
+removed = []
+at = 2026-12-26T00:54:35Z
+
+[[release_started]]
+key = "01MAR917NWSRJWHN4KMZGAZ8VZ"
+member = "dt-workspace"
+main = "06b6d6cb1c90f32e9fe695783c6d141fecb97e35"
+approved = ["2a06987eb1d37a7d210041a0216632a4cd816903", "47582b2a5faf61b047c7bf31c0fa7a34531c9475", "13ab913d3b26973d5b6f7d0a42d3e0d8f515421d", "98966e756ff2fe19f242ca804ab5c2e76e5cb731", "8557eab06addc5b4f278d8043739e8366a5e84a9", "8c354145a6706258dd64d4e645018b2ce19260b8", "445a78ef8b3e96a1d703dc706e4b4ab7428e6a35", "f182124a0627864ebc80e54c559fd195298199ce", "83088705ace10a0f178ae988e3cb3d4c688c9122"]
+revert = []
+untasked = ["6c1c000a1a7a599842f226af6ff8d74c1f2d4861"]
+postponed = ["DT-WORKSPACE-TASK-0842"]
+removed = []
+at = 2026-12-26T04:16:02Z
+
+[[release_started]]
+key = "01MARCGT620RASKHK0PZ8BADNT"
+member = "dt-desktop"
+main = "5e514f5f8d1222a74b7bd75f7060333201052529"
+approved = ["ec03ce8843cd177d1aa8ef6c452e1ff7d72b69f5", "e3d66de69bf72e7a46545ad3f4efc0bb534bc51c", "954a23840ff54d74dd0b95e9a575a9bf489b13ca", "cbdd0951df0053930afdeb251404d6e1803f5e55", "2391385cfa7aa7cd298c151238313f5e5106e508", "490d97ce156f4c9afd4d1f177ed9a7e262459909", "0cefff25ef81b28ea3ed0be5d2efa9587341e4fd", "0cd76cf48c1100a993a7ea29f9b285ad606ca18c", "fc9f9a5534bf0d72da9a0a66d6817c31c25e2012", "4cfa2a6eb0c1c0ed543d86dbadeaf7989d7c5c83", "18de7f70899e84795593b8935527ebc2a50425c1", "a7ff81ba95e0834b75e76452312a67de927cbd09", "e15f49bf2f66ccf69f731735003e67a22a43ea9d", "6f258aa2a5296f0614e5fd7102c968f1540a2a37", "7f700f57ef325df73241a8ba807220b8b5727a2e", "d79ee64a02040d10ed668a30f72f560203d24d7b", "7113ce71110ce1b943d796cf800cbb01c02169d1", "14390a8ff2e2bbdc44a6c2d1c86a9da7799d94db", "9036d442361be61011eb3774d703ce4e95ff5ece", "704bbfe8dcf644f9a8872737cc28029af662f5e6", "d07cd6d62b857f76f4f7158b9db6c588b2cace05", "c3ffcfe8b1668f9c5ccba96c5e35bed3c4516a76", "57125145067c1b3d7a0f6077f89574ea06a7c1b7", "6633b6e9fa24c92b3c0f2cd93718214aeea80c1e", "2a56c64cef9e4e4cb7e7de5f84e66c08a46b9148", "9f95dc94196bdbdbc19f1179e6e738fcdd90e1e8", "f26062be07b629afce149cf027ddf6775aab2c19", "2ce20c2e9cb396b6956c28cd1e1c9af4ba42d971", "8dd171274487384558ca9ec184cf29a767e3d36e", "2daf65b1f07891e6f75bf90f7f34cc686ab778fe", "5373ab590ee01491446f440e0098112b70027dcd", "42247f7e6a399b91e7b69c5828eea9d967f0720a", "36ccfcf76622f7e7e9fb284b936dce9b8914e857", "092e3550105ca5a51bfcc5c67a0aea31777244c1", "5bd939a12f3a0e9b6ad2f8027fc48cd187b3c7fb", "329b955c3c87f00e1b7345a8318fa10c7b3ea251", "7b13e213b6d6e1c7699936b31eba06516c4c277c", "4355480bdb617ea92ae0732dd5bc97fb70917e9e", "4046031762e231e7277acac2de51d1390056aa1f", "b8810095c3553f900194b1616c95de36766b08ac", "4046031762e231e7277acac2de51d1390056aa1f", "62e24f9d9ae3c7c509256a73d31b01992ee54032", "4046031762e231e7277acac2de51d1390056aa1f", "b76220a12c66faee541e753ba3baf68b1a1b5e63"]
+revert = []
+untasked = ["620b1619762c37054339ba96aa459a2eb5a6918f"]
+postponed = ["DT-DESKTOP-TASK-0429", "DT-DESKTOP-TASK-0430", "DT-DESKTOP-TASK-0431"]
+removed = []
+at = 2026-12-26T05:16:48Z
+
+[[release_started]]
+key = "01MARYTK9REVKWGRSQ92DHHTZP"
+member = "dt-shared"
+main = "488dc2300f68e5432a8bc05c1dcc1b56388f9b6c"
+approved = ["b998313b4f26c68dc3ee138b88b1b3b34a182e98", "f7dee06507e8ad5af4f29f06130b53c14426c77c"]
+revert = []
+untasked = ["11da11d5c27f733d43ca3f70b6e6a1e98acc84b4"]
+postponed = []
+removed = []
+at = 2026-12-26T10:37:25Z
+
+[[release_started]]
+key = "01MAS02N6TAR3PS07JPPD2F79A"
+member = "dt-workspace"
+main = "cc4741952f384f528c3b338ad1d40ca2411dca1d"
+approved = ["2daf97905b0118840b35c43f926cd3dd5318644d", "e3a24e46f50c6aad8d6f8006079281e67f2e8927", "9e669ae35709efa60deb49912a676293f5112173", "14605b5677957ce44a49a0bfd5357b8a1a76dd48"]
+revert = []
+untasked = ["bc8a5059a34f2bca709f3c510390d8df258a8d13"]
+postponed = ["DT-WORKSPACE-TASK-0842"]
+removed = []
+at = 2026-12-26T10:59:15Z
+
+[[release_started]]
+key = "01MAS02RM0TM6RHPQKGYS3PFS5"
+member = "dt-secrets"
+main = "5319e8b827ad8660dc3e9ce9d468c813d9201bec"
+approved = ["320c42eb567d405a9c62499d0a533c072789d4da"]
+revert = []
+untasked = ["43f930e6e52e3ea9af39ea363311fedb28621c37"]
+postponed = []
+removed = []
+at = 2026-12-26T10:59:21Z
+
+[[release_started]]
+key = "01MASHE9X31QB47SQ0S4QBD941"
+member = "dt-workspace"
+main = "2b4196d47482235ce165fdd44a8cde9d5734b37c"
+approved = ["72748163fd9a6360e39851ed06aae91b21448ab2", "f12afcd71280ce6c53eaa0dd179be3536f0ffa49"]
+revert = []
+untasked = ["cf033bc23c19b9353eff36ea4bc48b7441eadff2"]
+postponed = ["DT-WORKSPACE-TASK-0842"]
+removed = []
+at = 2026-12-26T16:02:44Z
+
+[[release_started]]
+key = "01MAW46KXMFDF3C80NQ9124MJK"
+member = "dt-workspace"
+main = "e22ba17c58754ef4735bc4fb00fc906e52ff1a7c"
+approved = ["f1a3fc707de80af7c2df90005c738fa3ebf15df3", "88bd4f68bd8e98a105f3bb837c59b087883241b7", "553054690855779bbe4e65de7b0000084dcba9ac", "c08de36bc5e343c08024486c98ae158468995f0f", "9b0b45a9f7a543b483cb8f25078e85b02c72c089", "5d19bc21f3b0b3405ec6e469d6967b6f7a7458d9", "5ecb421e7be5d1511b44426c499ca32180205161", "bbd665feef0065d36ae51639d0cde07f0f702b8b", "0f03864bf4aa7392af623595ba21291f0b55eb2c", "56c11b5fcd434b0b2ec1bf1fb6a962b11031aefb", "a82391f68afe32c5f889de95997885f7d44875cc", "b6dc1ca7a7ca6c062c54839bb133bb1dca02fab2", "b302fa84c1368a8d0f47387616c3ffa9cd44df26"]
+revert = []
+untasked = ["50cd50b791ab095fb2f79fe82895da18e9e51435"]
+postponed = ["DT-WORKSPACE-TASK-0842"]
+removed = []
+at = 2026-12-27T16:09:01Z
+
+[[release_started]]
+key = "01MAW46P52MGM8FHE8W4H6ENVF"
+member = "dt-install"
+main = "4cabe5a6b238198c156e079c7392e18d9344939b"
+approved = ["4a6523a189d7772ef4c39be19479f8a4548a151e", "6eeea35e42890bc4d4e2c33587d8469f97e0e7d2"]
+revert = []
+untasked = ["232dbead12108dc4ab8167951e6972699a764332"]
+postponed = []
+removed = []
+at = 2026-12-27T16:09:08Z
+
+[[release_started]]
+key = "01MAWBRQNFB4052WY8N5WNCDGD"
+member = "dt-workspace"
+main = "7d853264bbd9f4c059216172df5497dafd3ce5cf"
+approved = ["344813886dbd0cc9d0a6295695c5393da6129063"]
+revert = []
+untasked = ["1a629884006a2e59073960353917f39912e1e5ee"]
+postponed = []
+removed = ["DT-WORKSPACE-TASK-0842"]
+at = 2026-12-27T18:21:18Z
+
+[[release_closed]]
+key = "01MAEFKVG0VHMSHZ5XJD3PQ8PS"
+outcome = "released"
+tag = "v0.42.0"
+tip = "03a35da3862abfe1394f3029c37e59903f15d3d8"
+tell = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-embedded", "dt-lab", "dt-config", "dt-net", "dt-install"]
+at = 2026-12-22T09:03:01Z
+
+[[release_closed]]
+key = "01MAEJVDR9FXQ5DX883CKB6KCY"
+outcome = "released"
+tag = "v0.13.0"
+tip = "6f015bc8a38cf70d7c3851882e4ec8dfd78927ab"
+at = 2026-12-22T09:57:21Z
+
+[[release_closed]]
+key = "01MAFA41RCMQSNKR4P3Q2PHVD4"
+outcome = "released"
+tag = "v0.35.0"
+tip = "488dc2300f68e5432a8bc05c1dcc1b56388f9b6c"
+tell = ["dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-lab", "dt-net", "dt-install"]
+at = 2026-12-22T16:58:29Z
+
+[[release_closed]]
+key = "01MAFXYV97KK9SJA3BV6TT825G"
+outcome = "released"
+tag = "v0.9.0"
+tip = "d07f2fb0a5902e948c5e77b8a84e2c860d986b47"
+at = 2026-12-22T23:31:12Z
+
+[[release_closed]]
+key = "01MAK9WKHEN4YJMZFG9ENKKVBD"
+outcome = "failed"
+why = "its member reported that the release failed: revert (fix on next): the revert of 573f81bd127104c35ea38cba3395a367972ae249 (DT-OFFICE-TASK-0138, postponed) conflicts in records/decisions.md, because the next entry, fd04064 of DT-OFFICE-TASK-0176, follows it directly; it is aborted, the reverts before it are local commits on next, and nothing is pushed. The lead prepares a fix on next and asks the developer for restore-main."
+at = 2026-12-24T05:56:34Z
+
+[[release_closed]]
+key = "01MAKAC7P2Y69NNRAARVQ8W7BB"
+outcome = "failed"
+why = "its member reported that the release failed: revert (fix on next): the revert of 72d2ff1f4373748fc4957746bb2e04318d059f0d (DT-OFFICE-TASK-0138, postponed) conflicts in records/decisions.md with the entries after it; it is aborted, the reverts before it are local commits on next, and nothing is pushed. The lead checks every reverted commit of records/decisions.md and prepares one fix on next."
+at = 2026-12-24T06:04:36Z
+
+[[release_closed]]
+key = "01MAKARVWF4HH843F5E14BYW5B"
+outcome = "released"
+tag = "v0.14.0"
+tip = "2bfd9da7706eca40e36b201ad94f30fbb6235ec0"
+at = 2026-12-24T06:12:00Z
+
+[[release_closed]]
+key = "01MAKRR28MXR9CEXR27VSRV63Y"
+outcome = "released"
+tag = "v0.10.0"
+tip = "48909b52482c82e520e9a076c2160ecefa4059d2"
+at = 2026-12-24T10:41:29Z
+
+[[release_closed]]
+key = "01MANHC25WT93J2ECGED7V5FV8"
+outcome = "released"
+tag = "v0.15.0"
+tip = "64b587eafdc862de37203ec98b70450ab26dd1ed"
+at = 2026-12-25T02:48:04Z
+
+[[release_closed]]
+key = "01MAPSX6E35E05YGY89F1FHYPB"
+outcome = "released"
+tag = "v0.45.0"
+tip = "06b6d6cb1c90f32e9fe695783c6d141fecb97e35"
+tell = ["dt-desktop"]
+at = 2026-12-25T21:25:17Z
+
+[[release_closed]]
+key = "01MAPTK7CHZ69ABYTPSPQA1SYF"
+outcome = "failed"
+why = "its member reported that the release failed: Stopped before step 1 at the developer's answer in this session; nothing on next or main changed. The request reverts 33053e05d9c19ce71741956eede40dfdd6321386, the adoption of skills v0.43.0, which refers to no task, since it was made at the developer's request before its task existed. Without it the new wsctl cannot build the tools profile of dt-secrets. Please run taskctl review assign on the host to assign 33053e0 to DT-SECRETS-TASK-0561, choose 0561 for the release, and make a new release request."
+at = 2026-12-25T21:42:12Z
+
+[[release_closed]]
+key = "01MAQJQ8A7WMW42BAEEZ9ZFJQX"
+outcome = "released"
+tag = "v0.22.0"
+tip = "5319e8b827ad8660dc3e9ce9d468c813d9201bec"
+tell = ["dt-arkiv", "dt-desktop", "dt-net", "dt-install"]
+at = 2026-12-25T23:08:19Z
+
+[[release_closed]]
+key = "01MAQQR6A88PMBD9AD2QGQ9A4Z"
+outcome = "failed"
+why = 'its member reported that the release failed: verify (fix on next): ./run-all-tests.sh exited 1. The static check "docs: index rendered" failed: bump-version set the four manuals and their entries in docs/_index.yaml to 0.11.0, but docs/INDEX.adoc still lists 0.10.1, because dt-net has no .claude/skill-config/release/config.toml whose render setting runs docs-librarian render after the version change. The fix is a commit on next that adds that setting, reviewed as work of the release. Nothing is pushed: the revert of 8d0a194 and the staged release change are local on next.'
+at = 2026-12-25T23:18:13Z
+
+[[release_closed]]
+key = "01MAQT2XAQ70TM0NPZWFTRJDVV"
+outcome = "released"
+tag = "v0.11.0"
+tip = "9620c997be60a4c3d0f5e3e31046935805bf1456"
+tell = ["dt-install"]
+at = 2026-12-25T23:59:22Z
+
+[[release_closed]]
+key = "01MAQVD6P06121P6149BB7ACBF"
+outcome = "released"
+tag = "v0.19.0"
+tip = "182c18623e99c999a5846bba07f5fe72d1a939af"
+tell = ["dt-desktop"]
+at = 2026-12-26T00:31:34Z
+
+[[release_closed]]
+key = "01MAQXGMNTH72AB81D3GAGHN3H"
+outcome = "released"
+tag = "v0.4.0"
+tip = "4cabe5a6b238198c156e079c7392e18d9344939b"
+at = 2026-12-26T01:13:37Z
+
+[[release_closed]]
+key = "01MAR917NWSRJWHN4KMZGAZ8VZ"
+outcome = "released"
+tag = "v0.46.0"
+tip = "cc4741952f384f528c3b338ad1d40ca2411dca1d"
+tell = ["dt-desktop"]
+at = 2026-12-26T04:41:16Z
+
+[[release_closed]]
+key = "01MARCGT620RASKHK0PZ8BADNT"
+outcome = "released"
+tag = "v0.14.0"
+tip = "e8678038cb2265611e5b1300163263be61484b78"
+at = 2026-12-26T05:28:18Z
+
+[[release_closed]]
+key = "01MARYTK9REVKWGRSQ92DHHTZP"
+outcome = "released"
+tag = "v0.36.0"
+tip = "8ea7dc69f620bb0dae1a8a396054d18bf4c6fa98"
+tell = ["dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-lab", "dt-net", "dt-install"]
+at = 2026-12-26T10:59:14Z
+
+[[release_closed]]
+key = "01MAS02N6TAR3PS07JPPD2F79A"
+outcome = "released"
+tag = "v0.46.1"
+tip = "2b4196d47482235ce165fdd44a8cde9d5734b37c"
+tell = ["dt-desktop"]
+at = 2026-12-26T15:35:33Z
+
+[[release_closed]]
+key = "01MASHE9X31QB47SQ0S4QBD941"
+outcome = "released"
+tag = "v0.47.0"
+tip = "e22ba17c58754ef4735bc4fb00fc906e52ff1a7c"
+tell = ["dt-desktop"]
+at = 2026-12-26T18:45:11Z
+
+[[release_closed]]
+key = "01MAS02RM0TM6RHPQKGYS3PFS5"
+outcome = "released"
+tag = "v0.22.1"
+tip = "ae47347cb523bd7d0e8c54e9077d4a01c5ad3da5"
+tell = ["dt-arkiv", "dt-desktop", "dt-net", "dt-install"]
+at = 2026-12-26T20:06:58Z
+
+[[release_closed]]
+key = "01MAW46P52MGM8FHE8W4H6ENVF"
+outcome = "released"
+tag = "v0.5.0"
+tip = "cb887b9cdd00c9d1d7e0df3615236dc38ebe50ac"
+at = 2026-12-27T16:13:21Z
+
+[[release_closed]]
+key = "01MAW46KXMFDF3C80NQ9124MJK"
+outcome = "released"
+tag = "v0.48.0"
+tip = "7d853264bbd9f4c059216172df5497dafd3ce5cf"
+tell = ["dt-desktop"]
+at = 2026-12-27T16:16:34Z
+
+[[release_closed]]
+key = "01MAWBRQNFB4052WY8N5WNCDGD"
+outcome = "released"
+tag = "v0.48.1"
+tip = "c909684c79abcd3e40888e3a1ff6b18d0ae28972"
+tell = ["dt-desktop"]
+at = 2026-12-27T19:48:59Z
+
+[[release_told]]
+key = "01MAEFKVG0VHMSHZ5XJD3PQ8PS"
+to = ["dt-embedded", "dt-lab"]
+at = 2026-12-22T09:03:05Z
+
+[[release_told]]
+key = "01MAEFKVG0VHMSHZ5XJD3PQ8PS"
+to = ["dt-office"]
+at = 2026-12-22T09:03:06Z
+
+[[release_told]]
+key = "01MAEFKVG0VHMSHZ5XJD3PQ8PS"
+to = ["dt-shared"]
+at = 2026-12-22T09:03:06Z
+
+[[release_told]]
+key = "01MAEFKVG0VHMSHZ5XJD3PQ8PS"
+to = ["dt-workspace"]
+at = 2026-12-22T09:03:07Z
+
+[[release_told]]
+key = "01MAEFKVG0VHMSHZ5XJD3PQ8PS"
+to = ["dt-secrets"]
+at = 2026-12-22T09:03:07Z
+
+[[release_told]]
+key = "01MAEFKVG0VHMSHZ5XJD3PQ8PS"
+to = ["dt-arkiv"]
+at = 2026-12-22T09:03:08Z
+
+[[release_told]]
+key = "01MAEFKVG0VHMSHZ5XJD3PQ8PS"
+to = ["dt-desktop"]
+at = 2026-12-22T09:03:08Z
+
+[[release_told]]
+key = "01MAEFKVG0VHMSHZ5XJD3PQ8PS"
+to = ["dt-config"]
+at = 2026-12-22T09:03:09Z
+
+[[release_told]]
+key = "01MAEFKVG0VHMSHZ5XJD3PQ8PS"
+to = ["dt-net"]
+at = 2026-12-22T09:03:09Z
+
+[[release_told]]
+key = "01MAEFKVG0VHMSHZ5XJD3PQ8PS"
+to = ["dt-install"]
+at = 2026-12-22T09:03:09Z
+
+[[release_told]]
+key = "01MAFA41RCMQSNKR4P3Q2PHVD4"
+to = ["dt-lab"]
+at = 2026-12-22T16:58:37Z
+
+[[release_told]]
+key = "01MAFA41RCMQSNKR4P3Q2PHVD4"
+to = ["dt-workspace"]
+at = 2026-12-22T16:58:39Z
+
+[[release_told]]
+key = "01MAFA41RCMQSNKR4P3Q2PHVD4"
+to = ["dt-secrets"]
+at = 2026-12-22T16:58:39Z
+
+[[release_told]]
+key = "01MAFA41RCMQSNKR4P3Q2PHVD4"
+to = ["dt-arkiv"]
+at = 2026-12-22T16:58:40Z
+
+[[release_told]]
+key = "01MAFA41RCMQSNKR4P3Q2PHVD4"
+to = ["dt-desktop"]
+at = 2026-12-22T16:58:42Z
+
+[[release_told]]
+key = "01MAFA41RCMQSNKR4P3Q2PHVD4"
+to = ["dt-net"]
+at = 2026-12-22T16:58:42Z
+
+[[release_told]]
+key = "01MAFA41RCMQSNKR4P3Q2PHVD4"
+to = ["dt-install"]
+at = 2026-12-22T16:58:44Z
+
+[[release_told]]
+key = "01MAPSX6E35E05YGY89F1FHYPB"
+to = ["dt-desktop"]
+at = 2026-12-25T21:25:19Z
+
+[[release_told]]
+key = "01MAQJQ8A7WMW42BAEEZ9ZFJQX"
+to = ["dt-arkiv"]
+at = 2026-12-25T23:08:20Z
+
+[[release_told]]
+key = "01MAQJQ8A7WMW42BAEEZ9ZFJQX"
+to = ["dt-desktop"]
+at = 2026-12-25T23:08:20Z
+
+[[release_told]]
+key = "01MAQJQ8A7WMW42BAEEZ9ZFJQX"
+to = ["dt-net"]
+at = 2026-12-25T23:08:20Z
+
+[[release_told]]
+key = "01MAQJQ8A7WMW42BAEEZ9ZFJQX"
+to = ["dt-install"]
+at = 2026-12-25T23:08:20Z
+
+[[release_told]]
+key = "01MAQT2XAQ70TM0NPZWFTRJDVV"
+to = ["dt-install"]
+at = 2026-12-25T23:59:40Z
+
+[[release_told]]
+key = "01MAQVD6P06121P6149BB7ACBF"
+to = ["dt-desktop"]
+at = 2026-12-26T00:31:54Z
+
+[[release_told]]
+key = "01MAR917NWSRJWHN4KMZGAZ8VZ"
+to = ["dt-desktop"]
+at = 2026-12-26T04:41:17Z
+
+[[release_told]]
+key = "01MARYTK9REVKWGRSQ92DHHTZP"
+to = ["dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-lab", "dt-net", "dt-install"]
+at = 2026-12-26T10:59:16Z
+
+[[release_told]]
+key = "01MAS02N6TAR3PS07JPPD2F79A"
+to = ["dt-desktop"]
+at = 2026-12-26T15:35:35Z
+
+[[release_told]]
+key = "01MASHE9X31QB47SQ0S4QBD941"
+to = ["dt-desktop"]
+at = 2026-12-26T18:45:12Z
+
+[[release_told]]
+key = "01MAS02RM0TM6RHPQKGYS3PFS5"
+to = ["dt-arkiv", "dt-desktop", "dt-net", "dt-install"]
+at = 2026-12-26T20:07:00Z
+
+[[release_told]]
+key = "01MAW46KXMFDF3C80NQ9124MJK"
+to = ["dt-desktop"]
+at = 2026-12-27T16:16:35Z
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "approved"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-22T00:35:00Z
+seq = 3386
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Choose DT-CONFIG-TASK-0066, DT-NET-TASK-0064, DT-ARKIV-TASK-0265, DT-DESKTOP-TASK-0500 and DT-INSTALL-TASK-0040 for the next release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-22T00:44:41Z
+seq = 3388
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Choose DT-WORKSPACE-TASK-0897 for the next release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-22T00:48:14Z
+seq = 3391
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Choose DT-SECRETS-TASK-0484 for the next release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-22T00:54:48Z
+seq = 3394
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Choose DT-SHARED-TASK-0583 for the next release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-22T01:13:28Z
+seq = 3409
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Choose DT-OFFICE-TASK-0163, DT-OFFICE-TASK-0165, DT-OFFICE-TASK-0166 and DT-OFFICE-TASK-0167 for the next release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-22T01:27:02Z
+seq = 3413
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Choose DT-ARKIV-TASK-0212 for the next release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-22T03:09:29Z
+seq = 3420
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Postpone DT-OFFICE-TASK-0138 to a future release of dt."
+keeps_train = true
+by = "dt-office"
+at = 2026-12-22T09:10:38Z
+seq = 3471
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Postpone DT-OFFICE-TASK-0146 to a future release of dt."
+keeps_train = true
+by = "dt-office"
+at = 2026-12-22T09:10:40Z
+seq = 3473
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Remove DT-OFFICE-TASK-0154 from the queue of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-22T09:50:58Z
+seq = 3476
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = 'Choose DT-CONFIG-TASK-0071 alone for the next release of dt, without DT-CONFIG-TASK-0070 "Run Android apps with Waydroid and mirror the phone with scrcpy", which is not chosen.'
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-23T03:11:49Z
+seq = 3569
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = 'Choose DT-CONFIG-TASK-0073 alone for the next release of dt, without DT-CONFIG-TASK-0072 "Develop Android apps with Android Studio and the emulator under KVM" and DT-CONFIG-TASK-0070 "Run Android apps with Waydroid and mirror the phone with scrcpy", which are not chosen.'
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-23T03:25:33Z
+seq = 3572
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Remove DT-CONFIG-TASK-0071 from the tasks chosen for the next release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-23T03:25:42Z
+seq = 3574
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Remove 󰋜, dt-workspace and DT-CONFIG-TASK-0073 from the tasks chosen for the next release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-23T03:37:31Z
+seq = 3579
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Choose DT-NET-TASK-0092 and DT-NET-TASK-0097 for the next release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-23T20:29:36Z
+seq = 3626
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Choose DT-WORKSPACE-TASK-0932 for the next release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-23T20:35:34Z
+seq = 3629
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Choose DT-ARKIV-TASK-0291 for the next release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-23T20:40:34Z
+seq = 3632
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Choose DT-WORKSPACE-TASK-0935 for the next release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-23T22:16:21Z
+seq = 3639
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Choose DT-NET-TASK-0098 and DT-OFFICE-TASK-0176 for the next release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-24T02:59:42Z
+seq = 3651
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Postpone DT-WORKSPACE-TASK-0842 to release 19 of dt."
+keeps_train = true
+by = "dt-office"
+at = 2026-12-24T05:07:19Z
+seq = 3662
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Postpone the story DT-STORY-0009 and its 2 chosen tasks to release 19 of dt."
+keeps_train = true
+by = "dt-office"
+at = 2026-12-24T05:07:50Z
+seq = 3665
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Choose DT-NET-TASK-0115 and DT-NET-TASK-0114 for the next release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-24T05:24:27Z
+seq = 3669
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Choose DT-OFFICE-TASK-0171, DT-OFFICE-TASK-0172 and DT-OFFICE-TASK-0174 for the next release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-24T05:44:55Z
+seq = 3677
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Choose DT-OFFICE-TASK-0175 for the next release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-24T05:47:40Z
+seq = 3680
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Choose DT-CONFIG-TASK-0070 and DT-CONFIG-TASK-0072 for the next release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-24T06:08:29Z
+seq = 3694
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Choose DT-WORKSPACE-TASK-0942, DT-WORKSPACE-TASK-0832, DT-WORKSPACE-TASK-0943, DT-WORKSPACE-TASK-0946 and DT-WORKSPACE-TASK-0947 for the next release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-24T10:12:20Z
+seq = 3702
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Choose SKILLS-TASK-0331 for the next release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-24T10:13:22Z
+seq = 3705
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Choose DT-INSTALL-TASK-0046 for the next release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-25T00:08:27Z
+seq = 3744
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Choose DT-OFFICE-TASK-0183 for the next release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-25T02:37:09Z
+seq = 3753
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Choose DT-WORKSPACE-TASK-0968 and DT-WORKSPACE-TASK-0969 for the next release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-25T21:19:29Z
+seq = 3768
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Choose DT-ARKIV-TASK-0293, DT-DESKTOP-TASK-0526, DT-NET-TASK-0125 and DT-SECRETS-TASK-0561 for the next release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-25T21:32:03Z
+seq = 3769
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Choose DT-WORKSPACE-TASK-0970 for the next release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-25T21:34:02Z
+seq = 3771
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Choose DT-NET-TASK-0126 for the next release of dt."
+keeps_train = true
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-25T23:52:02Z
+seq = 3781
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Postpone DT-DESKTOP-TASK-0429 to a future release of dt."
+keeps_train = true
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T02:51:37Z
+seq = 3797
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Postpone DT-DESKTOP-TASK-0430 to a future release of dt."
+keeps_train = true
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T02:51:49Z
+seq = 3799
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Postpone DT-DESKTOP-TASK-0431 to a future release of dt."
+keeps_train = true
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T02:51:58Z
+seq = 3801
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Choose DT-WORKSPACE-TASK-0996, DT-WORKSPACE-TASK-0997 and DT-SECRETS-TASK-0567 for the next release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T08:16:13Z
+seq = 3813
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Choose DT-SHARED-TASK-0611 for the next release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:31:33Z
+seq = 3816
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Choose DT-WORKSPACE-TASK-1020, DT-WORKSPACE-TASK-1021, DT-WORKSPACE-TASK-1022 and DT-WORKSPACE-TASK-1023 for the next release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T20:03:32Z
+seq = 3837
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Choose DT-WORKSPACE-TASK-0998, DT-WORKSPACE-TASK-0956, DT-WORKSPACE-TASK-0957 and DT-WORKSPACE-TASK-0976 for the next release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T20:05:03Z
+seq = 3838
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Choose DT-WORKSPACE-TASK-1002 and DT-WORKSPACE-TASK-1006 for the next release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T20:10:11Z
+seq = 3839
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Choose DT-WORKSPACE-TASK-1055 for the next release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T23:45:30Z
+seq = 3845
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Remove DT-WORKSPACE-TASK-0842 from the queue of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-27T17:19:59Z
+seq = 3857
+
+[[plan_decision]]
+proposal = "dt-office:01MADJKXT1BXAATQCPQFT16E2K"
+number = 18
+outcome = "edited"
+reason = "Choose DT-WORKSPACE-TASK-1088 for the next release of dt."
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-27T17:30:11Z
+seq = 3860
+
+[[train]]
+event = "started"
+plan = 3386
+at = 2026-12-22T00:37:18Z
+seq = 3387
+
+[[train]]
+event = "started"
+plan = 3388
+at = 2026-12-22T00:44:41Z
+seq = 3389
+
+[[train]]
+event = "stopped"
+plan = 3386
+reason = "the lead of the product changed the plan of the release"
+at = 2026-12-22T00:45:52Z
+seq = 3390
+
+[[train]]
+event = "started"
+plan = 3391
+at = 2026-12-22T00:48:14Z
+seq = 3392
+
+[[train]]
+event = "stopped"
+plan = 3388
+reason = "the lead of the product changed the plan of the release"
+at = 2026-12-22T00:48:19Z
+seq = 3393
+
+[[train]]
+event = "started"
+plan = 3394
+at = 2026-12-22T00:54:48Z
+seq = 3395
+
+[[train]]
+event = "stopped"
+plan = 3391
+reason = "the lead of the product changed the plan of the release"
+at = 2026-12-22T00:55:16Z
+seq = 3396
+
+[[train]]
+event = "started"
+plan = 3409
+at = 2026-12-22T01:13:28Z
+seq = 3410
+
+[[train]]
+event = "stopped"
+plan = 3394
+reason = "the lead of the product changed the plan of the release"
+at = 2026-12-22T01:13:33Z
+seq = 3411
+
+[[train]]
+event = "started"
+plan = 3413
+at = 2026-12-22T01:27:02Z
+seq = 3414
+
+[[train]]
+event = "stopped"
+plan = 3409
+reason = "the lead of the product changed the plan of the release"
+at = 2026-12-22T01:27:07Z
+seq = 3415
+
+[[train]]
+event = "started"
+plan = 3420
+at = 2026-12-22T03:09:29Z
+seq = 3421
+
+[[train]]
+event = "stopped"
+plan = 3413
+reason = "the lead of the product changed the plan of the release"
+at = 2026-12-22T03:10:07Z
+seq = 3422
+
+[[train]]
+event = "started"
+plan = 3476
+at = 2026-12-22T09:50:58Z
+seq = 3477
+
+[[train]]
+event = "stopped"
+plan = 3473
+reason = "the lead of the product changed the plan of the release"
+at = 2026-12-22T09:51:02Z
+seq = 3478
+
+[[train]]
+event = "started"
+plan = 3569
+at = 2026-12-23T03:11:49Z
+seq = 3570
+
+[[train]]
+event = "stopped"
+plan = 3476
+reason = "the lead of the product changed the plan of the release"
+at = 2026-12-23T03:11:52Z
+seq = 3571
+
+[[train]]
+event = "started"
+plan = 3572
+at = 2026-12-23T03:25:33Z
+seq = 3573
+
+[[train]]
+event = "started"
+plan = 3574
+at = 2026-12-23T03:25:42Z
+seq = 3575
+
+[[train]]
+event = "stopped"
+plan = 3569
+reason = "the lead of the product changed the plan of the release"
+at = 2026-12-23T03:25:56Z
+seq = 3576
+
+[[train]]
+event = "stopped"
+plan = 3574
+reason = "the developer made a new decision on the plan of the release"
+at = 2026-12-23T03:37:47Z
+seq = 3580
+
+[[train]]
+event = "started"
+plan = 3579
+at = 2026-12-23T03:38:14Z
+seq = 3581
+
+[[train]]
+event = "started"
+plan = 3626
+at = 2026-12-23T20:29:36Z
+seq = 3627
+
+[[train]]
+event = "stopped"
+plan = 3579
+reason = "the lead of the product changed the plan of the release"
+at = 2026-12-23T20:29:38Z
+seq = 3628
+
+[[train]]
+event = "started"
+plan = 3629
+at = 2026-12-23T20:35:34Z
+seq = 3630
+
+[[train]]
+event = "stopped"
+plan = 3626
+reason = "the lead of the product changed the plan of the release"
+at = 2026-12-23T20:35:41Z
+seq = 3631
+
+[[train]]
+event = "started"
+plan = 3632
+at = 2026-12-23T20:40:34Z
+seq = 3633
+
+[[train]]
+event = "stopped"
+plan = 3629
+reason = "the lead of the product changed the plan of the release"
+at = 2026-12-23T20:40:47Z
+seq = 3634
+
+[[train]]
+event = "started"
+plan = 3639
+at = 2026-12-23T22:16:21Z
+seq = 3640
+
+[[train]]
+event = "stopped"
+plan = 3632
+reason = "the lead of the product changed the plan of the release"
+at = 2026-12-23T22:16:39Z
+seq = 3641
+
+[[train]]
+event = "started"
+plan = 3651
+at = 2026-12-24T02:59:42Z
+seq = 3652
+
+[[train]]
+event = "stopped"
+plan = 3639
+reason = "the lead of the product changed the plan of the release"
+at = 2026-12-24T02:59:53Z
+seq = 3653
+
+[[train]]
+event = "started"
+plan = 3669
+at = 2026-12-24T05:24:27Z
+seq = 3670
+
+[[train]]
+event = "stopped"
+plan = 3665
+reason = "the lead of the product changed the plan of the release"
+at = 2026-12-24T05:24:29Z
+seq = 3671
+
+[[train]]
+event = "extra-release"
+plan = 3669
+member = "dt-office"
+at = 2026-12-24T05:43:30Z
+seq = 3676
+
+[[train]]
+event = "started"
+plan = 3677
+at = 2026-12-24T05:44:55Z
+seq = 3678
+
+[[train]]
+event = "stopped"
+plan = 3669
+reason = "the lead of the product changed the plan of the release"
+at = 2026-12-24T05:44:57Z
+seq = 3679
+
+[[train]]
+event = "started"
+plan = 3680
+at = 2026-12-24T05:47:40Z
+seq = 3681
+
+[[train]]
+event = "stopped"
+plan = 3677
+reason = "the lead of the product changed the plan of the release"
+at = 2026-12-24T05:47:53Z
+seq = 3682
+
+[[train]]
+event = "stopped"
+plan = 3680
+member = "dt-office"
+reason = "the release of dt-office failed; its member reported that the release failed: revert (fix on next): the revert of 573f81bd127104c35ea38cba3395a367972ae249 (DT-OFFICE-TASK-0138, postponed) conflicts in records/decisions.md, because the next entry, fd04064 of DT-OFFICE-TASK-0176, follows it directly; it is aborted, the reverts before it are local commits on next, and nothing is pushed. The lead prepares a fix on next and asks the developer for restore-main."
+at = 2026-12-24T05:56:37Z
+seq = 3689
+
+[[train]]
+event = "started"
+plan = 3680
+at = 2026-12-24T06:02:54Z
+seq = 3692
+
+[[train]]
+event = "stopped"
+plan = 3680
+member = "dt-office"
+reason = "the release of dt-office failed; its member reported that the release failed: revert (fix on next): the revert of 72d2ff1f4373748fc4957746bb2e04318d059f0d (DT-OFFICE-TASK-0138, postponed) conflicts in records/decisions.md with the entries after it; it is aborted, the reverts before it are local commits on next, and nothing is pushed. The lead checks every reverted commit of records/decisions.md and prepares one fix on next."
+at = 2026-12-24T06:04:40Z
+seq = 3693
+
+[[train]]
+event = "started"
+plan = 3694
+at = 2026-12-24T06:10:42Z
+seq = 3697
+
+[[train]]
+event = "started"
+plan = 3702
+at = 2026-12-24T10:12:20Z
+seq = 3703
+
+[[train]]
+event = "stopped"
+plan = 3694
+reason = "the lead of the product changed the plan of the release"
+at = 2026-12-24T10:12:33Z
+seq = 3704
+
+[[train]]
+event = "started"
+plan = 3705
+at = 2026-12-24T10:13:22Z
+seq = 3706
+
+[[train]]
+event = "stopped"
+plan = 3702
+reason = "the lead of the product changed the plan of the release"
+at = 2026-12-24T10:13:37Z
+seq = 3707
+
+[[train]]
+event = "extra-release"
+plan = 3705
+member = "dt-config"
+at = 2026-12-24T10:14:41Z
+seq = 3710
+
+[[train]]
+event = "extra-release"
+plan = 3705
+member = "skills"
+at = 2026-12-24T11:58:56Z
+seq = 3720
+
+[[train]]
+event = "stopped"
+plan = 3705
+member = "skills"
+reason = "the trial release of skills found steps of its release that would fail: image: the image localhost/ws-tools:2c8ab19fe48f was built before the commit ec0e21de613d on `next` changed the profiles of its container; `wsctl product member up skills dt --rebuild` builds it again"
+at = 2026-12-24T11:59:15Z
+seq = 3721
+
+[[train]]
+event = "started"
+plan = 3753
+at = 2026-12-25T02:43:18Z
+seq = 3757
+
+[[train]]
+event = "extra-release"
+plan = 3753
+member = "dt-office"
+at = 2026-12-25T02:43:27Z
+seq = 3758
+
+[[train]]
+event = "started"
+plan = 3771
+at = 2026-12-25T21:46:28Z
+seq = 3776
+
+[[train]]
+event = "stopped"
+plan = 3771
+member = "dt-net"
+reason = 'the release of dt-net failed; its member reported that the release failed: verify (fix on next): ./run-all-tests.sh exited 1. The static check "docs: index rendered" failed: bump-version set the four manuals and their entries in docs/_index.yaml to 0.11.0, but docs/INDEX.adoc still lists 0.10.1, because dt-net has no .claude/skill-config/release/config.toml whose render setting runs docs-librarian render after the version change. The fix is a commit on next that adds that setting, reviewed as work of the release. Nothing is pushed: the revert of 8d0a194 and the staged release change are local on next.'
+at = 2026-12-25T23:18:20Z
+seq = 3778
+
+[[train]]
+event = "started"
+plan = 3781
+at = 2026-12-25T23:53:20Z
+seq = 3783
+
+[[train]]
+event = "extra-release"
+plan = 3781
+member = "dt-workspace"
+at = 2026-12-26T01:01:27Z
+seq = 3793
+
+[[train]]
+event = "stopped"
+plan = 3801
+reason = "the developer made a new decision on the plan of the release"
+at = 2026-12-26T08:16:20Z
+seq = 3814
+
+[[train]]
+event = "started"
+plan = 3813
+at = 2026-12-26T08:16:51Z
+seq = 3815
+
+[[train]]
+event = "stopped"
+plan = 3813
+reason = "the developer made a new decision on the plan of the release"
+at = 2026-12-26T10:31:39Z
+seq = 3817
+
+[[train]]
+event = "started"
+plan = 3816
+at = 2026-12-26T10:32:00Z
+seq = 3818
+
+[[train]]
+event = "extra-release"
+plan = 3816
+member = "dt-shared"
+at = 2026-12-26T10:33:38Z
+seq = 3820
+
+[[train]]
+event = "extra-release"
+plan = 3816
+member = "dt-secrets"
+at = 2026-12-26T10:34:41Z
+seq = 3822
+
+[[train]]
+event = "extra-release"
+plan = 3816
+member = "dt-workspace"
+at = 2026-12-26T10:36:05Z
+seq = 3825
+
+[[train]]
+event = "extra-release"
+plan = 3816
+member = "dt-workspace"
+at = 2026-12-26T15:59:30Z
+seq = 3829
+
+[[train]]
+event = "extra-release"
+plan = 3816
+member = "dt-install"
+at = 2026-12-26T19:03:37Z
+seq = 3832
+
+[[train]]
+event = "started"
+plan = 3845
+at = 2026-12-27T16:08:59Z
+seq = 3854
+
+[[train]]
+event = "extra-release"
+plan = 3845
+member = "dt-workspace"
+at = 2026-12-27T16:09:01Z
+seq = 3855
+
+[[train]]
+event = "started"
+plan = 3857
+at = 2026-12-27T17:19:59Z
+seq = 3858
+
+[[train]]
+event = "stopped"
+plan = 3845
+reason = "the lead of the product changed the plan of the release"
+at = 2026-12-27T17:20:01Z
+seq = 3859
+
+[[train]]
+event = "started"
+plan = 3860
+at = 2026-12-27T17:30:11Z
+seq = 3861
+
+[[train]]
+event = "stopped"
+plan = 3857
+reason = "the lead of the product changed the plan of the release"
+at = 2026-12-27T17:30:14Z
+seq = 3862
+
+[[train]]
+event = "extra-release"
+plan = 3860
+member = "dt-workspace"
+at = 2026-12-27T18:21:18Z
+seq = 3864
+
+[[bug_fix]]
+task = "DT-WORKSPACE-TASK-1020"
+member = "dt-workspace"
+handoff = "01MASWW60KMG0P67P8FY62CGQN"
+from = "dt-office"
+number = 18
+outcome = "not-joined"
+reason = "the release of dt-workspace has ended"
+at = 2026-12-26T19:23:17Z
+seq = 3833
+
+[[bug_fix]]
+task = "DT-WORKSPACE-TASK-1021"
+member = "dt-workspace"
+handoff = "01MASWW60KMG0P67P8FY62CGQN"
+from = "dt-office"
+number = 18
+outcome = "not-joined"
+reason = "the release of dt-workspace has ended"
+at = 2026-12-26T19:23:17Z
+seq = 3834
+
+[[bug_fix]]
+task = "DT-WORKSPACE-TASK-1022"
+member = "dt-workspace"
+handoff = "01MASWW60KMG0P67P8FY62CGQN"
+from = "dt-office"
+number = 18
+outcome = "not-joined"
+reason = "the release of dt-workspace has ended"
+at = 2026-12-26T19:23:17Z
+seq = 3835
+
+[[bug_fix]]
+task = "DT-WORKSPACE-TASK-1023"
+member = "dt-workspace"
+handoff = "01MASWYJBD4CEGS1GF8RAN5DMQ"
+from = "dt-office"
+number = 18
+outcome = "not-joined"
+reason = "the release of dt-workspace has ended"
+at = 2026-12-26T19:24:15Z
+seq = 3836
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0893"
+by = "dt-office"
+at = 2026-12-21T23:24:21Z
+seq = 18
+
+[[placed]]
+id = "DT-NET-TASK-0079"
+by = "dt-office"
+at = 2026-12-21T23:25:51Z
+seq = 19
+
+[[placed]]
+id = "DT-DESKTOP-TASK-0010"
+by = "dt-office"
+at = 2026-12-22T00:18:30Z
+seq = 20
+
+[[placed]]
+id = "DT-DESKTOP-TASK-0062"
+by = "dt-office"
+at = 2026-12-22T00:18:31Z
+seq = 21
+
+[[placed]]
+id = "DT-DESKTOP-TASK-0462"
+by = "dt-office"
+at = 2026-12-22T00:18:32Z
+seq = 22
+
+[[placed]]
+id = "DT-DESKTOP-TASK-0463"
+by = "dt-office"
+at = 2026-12-22T00:18:32Z
+seq = 23
+
+[[placed]]
+id = "DT-DESKTOP-TASK-0464"
+by = "dt-office"
+at = 2026-12-22T00:18:33Z
+seq = 24
+
+[[placed]]
+id = "DT-DESKTOP-TASK-0465"
+by = "dt-office"
+at = 2026-12-22T00:18:34Z
+seq = 25
+
+[[placed]]
+id = "DT-DESKTOP-TASK-0466"
+by = "dt-office"
+at = 2026-12-22T00:18:34Z
+seq = 26
+
+[[placed]]
+id = "DT-DESKTOP-TASK-0467"
+by = "dt-office"
+at = 2026-12-22T00:18:35Z
+seq = 27
+
+[[placed]]
+id = "DT-DESKTOP-TASK-0468"
+by = "dt-office"
+at = 2026-12-22T00:18:36Z
+seq = 28
+
+[[placed]]
+id = "DT-DESKTOP-TASK-0469"
+by = "dt-office"
+at = 2026-12-22T00:18:37Z
+seq = 29
+
+[[placed]]
+id = "DT-DESKTOP-TASK-0435"
+by = "dt-office"
+at = 2026-12-22T00:18:37Z
+seq = 30
+
+[[placed]]
+id = "DT-DESKTOP-TASK-0436"
+by = "dt-office"
+at = 2026-12-22T00:18:38Z
+seq = 31
+
+[[placed]]
+id = "DT-DESKTOP-TASK-0477"
+by = "dt-office"
+at = 2026-12-22T00:18:39Z
+seq = 32
+
+[[placed]]
+id = "DT-DESKTOP-TASK-0479"
+by = "dt-office"
+at = 2026-12-22T00:18:39Z
+seq = 33
+
+[[placed]]
+id = "DT-DESKTOP-TASK-0422"
+by = "dt-office"
+at = 2026-12-22T00:18:40Z
+seq = 34
+
+[[placed]]
+id = "DT-CONFIG-TASK-0039"
+by = "dt-office"
+at = 2026-12-22T00:18:41Z
+seq = 35
+
+[[placed]]
+id = "DT-SECRETS-TASK-0458"
+by = "dt-office"
+at = 2026-12-22T00:18:42Z
+seq = 36
+
+[[placed]]
+id = "DT-SHARED-TASK-0547"
+by = "dt-office"
+at = 2026-12-22T00:18:42Z
+seq = 37
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0863"
+by = "dt-office"
+at = 2026-12-22T00:19:28Z
+seq = 38
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0894"
+by = "dt-office"
+at = 2026-12-22T00:27:10Z
+seq = 39
+
+[[placed]]
+id = "DT-CONFIG-TASK-0067"
+by = "dt-office"
+at = 2026-12-22T01:04:59Z
+seq = 40
+
+[[placed]]
+id = "DT-SECRETS-TASK-0513"
+by = "dt-office"
+at = 2026-12-22T01:17:22Z
+seq = 41
+
+[[placed]]
+id = "DT-SHARED-TASK-0584"
+by = "dt-office"
+at = 2026-12-22T01:27:20Z
+seq = 42
+
+[[placed]]
+id = "DT-SHARED-TASK-0585"
+by = "dt-office"
+at = 2026-12-22T01:33:24Z
+seq = 43
+
+[[placed]]
+id = "SKILLS-TASK-0320"
+by = "dt-office"
+at = 2026-12-22T01:33:24Z
+seq = 44
+
+[[placed]]
+id = "SKILLS-TASK-0322"
+by = "dt-office"
+at = 2026-12-22T01:33:24Z
+seq = 45
+
+[[placed]]
+id = "DT-NET-TASK-0083"
+by = "dt-office"
+at = 2026-12-22T01:33:58Z
+seq = 46
+
+[[placed]]
+id = "DT-SECRETS-TASK-0514"
+by = "dt-office"
+at = 2026-12-22T01:38:57Z
+seq = 47
+
+[[placed]]
+id = "DT-SHARED-TASK-0587"
+by = "dt-office"
+at = 2026-12-22T01:46:02Z
+seq = 48
+
+[[placed]]
+id = "DT-SHARED-TASK-0586"
+by = "dt-office"
+at = 2026-12-22T01:46:02Z
+seq = 49
+
+[[placed]]
+id = "SKILLS-TASK-0323"
+by = "dt-office"
+at = 2026-12-22T03:07:52Z
+seq = 50
+
+[[placed]]
+id = "DT-OFFICE-TASK-0168"
+by = "dt-office"
+at = 2026-12-22T03:14:57Z
+seq = 51
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0899"
+by = "dt-office"
+at = 2026-12-22T03:35:54Z
+seq = 52
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0898"
+by = "dt-office"
+at = 2026-12-22T03:35:59Z
+seq = 53
+
+[[placed]]
+id = "DT-SECRETS-TASK-0515"
+by = "dt-office"
+at = 2026-12-22T03:52:23Z
+seq = 54
+
+[[placed]]
+id = "DT-SHARED-TASK-0590"
+by = "dt-office"
+at = 2026-12-22T04:20:43Z
+seq = 55
+
+[[placed]]
+id = "DT-SHARED-TASK-0589"
+by = "dt-office"
+at = 2026-12-22T04:20:45Z
+seq = 56
+
+[[placed]]
+id = "DT-SECRETS-TASK-0527"
+by = "dt-office"
+at = 2026-12-22T08:56:34Z
+seq = 57
+
+[[placed]]
+id = "DT-SECRETS-TASK-0524"
+by = "dt-office"
+at = 2026-12-22T08:56:37Z
+seq = 58
+
+[[placed]]
+id = "DT-SECRETS-TASK-0525"
+by = "dt-office"
+at = 2026-12-22T08:56:41Z
+seq = 59
+
+[[placed]]
+id = "DT-SECRETS-TASK-0534"
+by = "dt-office"
+at = 2026-12-22T08:56:45Z
+seq = 60
+
+[[placed]]
+id = "DT-SECRETS-TASK-0521"
+by = "dt-office"
+at = 2026-12-22T08:56:49Z
+seq = 61
+
+[[placed]]
+id = "DT-ARKIV-TASK-0285"
+by = "dt-office"
+at = 2026-12-22T08:56:52Z
+seq = 62
+
+[[placed]]
+id = "DT-OFFICE-TASK-0169"
+by = "dt-office"
+at = 2026-12-22T08:56:56Z
+seq = 63
+
+[[placed]]
+id = "DT-OFFICE-TASK-0138"
+from = 18
+by = "dt-office"
+at = 2026-12-22T09:10:38Z
+seq = 64
+
+[[placed]]
+id = "DT-OFFICE-TASK-0146"
+from = 18
+by = "dt-office"
+at = 2026-12-22T09:10:40Z
+seq = 65
+
+[[placed]]
+id = "DT-SECRETS-TASK-0535"
+by = "dt-office"
+at = 2026-12-22T09:43:37Z
+seq = 66
+
+[[placed]]
+id = "DT-SECRETS-TASK-0536"
+by = "dt-office"
+at = 2026-12-22T09:43:41Z
+seq = 67
+
+[[placed]]
+id = "DT-SECRETS-TASK-0538"
+by = "dt-office"
+at = 2026-12-22T09:43:45Z
+seq = 68
+
+[[placed]]
+id = "DT-ARKIV-TASK-0288"
+by = "dt-office"
+at = 2026-12-22T09:58:35Z
+seq = 69
+
+[[placed]]
+id = "DT-SECRETS-TASK-0539"
+by = "dt-office"
+at = 2026-12-22T10:50:41Z
+seq = 70
+
+[[placed]]
+id = "DT-OFFICE-TASK-0170"
+by = "dt-office"
+at = 2026-12-22T10:53:40Z
+seq = 71
+
+[[placed]]
+id = "DT-SECRETS-TASK-0540"
+by = "dt-office"
+at = 2026-12-22T11:22:49Z
+seq = 72
+
+[[placed]]
+id = "DT-SECRETS-TASK-0541"
+by = "dt-office"
+at = 2026-12-22T11:22:49Z
+seq = 73
+
+[[placed]]
+id = "DT-SECRETS-TASK-0542"
+by = "dt-office"
+at = 2026-12-22T11:22:50Z
+seq = 74
+
+[[placed]]
+id = "DT-SECRETS-TASK-0543"
+by = "dt-office"
+at = 2026-12-22T11:22:51Z
+seq = 75
+
+[[placed]]
+id = "DT-SECRETS-TASK-0544"
+by = "dt-office"
+at = 2026-12-22T11:22:52Z
+seq = 76
+
+[[placed]]
+id = "DT-OFFICE-TASK-0171"
+by = "dt-office"
+at = 2026-12-22T11:42:43Z
+seq = 77
+
+[[placed]]
+id = "DT-SECRETS-TASK-0545"
+by = "dt-office"
+at = 2026-12-22T11:43:22Z
+seq = 78
+
+[[placed]]
+id = "DT-NET-TASK-0087"
+by = "dt-office"
+at = 2026-12-22T12:30:57Z
+seq = 79
+
+[[placed]]
+id = "DT-NET-TASK-0088"
+by = "dt-office"
+at = 2026-12-22T12:30:58Z
+seq = 80
+
+[[placed]]
+id = "SKILLS-TASK-0327"
+by = "dt-office"
+at = 2026-12-22T12:53:58Z
+seq = 81
+
+[[placed]]
+id = "DT-NET-TASK-0089"
+by = "dt-office"
+at = 2026-12-22T13:08:18Z
+seq = 82
+
+[[placed]]
+id = "DT-ARKIV-TASK-0266"
+by = "dt-office"
+at = 2026-12-22T13:44:05Z
+seq = 83
+
+[[placed]]
+id = "DT-OFFICE-TASK-0172"
+by = "dt-office"
+at = 2026-12-22T14:02:14Z
+seq = 84
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0903"
+by = "dt-office"
+at = 2026-12-22T14:04:41Z
+seq = 85
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0904"
+by = "dt-office"
+at = 2026-12-22T14:04:43Z
+seq = 86
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0905"
+by = "dt-office"
+at = 2026-12-22T14:04:45Z
+seq = 87
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0906"
+by = "dt-office"
+at = 2026-12-22T14:04:46Z
+seq = 88
+
+[[placed]]
+id = "DT-OFFICE-TASK-0173"
+by = "dt-office"
+at = 2026-12-22T14:42:47Z
+seq = 89
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0907"
+by = "dt-office"
+at = 2026-12-22T16:39:01Z
+seq = 90
+
+[[placed]]
+id = "DT-SECRETS-TASK-0548"
+by = "dt-office"
+at = 2026-12-22T19:59:21Z
+seq = 91
+
+[[placed]]
+id = "DT-DESKTOP-TASK-0516"
+by = "dt-office"
+at = 2026-12-22T22:35:32Z
+seq = 92
+
+[[placed]]
+id = "DT-SHARED-TASK-0598"
+by = "dt-office"
+at = 2026-12-22T23:05:46Z
+seq = 93
+
+[[placed]]
+id = "DT-SECRETS-TASK-0549"
+by = "dt-office"
+at = 2026-12-22T23:05:47Z
+seq = 94
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0919"
+by = "dt-office"
+at = 2026-12-23T00:44:15Z
+seq = 95
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0920"
+by = "dt-office"
+at = 2026-12-23T00:44:15Z
+seq = 96
+
+[[placed]]
+id = "DT-INSTALL-TASK-0041"
+by = "dt-office"
+at = 2026-12-23T01:14:53Z
+seq = 97
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0921"
+by = "dt-office"
+at = 2026-12-23T01:38:48Z
+seq = 98
+
+[[placed]]
+id = "DT-DESKTOP-TASK-0519"
+by = "dt-office"
+at = 2026-12-23T02:02:24Z
+seq = 99
+
+[[placed]]
+id = "DT-DESKTOP-TASK-0520"
+by = "dt-office"
+at = 2026-12-23T02:02:24Z
+seq = 100
+
+[[placed]]
+id = "DT-SHARED-TASK-0600"
+by = "dt-office"
+at = 2026-12-23T02:02:24Z
+seq = 101
+
+[[placed]]
+id = "DT-SHARED-TASK-0601"
+by = "dt-office"
+at = 2026-12-23T02:02:24Z
+seq = 102
+
+[[placed]]
+id = "DT-CONFIG-TASK-0069"
+by = "dt-office"
+at = 2026-12-23T02:02:24Z
+seq = 103
+
+[[placed]]
+id = "DT-DESKTOP-TASK-0521"
+by = "dt-office"
+at = 2026-12-23T02:29:21Z
+seq = 104
+
+[[placed]]
+id = "DT-INSTALL-TASK-0042"
+by = "dt-office"
+at = 2026-12-23T02:31:27Z
+seq = 105
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0922"
+by = "dt-office"
+at = 2026-12-23T02:31:27Z
+seq = 106
+
+[[placed]]
+id = "DT-SHARED-TASK-0602"
+by = "dt-office"
+at = 2026-12-23T02:42:47Z
+seq = 107
+
+[[placed]]
+id = "DT-CONFIG-TASK-0070"
+by = "dt-office"
+at = 2026-12-23T03:11:18Z
+seq = 108
+
+[[placed]]
+id = "DT-CONFIG-TASK-0072"
+by = "dt-office"
+at = 2026-12-23T03:14:15Z
+seq = 109
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0924"
+by = "dt-office"
+at = 2026-12-23T03:24:26Z
+seq = 110
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0923"
+by = "dt-office"
+at = 2026-12-23T03:24:26Z
+seq = 111
+
+[[placed]]
+id = "DT-DESKTOP-TASK-0522"
+by = "dt-office"
+at = 2026-12-23T03:39:48Z
+seq = 112
+
+[[placed]]
+id = "DT-ARKIV-TASK-0289"
+by = "dt-office"
+at = 2026-12-23T11:12:31Z
+seq = 113
+
+[[placed]]
+id = "DT-DESKTOP-TASK-0523"
+by = "dt-office"
+at = 2026-12-23T11:12:31Z
+seq = 114
+
+[[placed]]
+id = "DT-SECRETS-TASK-0551"
+by = "dt-office"
+at = 2026-12-23T11:12:31Z
+seq = 115
+
+[[placed]]
+id = "DT-SHARED-TASK-0603"
+by = "dt-office"
+at = 2026-12-23T11:12:31Z
+seq = 116
+
+[[placed]]
+id = "DT-SECRETS-TASK-0553"
+by = "dt-office"
+at = 2026-12-23T11:57:09Z
+seq = 117
+
+[[placed]]
+id = "DT-CONFIG-TASK-0074"
+by = "dt-office"
+at = 2026-12-23T11:57:33Z
+seq = 118
+
+[[placed]]
+id = "DT-DESKTOP-TASK-0524"
+by = "dt-office"
+at = 2026-12-23T11:58:47Z
+seq = 119
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0929"
+by = "dt-office"
+at = 2026-12-23T12:06:59Z
+seq = 120
+
+[[placed]]
+id = "DT-ARKIV-TASK-0290"
+by = "dt-office"
+at = 2026-12-23T17:14:20Z
+seq = 121
+
+[[placed]]
+id = "DT-ARKIV-TASK-0175"
+by = "dt-office"
+at = 2026-12-23T17:14:20Z
+seq = 122
+
+[[placed]]
+id = "DT-SECRETS-TASK-0554"
+by = "dt-office"
+at = 2026-12-23T17:14:20Z
+seq = 123
+
+[[placed]]
+id = "DT-SECRETS-TASK-0316"
+by = "dt-office"
+at = 2026-12-23T17:14:20Z
+seq = 124
+
+[[placed]]
+id = "DT-NET-TASK-0090"
+by = "dt-office"
+at = 2026-12-23T17:14:20Z
+seq = 125
+
+[[placed]]
+id = "SKILLS-TASK-0328"
+by = "dt-office"
+at = 2026-12-23T20:17:02Z
+seq = 126
+
+[[placed]]
+id = "DT-OFFICE-TASK-0177"
+by = "dt-office"
+at = 2026-12-23T20:17:02Z
+seq = 127
+
+[[placed]]
+id = "DT-NET-TASK-0092"
+by = "dt-office"
+at = 2026-12-23T20:19:36Z
+seq = 128
+
+[[placed]]
+id = "DT-SECRETS-TASK-0556"
+by = "dt-office"
+at = 2026-12-23T20:19:49Z
+seq = 129
+
+[[placed]]
+id = "DT-OFFICE-TASK-0124"
+by = "dt-office"
+at = 2026-12-23T20:26:58Z
+seq = 130
+
+[[placed]]
+id = "DT-NET-TASK-0097"
+by = "dt-office"
+at = 2026-12-23T20:27:29Z
+seq = 131
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0931"
+by = "dt-office"
+at = 2026-12-23T20:35:36Z
+seq = 132
+
+[[placed]]
+id = "DT-OFFICE-TASK-0178"
+by = "dt-office"
+at = 2026-12-23T20:36:59Z
+seq = 133
+
+[[placed]]
+id = "DT-SECRETS-TASK-0557"
+by = "dt-office"
+at = 2026-12-23T20:37:56Z
+seq = 134
+
+[[placed]]
+id = "DT-SECRETS-TASK-0558"
+by = "dt-office"
+at = 2026-12-23T22:16:01Z
+seq = 135
+
+[[placed]]
+id = "DT-SHARED-TASK-0604"
+by = "dt-office"
+at = 2026-12-23T23:00:29Z
+seq = 136
+
+[[placed]]
+id = "DT-SECRETS-TASK-0559"
+by = "dt-office"
+at = 2026-12-24T00:50:47Z
+seq = 137
+
+[[placed]]
+id = "DT-SECRETS-TASK-0560"
+by = "dt-office"
+at = 2026-12-24T00:59:55Z
+seq = 138
+
+[[placed]]
+id = "DT-NET-TASK-0114"
+by = "dt-office"
+at = 2026-12-24T02:12:13Z
+seq = 139
+
+[[placed]]
+id = "DT-NET-TASK-0115"
+by = "dt-office"
+at = 2026-12-24T02:15:56Z
+seq = 140
+
+[[placed]]
+id = "DT-NET-TASK-0121"
+by = "dt-office"
+at = 2026-12-24T02:24:10Z
+seq = 141
+
+[[placed]]
+id = "DT-DESKTOP-TASK-0525"
+by = "dt-office"
+at = 2026-12-24T02:36:58Z
+seq = 142
+
+[[placed]]
+id = "DT-SHARED-TASK-0605"
+by = "dt-office"
+at = 2026-12-24T02:40:02Z
+seq = 143
+
+[[placed]]
+id = "DT-NET-TASK-0124"
+by = "dt-office"
+at = 2026-12-24T02:42:56Z
+seq = 144
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0937"
+by = "dt-office"
+at = 2026-12-24T02:46:51Z
+seq = 145
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0938"
+by = "dt-office"
+at = 2026-12-24T02:56:25Z
+seq = 146
+
+[[placed]]
+id = "DT-OFFICE-TASK-0181"
+by = "dt-office"
+at = 2026-12-24T04:04:39Z
+seq = 147
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0939"
+by = "dt-office"
+at = 2026-12-24T04:11:53Z
+seq = 148
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0842"
+from = 18
+by = "dt-office"
+at = 2026-12-24T05:07:19Z
+seq = 149
+
+[[placed]]
+id = "DT-STORY-0009"
+from = 18
+by = "dt-office"
+at = 2026-12-24T05:07:50Z
+seq = 150
+
+[[placed]]
+id = "DT-OFFICE-TASK-0182"
+by = "dt-office"
+at = 2026-12-24T06:02:05Z
+seq = 151
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0941"
+by = "dt-office"
+at = 2026-12-24T06:02:42Z
+seq = 152
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0940"
+by = "dt-office"
+at = 2026-12-24T06:02:48Z
+seq = 153
+
+[[placed]]
+id = "SKILLS-TASK-0329"
+by = "dt-office"
+at = 2026-12-24T06:03:19Z
+seq = 154
+
+[[placed]]
+id = "SKILLS-TASK-0330"
+by = "dt-office"
+at = 2026-12-24T06:16:09Z
+seq = 155
+
+[[placed]]
+id = "DT-CONFIG-TASK-0076"
+by = "dt-office"
+at = 2026-12-24T10:12:19Z
+seq = 156
+
+[[placed]]
+id = "DT-CONFIG-TASK-0077"
+by = "dt-office"
+at = 2026-12-24T11:08:32Z
+seq = 157
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0950"
+by = "dt-office"
+at = 2026-12-24T20:20:56Z
+seq = 158
+
+[[placed]]
+id = "DT-DESKTOP-TASK-0429"
+from = 18
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T02:51:37Z
+seq = 159
+
+[[placed]]
+id = "DT-DESKTOP-TASK-0430"
+from = 18
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T02:51:49Z
+seq = 160
+
+[[placed]]
+id = "DT-DESKTOP-TASK-0431"
+from = 18
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T02:51:58Z
+seq = 161
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0775"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 162
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0928"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 163
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0949"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 164
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0959"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 165
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0967"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 166
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0971"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 167
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0979"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 168
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0980"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 169
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0998"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 170
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0779"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 171
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0875"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 172
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0877"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 173
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0900"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 174
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0909"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 175
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0910"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 176
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0911"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 177
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0912"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 178
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0926"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 179
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0944"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 180
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0956"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 181
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0957"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 182
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0999"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 183
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-1000"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 184
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0718"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 185
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0786"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 186
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0787"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 187
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0802"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 188
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0817"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 189
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0974"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 190
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0975"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 191
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0978"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 192
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0747"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 193
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0901"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 194
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0902"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 195
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0908"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 196
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0915"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 197
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0916"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 198
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0936"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 199
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0945"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 200
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0948"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 201
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0960"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 202
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0962"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 203
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0963"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 204
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0966"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 205
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-0972"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:26:39Z
+seq = 206
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-1001"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-26T10:27:34Z
+seq = 207
+
+[[placed]]
+id = "DT-SHARED-TASK-0637"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-27T16:13:08Z
+seq = 208
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-1082"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-27T16:29:55Z
+seq = 209
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-1083"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-27T16:29:56Z
+seq = 210
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-1084"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-27T16:29:56Z
+seq = 211
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-1085"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-27T16:29:57Z
+seq = 212
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-1086"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-27T16:33:53Z
+seq = 213
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-1087"
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-27T17:14:26Z
+seq = 214
+
+[[placed]]
+id = "DT-WORKSPACE-TASK-1090"
+by = "dt-office"
+at = 2026-12-27T18:24:02Z
+seq = 215
+
+[[ended]]
+number = 18
+at = 2026-12-27T19:48:59Z
+
+[[confirmed]]
+story = "DT-STORY-0011"
+criteria = ["DT-OFFICE-REQ-0001 states one model for CUA and Neovim keys in every layer, and every keymap of the suite and every configuration of dt-config follows it"]
+tasks = ["DT-CONFIG-TASK-0048"]
+at = 2026-12-23T10:52:29Z
+seq = 3599
