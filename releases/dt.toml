@@ -944,6 +944,11 @@ key = "01MAXHC8A8FHC0F7A6BKWRCVMV"
 to = ["dt-desktop"]
 at = 2026-12-28T09:13:17Z
 
+[[release_told]]
+key = "01MAXZT1T1FPW98EDB85N040WB"
+to = ["dt-desktop"]
+at = 2026-12-28T09:46:48Z
+
 [[plan_decision]]
 proposal = "dt-office:01MAWMJQ13NRF1SFEMRF00RJB2"
 number = 19
