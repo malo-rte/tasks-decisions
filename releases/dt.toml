@@ -348,6 +348,14 @@ tip = "6fb4d35449a9c9831404e761fe4d79ccf7174c62"
 tell = ["dt-arkiv", "dt-desktop", "dt-net", "dt-install"]
 at = 2026-12-28T01:15:17Z
 
+[[release_closed]]
+key = "01MAX3QKARAGMMM2FTJ81XF4C2"
+outcome = "released"
+tag = "v0.12.0"
+tip = "783867554b99689f2cfeb2cb4259d231a7b18f0b"
+tell = ["dt-install"]
+at = 2026-12-28T01:24:42Z
+
 [[release_told]]
 key = "01MAWBRQNFB4052WY8N5WNCDGD"
 to = ["dt-desktop"]
