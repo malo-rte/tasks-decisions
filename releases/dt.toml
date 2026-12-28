@@ -2773,3 +2773,10 @@ event = "started"
 plan = 3961
 at = 2026-12-28T05:07:10Z
 seq = 3963
+
+[[train]]
+event = "extra-release"
+plan = 3961
+member = "dt-secrets"
+at = 2026-12-28T05:18:34Z
+seq = 3965
