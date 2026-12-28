@@ -2520,3 +2520,10 @@ plan = 3935
 reason = "the lead of the product changed the plan of the release"
 at = 2026-12-28T02:59:13Z
 seq = 3944
+
+[[train]]
+event = "extra-release"
+plan = 3942
+member = "dt-shared"
+at = 2026-12-28T03:22:35Z
+seq = 3946
