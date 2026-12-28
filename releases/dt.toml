@@ -90,6 +90,14 @@ commits = ["3bd64cf52634c831c0a5e0ffabcec4dde3673398"]
 at = 2026-12-27T23:59:10Z
 seq = 3913
 
+[[approved]]
+task = "DT-SECRETS-TASK-0594"
+commits = ["67ecaf3988f7dc7d3e93a21be42121c0a7a0ba7e"]
+by = "dt-office"
+report = "01MAWZBS3MEFW2JKADM6V4N9R0"
+at = 2026-12-28T00:03:51Z
+seq = 3917
+
 [[sent_back]]
 task = "DT-SHARED-TASK-0637"
 comment = "01MAWMJA7GN943DNTCTW6V8WBR"
