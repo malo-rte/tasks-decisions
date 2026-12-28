@@ -466,6 +466,14 @@ by = "dt-office"
 at = 2026-12-28T06:30:21Z
 seq = 3977
 
+[[sent_back]]
+task = "DT-WORKSPACE-TASK-0926"
+comment = "01MAXNFKA7NKCGMWEQG1VNWQPE"
+commits = ["5a1518383e7cc3780f661509e739cac5023975df"]
+by = "dt-office"
+at = 2026-12-28T06:30:23Z
+seq = 3978
+
 [[release_started]]
 key = "01MAWS43YHVMJ24E4RWSD6Q8VZ"
 member = "dt-shared"
