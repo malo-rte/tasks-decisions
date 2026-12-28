@@ -586,6 +586,14 @@ report = "01MAY7SNRCWCRBHSR35W9FE17B"
 at = 2026-12-28T11:50:27Z
 seq = 4007
 
+[[approved]]
+task = "DT-WORKSPACE-TASK-0817"
+commits = ["2cafc92b2195462f15cbd2cb685180a94d786f8e"]
+by = "dt-office"
+report = "01MAY7VKD8QEAMPW45TY0RW43P"
+at = 2026-12-28T11:51:31Z
+seq = 4008
+
 [[sent_back]]
 task = "DT-SHARED-TASK-0637"
 comment = "01MAWMJA7GN943DNTCTW6V8WBR"
