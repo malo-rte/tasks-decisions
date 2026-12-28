@@ -593,6 +593,11 @@ key = "01MAXDAHSGQGZYZ7FKA9BG3Q2W"
 to = ["dt-secrets", "dt-arkiv", "dt-lab", "dt-net", "dt-install"]
 at = 2026-12-28T04:14:11Z
 
+[[release_told]]
+key = "01MAXDAHSGQGZYZ7FKA9BG3Q2W"
+to = ["dt-workspace"]
+at = 2026-12-28T04:14:11Z
+
 [[plan_decision]]
 proposal = "dt-office:01MAWMJQ13NRF1SFEMRF00RJB2"
 number = 19
