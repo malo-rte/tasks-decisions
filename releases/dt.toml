@@ -346,6 +346,17 @@ postponed = []
 removed = []
 at = 2026-12-28T01:51:49Z
 
+[[release_started]]
+key = "01MAX83F3PCRMCR3Q2PKB4ESQR"
+member = "dt-install"
+main = "cb887b9cdd00c9d1d7e0df3615236dc38ebe50ac"
+approved = ["7b53fd812bcfc7bc39bcf1c8f25fc990b5b49355", "8ad9f78ffa931594231cfd94eb2c1d114fb7ad3c", "7f0972031611ad93080aabaf633dedab6776e58a", "2f91c6f738b904fc9383377f3eb8b0ab4728b914"]
+revert = []
+untasked = ["72f6e9c7940fb0c6eb6baea7406c84168a5ff6b6"]
+postponed = []
+removed = []
+at = 2026-12-28T02:36:16Z
+
 [[release_closed]]
 key = "01MAWS46FNRB2C84G13AWBYQ7S"
 outcome = "released"
