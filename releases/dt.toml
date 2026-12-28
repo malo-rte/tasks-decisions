@@ -3829,3 +3829,10 @@ plan = 4059
 member = "dt-config"
 at = 2026-12-28T22:56:50Z
 seq = 4064
+
+[[train]]
+event = "extra-release"
+plan = 4059
+member = "dt-secrets"
+at = 2026-12-28T23:18:29Z
+seq = 4068
