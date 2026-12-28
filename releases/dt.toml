@@ -3383,3 +3383,10 @@ event = "started"
 plan = 4015
 at = 2026-12-28T16:14:22Z
 seq = 4017
+
+[[train]]
+event = "extra-release"
+plan = 4015
+member = "dt-install"
+at = 2026-12-28T16:40:58Z
+seq = 4027
