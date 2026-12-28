@@ -490,6 +490,14 @@ commits = ["16141b3d63eaa06a58ca55db9be3fd75cdd94057"]
 at = 2026-12-28T09:13:18Z
 seq = 3991
 
+[[approved]]
+task = "DT-ARKIV-TASK-0297"
+commits = ["66cedab8a98d223c3b62fd7a88b0cc385bed66b6", "bcfd3ada7b6adacf258609b1462c041df9067b71", "9a76185b059faa5792c405ec689548ca21c12de5"]
+by = "dt-office"
+report = "01MAXZRDTZGFS8XDJPQBHK1YH3"
+at = 2026-12-28T09:29:58Z
+seq = 3995
+
 [[sent_back]]
 task = "DT-SHARED-TASK-0637"
 comment = "01MAWMJA7GN943DNTCTW6V8WBR"
