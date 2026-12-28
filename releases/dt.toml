@@ -434,6 +434,14 @@ report = "01MAXSK3XCNZ9M0SK8VRTNS5XY"
 at = 2026-12-28T07:42:12Z
 seq = 3981
 
+[[approved]]
+task = "DT-WORKSPACE-TASK-0936"
+commits = ["a13f9a1ff51e87f962b8109332d804fb00fcca07"]
+by = "dt-office"
+report = "01MAXSK5G6TE0T5Q6D60R71XRC"
+at = 2026-12-28T07:42:14Z
+seq = 3982
+
 [[sent_back]]
 task = "DT-SHARED-TASK-0637"
 comment = "01MAWMJA7GN943DNTCTW6V8WBR"
