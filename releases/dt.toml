@@ -399,6 +399,11 @@ key = "01MAX216CYPWMW4HMD3J2PSVVN"
 to = ["dt-arkiv"]
 at = 2026-12-28T01:15:19Z
 
+[[release_told]]
+key = "01MAX216CYPWMW4HMD3J2PSVVN"
+to = ["dt-desktop"]
+at = 2026-12-28T01:15:19Z
+
 [[plan_decision]]
 proposal = "dt-office:01MAWMJQ13NRF1SFEMRF00RJB2"
 number = 19
