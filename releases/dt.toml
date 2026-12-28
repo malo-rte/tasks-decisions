@@ -3497,3 +3497,10 @@ event = "started"
 plan = 4033
 at = 2026-12-28T20:58:10Z
 seq = 4034
+
+[[train]]
+event = "stopped"
+plan = 4015
+reason = "the lead of the product changed the plan of the release"
+at = 2026-12-28T20:58:12Z
+seq = 4035
