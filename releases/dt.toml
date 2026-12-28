@@ -485,6 +485,14 @@ outcome = "failed"
 why = "its member reported that the release failed: step 7 (fix on next): ./run-all-tests.sh exited 1. The check rust: unit tests failed only on CPU time: 31 unit tests in 12 crates used more than the budget of 1000 ms each, at a load of 20 to 33, and no test failed its assertions. The developer's decision of 2026-12-28 raises the budget to 10 s, which DT-SHARED-TASK-0661 sets on next. Nothing was committed, tagged or pushed; the release change of step 6 is staged in the checkout. After 0661 is committed on next, please send the request again."
 at = 2026-12-28T03:38:07Z
 
+[[release_closed]]
+key = "01MAXDAHSGQGZYZ7FKA9BG3Q2W"
+outcome = "released"
+tag = "v0.39.0"
+tip = "4c0b3845c88062ab24c6e707b882b289fe8bccf3"
+tell = ["dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-lab", "dt-net", "dt-install"]
+at = 2026-12-28T04:14:08Z
+
 [[release_told]]
 key = "01MAWBRQNFB4052WY8N5WNCDGD"
 to = ["dt-desktop"]
