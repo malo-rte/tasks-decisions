@@ -3496,3 +3496,10 @@ event = "started"
 plan = 4220
 at = 2026-12-29T09:03:30Z
 seq = 4221
+
+[[train]]
+event = "extra-release"
+plan = 4224
+member = "skills"
+at = 2026-12-29T15:46:34Z
+seq = 4264
