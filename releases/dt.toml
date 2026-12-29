@@ -1276,6 +1276,13 @@ tag = "v0.8.0"
 tip = "4bf7a34d3af9758f3e2cfda2e8038b339c95f976"
 at = 2026-12-28T23:00:34Z
 
+[[release_closed]]
+key = "01MAZHD8904FJFS64HJJJHFA66"
+outcome = "released"
+tag = "v0.12.0"
+tip = "cb2c652e92812381388cf3ef9f94fe33d2f30a3d"
+at = 2026-12-29T00:01:21Z
+
 [[release_told]]
 key = "01MAWBRQNFB4052WY8N5WNCDGD"
 to = ["dt-desktop"]
