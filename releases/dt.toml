@@ -44,6 +44,12 @@ to = 21
 at = 2026-12-29T04:34:06Z
 seq = 4112
 
+[[postponed]]
+task = "DT-EMBEDDED-TASK-0154"
+to = 21
+at = 2026-12-29T04:34:07Z
+seq = 4113
+
 [[train]]
 event = "stopped"
 plan = 4099
