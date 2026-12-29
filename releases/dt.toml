@@ -3890,3 +3890,10 @@ plan = 4059
 member = "dt-arkiv"
 at = 2026-12-29T00:29:57Z
 seq = 4078
+
+[[train]]
+event = "stopped"
+plan = 4059
+reason = "the developer made a new decision on the plan of the release"
+at = 2026-12-29T01:02:23Z
+seq = 4080
