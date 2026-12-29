@@ -1,5 +1,5 @@
 number = 24
-tasks = ["DT-NET-TASK-0119", "DT-NET-TASK-0122"]
+tasks = ["DT-NET-TASK-0119", "DT-NET-TASK-0122", "DT-SHARED-TASK-0708", "DT-SHARED-TASK-0709", "DT-SHARED-TASK-0711", "DT-SHARED-TASK-0712", "DT-SHARED-TASK-0717", "DT-SHARED-TASK-0718", "DT-SHARED-TASK-0719", "DT-SHARED-TASK-0720", "DT-SHARED-TASK-0721", "DT-SHARED-TASK-0723", "DT-SHARED-TASK-0725", "DT-SHARED-TASK-0726", "DT-SHARED-TASK-0688", "DT-SHARED-TASK-0689", "DT-SHARED-TASK-0691", "DT-SHARED-TASK-0692"]
 
 [[placed]]
 id = "DT-NET-TASK-0119"
@@ -14,3 +14,99 @@ from = 23
 by = "Mats Loman <mats.loman@rte.se>"
 at = 2026-12-26T08:22:06Z
 seq = 2
+
+[[placed]]
+id = "DT-SHARED-TASK-0708"
+by = "dt-office"
+at = 2026-12-29T09:00:18Z
+seq = 3
+
+[[placed]]
+id = "DT-SHARED-TASK-0709"
+by = "dt-office"
+at = 2026-12-29T09:00:18Z
+seq = 4
+
+[[placed]]
+id = "DT-SHARED-TASK-0711"
+by = "dt-office"
+at = 2026-12-29T09:00:18Z
+seq = 5
+
+[[placed]]
+id = "DT-SHARED-TASK-0712"
+by = "dt-office"
+at = 2026-12-29T09:00:18Z
+seq = 6
+
+[[placed]]
+id = "DT-SHARED-TASK-0717"
+by = "dt-office"
+at = 2026-12-29T09:00:18Z
+seq = 7
+
+[[placed]]
+id = "DT-SHARED-TASK-0718"
+by = "dt-office"
+at = 2026-12-29T09:00:18Z
+seq = 8
+
+[[placed]]
+id = "DT-SHARED-TASK-0719"
+by = "dt-office"
+at = 2026-12-29T09:00:18Z
+seq = 9
+
+[[placed]]
+id = "DT-SHARED-TASK-0720"
+by = "dt-office"
+at = 2026-12-29T09:00:18Z
+seq = 10
+
+[[placed]]
+id = "DT-SHARED-TASK-0721"
+by = "dt-office"
+at = 2026-12-29T09:00:18Z
+seq = 11
+
+[[placed]]
+id = "DT-SHARED-TASK-0723"
+by = "dt-office"
+at = 2026-12-29T09:00:18Z
+seq = 12
+
+[[placed]]
+id = "DT-SHARED-TASK-0725"
+by = "dt-office"
+at = 2026-12-29T09:00:18Z
+seq = 13
+
+[[placed]]
+id = "DT-SHARED-TASK-0726"
+by = "dt-office"
+at = 2026-12-29T09:00:18Z
+seq = 14
+
+[[placed]]
+id = "DT-SHARED-TASK-0688"
+by = "dt-office"
+at = 2026-12-29T09:00:18Z
+seq = 15
+
+[[placed]]
+id = "DT-SHARED-TASK-0689"
+by = "dt-office"
+at = 2026-12-29T09:00:18Z
+seq = 16
+
+[[placed]]
+id = "DT-SHARED-TASK-0691"
+by = "dt-office"
+at = 2026-12-29T09:00:18Z
+seq = 17
+
+[[placed]]
+id = "DT-SHARED-TASK-0692"
+by = "dt-office"
+at = 2026-12-29T09:00:18Z
+seq = 18
