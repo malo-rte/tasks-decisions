@@ -887,19 +887,9 @@ at = 2026-12-20T20:47:07Z
 seq = 3228
 
 [[removed]]
-task = "DT-LAB-TASK-0020"
-at = 2026-12-20T20:47:08Z
-seq = 3229
-
-[[removed]]
 task = "DT-LAB-TASK-0021"
 at = 2026-12-20T20:47:10Z
 seq = 3230
-
-[[removed]]
-task = "DT-LAB-TASK-0023"
-at = 2026-12-20T20:47:12Z
-seq = 3231
 
 [[assigned]]
 commit = "77ed11544bf77846892f2a17bc36c21b7875b856"
