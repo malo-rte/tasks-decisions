@@ -972,6 +972,11 @@ key = "01MB1JZ53WHWSJ66EWMJBJDNNR"
 to = ["dt-lab"]
 at = 2026-12-29T20:51:23Z
 
+[[release_told]]
+key = "01MB1JZ53WHWSJ66EWMJBJDNNR"
+to = ["dt-net"]
+at = 2026-12-29T20:51:24Z
+
 [[plan_decision]]
 proposal = "dt-office:01MB01XTQ7YNTAXQVH513TR623"
 number = 20
