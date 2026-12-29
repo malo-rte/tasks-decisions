@@ -14,6 +14,12 @@ to = 21
 at = 2026-12-29T04:33:59Z
 seq = 4107
 
+[[postponed]]
+task = "DT-LAB-TASK-0039"
+to = 21
+at = 2026-12-29T04:34:00Z
+seq = 4108
+
 [[train]]
 event = "stopped"
 plan = 4099
