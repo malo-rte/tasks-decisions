@@ -3503,3 +3503,11 @@ plan = 4224
 member = "skills"
 at = 2026-12-29T15:46:34Z
 seq = 4264
+
+[[train]]
+event = "stopped"
+plan = 4224
+member = "skills"
+reason = "the trial release of skills found steps of its release that would fail: image: the image localhost/ws-tools:77ca24e59d2c was built before the commit 0b3409451ed9 on `next` changed the profiles of its container; `wsctl product member up skills dt --rebuild` builds it again, so the train sent no request to skills or to dt-office, dt-workspace, dt-secrets, dt-arkiv, dt-desktop, dt-lab, dt-net and dt-install, which wait for its release, the trial release of dt-shared found steps of its release that would fail: image: the image localhost/ws-tools:4deb8d4bdb7e was built before the commit 6e9fcb12ca46 on `next` changed the profiles of its container; `wsctl product member up dt-shared dt --rebuild` builds it again, so the train sent no request to dt-shared or to dt-workspace, dt-secrets, dt-arkiv, dt-desktop, dt-lab, dt-net and dt-install, which wait for its release and the trial release of dt-config found steps of its release that would fail: image: the image localhost/ws-tools:3946885a8a50 was built before the commit 705c2ffbe102 on `next` changed the profiles of its container; `wsctl product member up dt-config dt --rebuild` builds it again, so the train sent no request to dt-config; the train goes on once skills fixes the steps that its trial release reported, dt-shared fixes the steps that its trial release reported and dt-config fixes the steps that its trial release reported"
+at = 2026-12-29T15:46:37Z
+seq = 4265
