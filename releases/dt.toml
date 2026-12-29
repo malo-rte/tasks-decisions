@@ -609,6 +609,11 @@ key = "01MB0GN2AG49106TF5SEDF8S4F"
 to = ["dt-config"]
 at = 2026-12-29T09:42:17Z
 
+[[release_told]]
+key = "01MB0GN2AG49106TF5SEDF8S4F"
+to = ["dt-net"]
+at = 2026-12-29T09:42:17Z
+
 [[plan_decision]]
 proposal = "dt-office:01MB01XTQ7YNTAXQVH513TR623"
 number = 20
