@@ -1,0 +1,3 @@
+by = "dt-office"
+since = 2026-12-29T01:40:45Z
+questions = ["Is dt-shared v0.41.0 the common base of release 19, so that dt-secrets and dt-arkiv also adopt it in extra releases, or does release 19 stay on v0.40.0 with DT-WORKSPACE-TASK-1389 and 1365 moved to release 20?"]
