@@ -64,6 +64,15 @@ to = 21
 at = 2026-12-29T04:39:02Z
 seq = 4115
 
+[[plan_decision]]
+proposal = "dt-office:01MB01XTQ7YNTAXQVH513TR623"
+number = 20
+outcome = "approved"
+members = ["skills", "dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-lab", "dt-config", "dt-net", "dt-install"]
+by = "Mats Loman <mats.loman@rte.se>"
+at = 2026-12-29T04:49:33Z
+seq = 4117
+
 [[train]]
 event = "stopped"
 plan = 4099
