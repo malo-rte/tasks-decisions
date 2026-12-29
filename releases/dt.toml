@@ -1337,6 +1337,13 @@ tip = "4aea438e651cd334a2b2ca2832d9f1b64295a00a"
 tell = ["dt-desktop"]
 at = 2026-12-29T00:34:02Z
 
+[[release_closed]]
+key = "01MAZNYHG7ARN8HYGP26E4WXAV"
+outcome = "released"
+tag = "v0.9.0"
+tip = "960e531f57bd0028e3b55f190dd6a615ae41c5c5"
+at = 2026-12-29T01:20:38Z
+
 [[release_told]]
 key = "01MAWBRQNFB4052WY8N5WNCDGD"
 to = ["dt-desktop"]
