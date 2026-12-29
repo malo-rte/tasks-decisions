@@ -962,6 +962,11 @@ key = "01MB1JZ53WHWSJ66EWMJBJDNNR"
 to = ["dt-arkiv"]
 at = 2026-12-29T20:51:23Z
 
+[[release_told]]
+key = "01MB1JZ53WHWSJ66EWMJBJDNNR"
+to = ["dt-desktop"]
+at = 2026-12-29T20:51:23Z
+
 [[plan_decision]]
 proposal = "dt-office:01MB01XTQ7YNTAXQVH513TR623"
 number = 20
