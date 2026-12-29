@@ -846,6 +846,14 @@ commits = ["2a265ba3cee07baacde4af4d3de078ff69a6c11a", "60297e0f73835d6233f2f38d
 at = 2026-12-29T02:05:40Z
 seq = 4094
 
+[[approved]]
+task = "DT-DESKTOP-TASK-0591"
+commits = ["be34ae3b62a57d797c6e299d3b572f80c43b22df"]
+by = "dt-office"
+report = "01MAZWJVAZCX5CRB24DP71A5BF"
+at = 2026-12-29T03:12:58Z
+seq = 4096
+
 [[sent_back]]
 task = "DT-SHARED-TASK-0637"
 comment = "01MAWMJA7GN943DNTCTW6V8WBR"
