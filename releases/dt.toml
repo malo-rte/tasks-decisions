@@ -4371,3 +4371,11 @@ event = "started"
 plan = 4301
 at = 2026-12-30T05:10:41Z
 seq = 4313
+
+[[train]]
+event = "stopped"
+plan = 4322
+member = "dt-install"
+reason = "the release of dt-install failed; step 14, Build the packages, failed: the build of a target failed, and the targets that built were added (error: the nix build of dt-install v0.10.0 failed; the debian and arch targets were skipped because the tag has no definition of them); `wsctl packages build dt-install v0.10.0` on the host builds the packages again, and the release train runs the step again when it is started again, or `taskctl release accept-failed` accepts the release without them"
+at = 2026-12-30T07:46:47Z
+seq = 4323
