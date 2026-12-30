@@ -162,6 +162,14 @@ by = "dt-office"
 at = 2026-12-30T10:26:22Z
 seq = 4439
 
+[[sent_back]]
+task = "DT-SECRETS-TASK-0513"
+comment = "01MB37YZ7C1TXR0KYPQ6H5JAXD"
+commits = ["dc3682f4ad070271ed155840a48d01e4a6cd10de"]
+by = "dt-office"
+at = 2026-12-30T10:29:33Z
+seq = 4446
+
 [[postponed]]
 task = "DT-INSTALL-TASK-0070"
 to = 21
