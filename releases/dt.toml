@@ -959,6 +959,17 @@ postponed = ["DT-LAB-TASK-0037", "DT-LAB-TASK-0039", "DT-LAB-TASK-0040", "DT-LAB
 removed = []
 at = 2026-12-30T01:20:53Z
 
+[[release_started]]
+key = "01MB28K6P4GKBQKK0N9W9AACMC"
+member = "dt-config"
+main = "cb2c652e92812381388cf3ef9f94fe33d2f30a3d"
+approved = ["d4677945bf836e2f0379e30edb7060f41245cf47", "87bd2bec339ff7d8ff1d7307e841386420f3718c", "d5249c10f80ce5f49edd5d5e0208f8d1ce87dbbd", "8b0774225eba50e59150363572e3e7c6fe14946b", "2ed4a96239c7524610b128b1e4309958ae0528fd", "f6e3b74b48cf274af82cfb8107b06512f830e938", "705c2ffbe10293ecb851aa572be7cd933a4ce9b1"]
+revert = []
+untasked = ["96ec56359194e524df73ca0ada4d875998f851c7"]
+postponed = []
+removed = []
+at = 2026-12-30T01:21:15Z
+
 [[release_closed]]
 key = "01MB0GN2AG49106TF5SEDF8S4F"
 outcome = "released"
