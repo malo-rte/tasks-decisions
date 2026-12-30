@@ -805,12 +805,6 @@ by = "dt-office"
 at = 2026-12-21T20:31:38Z
 seq = 3377
 
-[[postponed]]
-task = "DT-SHARED-TASK-0547"
-to = 18
-at = 2026-12-20T20:45:37Z
-seq = 3200
-
 [[assigned]]
 commit = "77ed11544bf77846892f2a17bc36c21b7875b856"
 task = "DT-OFFICE-TASK-0149"
