@@ -1138,6 +1138,12 @@ tip = "526d686ac19f31db979f9c9a085a03e3e77f6e43"
 packages = "built"
 at = 2026-12-30T03:12:09Z
 
+[[release_closed]]
+key = "01MB2EEVT1QYF5GY1WK0QZP4VH"
+outcome = "failed"
+why = 'its member reported that the release failed: Step 10, the push of main, v0.50.0 and refs/notes/tests: the release guard of origin refused it with "c39d547ed8c6: its change is not the inverse of f01acdfbddc8". f01acdfb is an empty commit (a Changelog: none trailer for DT-WORKSPACE-TASK-1348), so its revert c39d547e is empty too, and is_inverse of taskctl-core requires a patch ID, which an empty commit lacks. Nothing reached origin; the release commit, the merge, the signed tag and the note are local only. I ask the developer for a yes to run release-request restore-main, and to review again with f01acdfb in untasked instead of revert, then send a new request.'
+at = 2026-12-30T03:28:54Z
+
 [[release_told]]
 key = "01MB0GN2AG49106TF5SEDF8S4F"
 to = ["dt-embedded"]
