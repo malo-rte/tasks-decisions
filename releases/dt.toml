@@ -1026,6 +1026,12 @@ to = 22
 at = 2026-12-30T11:16:32Z
 seq = 4455
 
+[[postponed]]
+task = "DT-SHARED-TASK-0703"
+to = 24
+at = 2026-12-30T13:41:56Z
+seq = 4499
+
 [[release_started]]
 key = "01MB3FN1SM3J9HVW9WT0AAG8KF"
 member = "skills"
@@ -1169,11 +1175,21 @@ by = "dt-office"
 at = 2026-12-30T13:35:23Z
 seq = 4496
 
+[[plan_decision]]
+proposal = "dt-office:01MB32HY9BMEBHVAS2QBAPX57T"
+number = 21
+outcome = "edited"
+reason = "Postpone DT-SHARED-TASK-0703 to release 24 of dt."
+keeps_train = true
+by = "dt-office"
+at = 2026-12-30T13:41:56Z
+seq = 4500
+
 [plan_decision.plan]
 product = "dt"
 number = 21
 by = "dt-office"
-at = 2026-12-30T13:35:19Z
+at = 2026-12-30T13:41:44Z
 stories = []
 order = ["skills", "dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-lab", "dt-config", "dt-net", "dt-install"]
 critical_path = ["task:DT-SHARED-TASK-0697", "task:DT-SHARED-TASK-0716", "task:DT-SHARED-TASK-0727", "release:dt-shared", "task:DT-SECRETS-TASK-0511", "task:DT-SECRETS-TASK-0447", "task:DT-SECRETS-TASK-0548", "release:dt-secrets", "task:DT-ARKIV-TASK-0316", "release:dt-arkiv", "task:DT-DESKTOP-TASK-0498", "task:DT-DESKTOP-TASK-0369", "task:DT-DESKTOP-TASK-0430", "release:dt-desktop"]
@@ -1181,12 +1197,12 @@ critical_path = ["task:DT-SHARED-TASK-0697", "task:DT-SHARED-TASK-0716", "task:D
 [plan_decision.plan.base]
 dt-arkiv = "76977cce9de4ac389dd29d3bda03546ba168b59f"
 dt-config = "2762b47e68d0b519e99eb037a0435928c69fcc81"
-dt-desktop = "a30478d9b19ef96fb7164c30013bc5fd65401558"
+dt-desktop = "d85cd136642c23e0fa6aec6e0641bcef89c09a3f"
 dt-install = "cccc0e3221e0361b54398d2ed50bf20c65821f34"
 dt-lab = "01f26f11d1e7bc2d34463620d71b07bbebca371e"
 dt-net = "64ef5fb6e17eee48cbcbe1e1b85891c82c817d26"
 dt-office = "8f96e42051b23b450a8995da8523af74a1f32d00"
-dt-secrets = "bdb671ea5deaa447bab021883cf554e0937741e8"
+dt-secrets = "36fe673a37039a1b3ff091d87d4487507f2d0828"
 dt-shared = "34576ef85ec8a0910a0166009420030628149f0f"
 dt-workspace = "ff1924070b81dc89ee9b56982cbd04ecd17245d6"
 skills = "cbf3f4b2e1ba22d72cc337489e1cebd81869681e"
@@ -1194,30 +1210,6 @@ skills = "cbf3f4b2e1ba22d72cc337489e1cebd81869681e"
 [[plan_decision.plan.task]]
 id = "DT-INSTALL-TASK-0074"
 member = "dt-install"
-
-[[plan_decision.plan.task]]
-id = "DT-ARKIV-TASK-0212"
-member = "dt-arkiv"
-
-[[plan_decision.plan.task]]
-id = "DT-DESKTOP-TASK-0498"
-member = "dt-desktop"
-
-[[plan_decision.plan.task]]
-id = "DT-DESKTOP-TASK-0369"
-member = "dt-desktop"
-
-[[plan_decision.plan.task]]
-id = "DT-DESKTOP-TASK-0490"
-member = "dt-desktop"
-
-[[plan_decision.plan.task]]
-id = "DT-DESKTOP-TASK-0492"
-member = "dt-desktop"
-
-[[plan_decision.plan.task]]
-id = "DT-DESKTOP-TASK-0430"
-member = "dt-desktop"
 
 [[plan_decision.plan.task]]
 id = "DT-SHARED-TASK-0572"
@@ -1352,8 +1344,36 @@ id = "DT-DESKTOP-TASK-0429"
 member = "dt-desktop"
 
 [[plan_decision.plan.task]]
+id = "DT-ARKIV-TASK-0212"
+member = "dt-arkiv"
+
+[[plan_decision.plan.task]]
+id = "DT-DESKTOP-TASK-0498"
+member = "dt-desktop"
+
+[[plan_decision.plan.task]]
+id = "DT-DESKTOP-TASK-0369"
+member = "dt-desktop"
+
+[[plan_decision.plan.task]]
+id = "DT-DESKTOP-TASK-0490"
+member = "dt-desktop"
+
+[[plan_decision.plan.task]]
+id = "DT-DESKTOP-TASK-0492"
+member = "dt-desktop"
+
+[[plan_decision.plan.task]]
+id = "DT-DESKTOP-TASK-0430"
+member = "dt-desktop"
+
+[[plan_decision.plan.task]]
 id = "DT-SHARED-TASK-0547"
 member = "dt-shared"
+
+[[plan_decision.plan.task]]
+id = "DT-SECRETS-TASK-0622"
+member = "dt-secrets"
 
 [[plan_decision.plan.task]]
 id = "DT-SECRETS-TASK-0458"
@@ -1370,10 +1390,6 @@ member = "dt-shared"
 [[plan_decision.plan.task]]
 id = "DT-SHARED-TASK-0585"
 member = "dt-shared"
-
-[[plan_decision.plan.task]]
-id = "DT-SECRETS-TASK-0622"
-member = "dt-secrets"
 
 [[plan_decision.plan.task]]
 id = "DT-SECRETS-TASK-0514"
@@ -1605,10 +1621,6 @@ member = "dt-shared"
 
 [[plan_decision.plan.task]]
 id = "DT-SHARED-TASK-0702"
-member = "dt-shared"
-
-[[plan_decision.plan.task]]
-id = "DT-SHARED-TASK-0703"
 member = "dt-shared"
 
 [[plan_decision.plan.task]]
@@ -1870,66 +1882,6 @@ member = "dt-workspace"
 [[plan_decision.plan.wait]]
 before = "task:DT-INSTALL-TASK-0074"
 after = "release:dt-install"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-ARKIV-TASK-0212"
-after = "release:dt-arkiv"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-DESKTOP-TASK-0498"
-after = "release:dt-desktop"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-ARKIV-TASK-0212"
-after = "task:DT-DESKTOP-TASK-0369"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "release:dt-arkiv"
-after = "release:dt-desktop"
-kind = "work"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-DESKTOP-TASK-0498"
-after = "task:DT-DESKTOP-TASK-0369"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-DESKTOP-TASK-0369"
-after = "release:dt-desktop"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-DESKTOP-TASK-0490"
-after = "release:dt-desktop"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-DESKTOP-TASK-0492"
-after = "release:dt-desktop"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-DESKTOP-TASK-0369"
-after = "task:DT-DESKTOP-TASK-0430"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-DESKTOP-TASK-0490"
-after = "task:DT-DESKTOP-TASK-0430"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-DESKTOP-TASK-0492"
-after = "task:DT-DESKTOP-TASK-0430"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-DESKTOP-TASK-0430"
-after = "release:dt-desktop"
 kind = "release"
 
 [[plan_decision.plan.wait]]
@@ -2228,8 +2180,73 @@ after = "release:dt-desktop"
 kind = "release"
 
 [[plan_decision.plan.wait]]
+before = "task:DT-ARKIV-TASK-0212"
+after = "release:dt-arkiv"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-DESKTOP-TASK-0498"
+after = "release:dt-desktop"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-ARKIV-TASK-0212"
+after = "task:DT-DESKTOP-TASK-0369"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "release:dt-arkiv"
+after = "release:dt-desktop"
+kind = "work"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-DESKTOP-TASK-0498"
+after = "task:DT-DESKTOP-TASK-0369"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-DESKTOP-TASK-0369"
+after = "release:dt-desktop"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-DESKTOP-TASK-0490"
+after = "release:dt-desktop"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-DESKTOP-TASK-0492"
+after = "release:dt-desktop"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-DESKTOP-TASK-0369"
+after = "task:DT-DESKTOP-TASK-0430"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-DESKTOP-TASK-0490"
+after = "task:DT-DESKTOP-TASK-0430"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-DESKTOP-TASK-0492"
+after = "task:DT-DESKTOP-TASK-0430"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-DESKTOP-TASK-0430"
+after = "release:dt-desktop"
+kind = "release"
+
+[[plan_decision.plan.wait]]
 before = "task:DT-SHARED-TASK-0547"
 after = "release:dt-shared"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-SECRETS-TASK-0622"
+after = "release:dt-secrets"
 kind = "release"
 
 [[plan_decision.plan.wait]]
@@ -2241,6 +2258,11 @@ kind = "task"
 before = "release:dt-shared"
 after = "release:dt-secrets"
 kind = "work"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-SECRETS-TASK-0622"
+after = "task:DT-SECRETS-TASK-0458"
+kind = "task"
 
 [[plan_decision.plan.wait]]
 before = "task:DT-SECRETS-TASK-0458"
@@ -2260,11 +2282,6 @@ kind = "release"
 [[plan_decision.plan.wait]]
 before = "task:DT-SHARED-TASK-0585"
 after = "release:dt-shared"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-SECRETS-TASK-0622"
-after = "release:dt-secrets"
 kind = "release"
 
 [[plan_decision.plan.wait]]
@@ -2659,16 +2676,6 @@ kind = "task"
 
 [[plan_decision.plan.wait]]
 before = "task:DT-SHARED-TASK-0702"
-after = "release:dt-shared"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-SHARED-TASK-0697"
-after = "task:DT-SHARED-TASK-0703"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-SHARED-TASK-0703"
 after = "release:dt-shared"
 kind = "release"
 
