@@ -862,6 +862,12 @@ to = 21
 at = 2026-12-29T19:07:35Z
 seq = 4272
 
+[[postponed]]
+task = "DT-WORKSPACE-TASK-1348"
+to = 21
+at = 2026-12-30T00:57:42Z
+seq = 4281
+
 [[release_started]]
 key = "01MB0GN2AG49106TF5SEDF8S4F"
 member = "skills"
@@ -1327,27 +1333,37 @@ by = "dt-office"
 at = 2026-12-29T19:07:35Z
 seq = 4273
 
+[[plan_decision]]
+proposal = "dt-office:01MB01XTQ7YNTAXQVH513TR623"
+number = 20
+outcome = "edited"
+reason = "Postpone DT-WORKSPACE-TASK-1348 to release 21 of dt."
+keeps_train = true
+by = "dt-office"
+at = 2026-12-30T00:57:42Z
+seq = 4282
+
 [plan_decision.plan]
 product = "dt"
 number = 20
 by = "dt-office"
-at = 2026-12-29T19:07:34Z
+at = 2026-12-30T00:57:40Z
 stories = []
 order = ["skills", "dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-lab", "dt-config", "dt-net", "dt-install"]
-critical_path = ["task:SKILLS-TASK-0356", "task:SKILLS-TASK-0357", "release:skills", "task:DT-SHARED-TASK-0687", "release:dt-shared", "task:DT-SECRETS-TASK-0606", "release:dt-secrets", "task:DT-ARKIV-TASK-0306", "release:dt-arkiv", "task:DT-DESKTOP-TASK-0623", "release:dt-desktop"]
+critical_path = ["task:SKILLS-TASK-0356", "task:SKILLS-TASK-0357", "release:skills", "task:DT-SHARED-TASK-0687", "release:dt-shared", "task:DT-SECRETS-TASK-0606", "release:dt-secrets", "task:DT-ARKIV-TASK-0306", "release:dt-arkiv", "task:DT-DESKTOP-TASK-0623", "task:DT-DESKTOP-TASK-0620", "release:dt-desktop"]
 outside = []
 
 [plan_decision.plan.base]
-dt-arkiv = "bef42991efd842db5445ae539eddc1562be3bf0f"
+dt-arkiv = "6f0154d1e3233f3908cbe64f87ecb7ad81512acb"
 dt-config = "705c2ffbe10293ecb851aa572be7cd933a4ce9b1"
 dt-desktop = "9e799de868235d4c19cd463900492ae33b58d14e"
-dt-install = "07254f991f2809f4a2e29eb4c07bc9ba499e2a62"
-dt-lab = "10e1bcc0ecb1a85ab69161bb748eb724fe71d6db"
-dt-net = "52966d9f3cc85b1d7de42b8325ed02c56ee84c11"
+dt-install = "397c88dc2238793fe90ef27c0f75ef99e367e42e"
+dt-lab = "309954a79c7c5e8bb16f02c669ccfbb187e45211"
+dt-net = "13b7815d023442f24d77dd792d913fa998b2c3cd"
 dt-office = "e50835af783b78c088928e4fc090da0267e9af54"
-dt-secrets = "5df2bc2af5a9b10e00d37595419ff2a792a74724"
-dt-shared = "6e9fcb12ca46e48419a6901a51dbeed828bff52e"
-dt-workspace = "53f371ca2ec229eb091fe82209cd8c840dbd675c"
+dt-secrets = "50fa542078a0d7b4af7e43436a28aa2a67b7728d"
+dt-shared = "a1d95e0f152e41a2f590b571fe0f5ee5098bf4c6"
+dt-workspace = "46070349a82c53cb20a0c46d7ae07e26d7019da3"
 skills = "4d85b9ad38effc2d66b946a4830cd56bbcfa35e1"
 
 [[plan_decision.plan.task]]
@@ -1565,14 +1581,6 @@ member = "skills"
 [[plan_decision.plan.task]]
 id = "DT-NET-TASK-0147"
 member = "dt-net"
-
-[[plan_decision.plan.task]]
-id = "SKILLS-TASK-0382"
-member = "skills"
-
-[[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-1348"
-member = "dt-workspace"
 
 [[plan_decision.plan.task]]
 id = "DT-WORKSPACE-TASK-1349"
@@ -1943,10 +1951,6 @@ id = "DT-CONFIG-TASK-0120"
 member = "dt-config"
 
 [[plan_decision.plan.task]]
-id = "DT-DESKTOP-TASK-0620"
-member = "dt-desktop"
-
-[[plan_decision.plan.task]]
 id = "DT-DESKTOP-TASK-0621"
 member = "dt-desktop"
 
@@ -1956,6 +1960,10 @@ member = "dt-desktop"
 
 [[plan_decision.plan.task]]
 id = "DT-DESKTOP-TASK-0623"
+member = "dt-desktop"
+
+[[plan_decision.plan.task]]
+id = "DT-DESKTOP-TASK-0620"
 member = "dt-desktop"
 
 [[plan_decision.plan.task]]
@@ -2321,26 +2329,6 @@ kind = "release"
 [[plan_decision.plan.wait]]
 before = "task:DT-NET-TASK-0147"
 after = "release:dt-net"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:SKILLS-TASK-0382"
-after = "release:skills"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:SKILLS-TASK-0382"
-after = "task:DT-WORKSPACE-TASK-1348"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "release:skills"
-after = "release:dt-workspace"
-kind = "work"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-1348"
-after = "release:dt-workspace"
 kind = "release"
 
 [[plan_decision.plan.wait]]
@@ -2894,11 +2882,6 @@ after = "release:dt-config"
 kind = "release"
 
 [[plan_decision.plan.wait]]
-before = "task:DT-DESKTOP-TASK-0620"
-after = "release:dt-desktop"
-kind = "release"
-
-[[plan_decision.plan.wait]]
 before = "task:DT-DESKTOP-TASK-0621"
 after = "release:dt-desktop"
 kind = "release"
@@ -2910,6 +2893,26 @@ kind = "release"
 
 [[plan_decision.plan.wait]]
 before = "task:DT-DESKTOP-TASK-0623"
+after = "release:dt-desktop"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-DESKTOP-TASK-0621"
+after = "task:DT-DESKTOP-TASK-0620"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-DESKTOP-TASK-0622"
+after = "task:DT-DESKTOP-TASK-0620"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-DESKTOP-TASK-0623"
+after = "task:DT-DESKTOP-TASK-0620"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-DESKTOP-TASK-0620"
 after = "release:dt-desktop"
 kind = "release"
 
@@ -2995,6 +2998,11 @@ kind = "dependency"
 
 [[plan_decision.plan.wait]]
 before = "release:dt-shared"
+after = "release:dt-workspace"
+kind = "dependency"
+
+[[plan_decision.plan.wait]]
+before = "release:skills"
 after = "release:dt-workspace"
 kind = "dependency"
 
@@ -3541,6 +3549,27 @@ conflict = []
 pack_files = []
 
 [[plan_decision.plan.revert]]
+member = "dt-workspace"
+commit = "7bc2cc8415b1d51538466053766564cced7f8e03"
+task = "DT-WORKSPACE-TASK-1348"
+conflict = []
+pack_files = [".claude/container/profiles/tools/permissions.json", ".claude/pack-manifest.json", ".claude/skills/task-tracker/SKILL.md", ".claude/skills/task-tracker/scripts/session_wake.py", ".claude/skills/task-tracker/scripts/test_session_wake.py"]
+
+[[plan_decision.plan.revert]]
+member = "dt-workspace"
+commit = "53f371ca2ec229eb091fe82209cd8c840dbd675c"
+task = "DT-WORKSPACE-TASK-1348"
+conflict = []
+pack_files = [".claude/container/profiles/tools/permissions.json", ".claude/pack-manifest.json", ".claude/skills/task-tracker/SKILL.md", ".claude/skills/task-tracker/scripts/session_wake.py", ".claude/skills/task-tracker/scripts/test_session_wake.py"]
+
+[[plan_decision.plan.revert]]
+member = "dt-workspace"
+commit = "e8d511290056b105c8d76fc140f88a173ae84c89"
+task = "DT-WORKSPACE-TASK-1348"
+conflict = ["docs/INDEX.adoc"]
+pack_files = []
+
+[[plan_decision.plan.revert]]
 member = "dt-arkiv"
 commit = "bef42991efd842db5445ae539eddc1562be3bf0f"
 task = "DT-ARKIV-TASK-0312"
@@ -3551,13 +3580,8 @@ pack_files = [".claude/container/profiles/tools/permissions.json", ".claude/pack
 member = "dt-install"
 commit = "a1c044c55fb434b1715d0c90f1c5b2d4e5e77861"
 task = "DT-INSTALL-TASK-0070"
-conflict = []
+conflict = ["project.kdl"]
 pack_files = []
-
-[[plan_decision.plan.needs_input]]
-task = "DT-WORKSPACE-TASK-1348"
-member = "dt-workspace"
-questions = ["skills v0.47.0 is adopted on next (53f371ca). For step 4, the session images need a rebuild on the host with wsctl image build, and then a restart of dt-workspace's session. May I ask you to do both, so that I can measure the event in the new session?"]
 
 [[plan_decision.plan.adoption]]
 member = "dt-office"
