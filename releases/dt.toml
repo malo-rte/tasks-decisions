@@ -4406,3 +4406,9 @@ plan = 4322
 reason = "the developer stopped the release train"
 at = 2026-12-30T08:27:54Z
 seq = 4326
+
+[[train]]
+event = "started"
+plan = 4322
+at = 2026-12-30T08:28:24Z
+seq = 4327
