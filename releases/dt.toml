@@ -3566,6 +3566,12 @@ reason = "the trial release of skills found steps of its release that would fail
 at = 2026-12-30T10:35:23Z
 seq = 4451
 
+[[train]]
+event = "started"
+plan = 4467
+at = 2026-12-30T12:43:52Z
+seq = 4476
+
 [[placed]]
 id = "DT-INSTALL-TASK-0070"
 from = 20
