@@ -4392,6 +4392,12 @@ reason = "the trial release of dt-shared found steps of its release that would f
 at = 2026-12-30T19:23:02Z
 seq = 4553
 
+[[train]]
+event = "started"
+plan = 4537
+at = 2026-12-30T22:31:57Z
+seq = 4570
+
 [[placed]]
 id = "DT-INSTALL-TASK-0070"
 from = 20
