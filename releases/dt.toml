@@ -1225,6 +1225,17 @@ postponed = []
 removed = []
 at = 2026-12-30T05:58:17Z
 
+[[release_started]]
+key = "01MB2Y2N3XH6WQXJR90Y2RK014"
+member = "dt-install"
+main = "960e531f57bd0028e3b55f190dd6a615ae41c5c5"
+approved = ["32cdbc27d02a0818656dbb5b60405f40f171a028", "f37d6d3913442a1058e67989c7e21fc074f88871", "f4368324388dbfde6cfeeac6ca79e831e7828ef8", "07254f991f2809f4a2e29eb4c07bc9ba499e2a62", "397c88dc2238793fe90ef27c0f75ef99e367e42e", "a6b132d9c9dd25e97d73fd721a2a9e472ff165e8", "c4378a214cf6ebba9dbe391713e269826f0dd574"]
+revert = []
+untasked = ["a1c044c55fb434b1715d0c90f1c5b2d4e5e77861", "3e2853a3616d7ce4736b924ca9484c405dfe4fcb"]
+postponed = ["DT-INSTALL-TASK-0070", "DT-INSTALL-TASK-0047", "DT-INSTALL-TASK-0074"]
+removed = []
+at = 2026-12-30T07:36:44Z
+
 [[release_closed]]
 key = "01MB0GN2AG49106TF5SEDF8S4F"
 outcome = "released"
