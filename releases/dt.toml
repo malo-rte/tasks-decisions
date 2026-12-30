@@ -3832,3 +3832,11 @@ event = "started"
 plan = 4283
 at = 2026-12-30T01:05:21Z
 seq = 4284
+
+[[train]]
+event = "stopped"
+plan = 4283
+member = "dt-lab"
+reason = "the release of dt-lab failed; its member reported that the release failed: step 7: ./run-all-tests.sh exited 1. Two component tests compare the output of --version with the fixed text 0.1.0 and fail at version 0.2.0: help_and_version_print_on_standard_output_and_exit_0 in cli/dt-lab-net-identity/tests/component_dt_lab_net_identity_scpi.rs:184 and in cli/dt-lab-usb-identity/tests/component_dt_lab_usb_identity_serial.rs:164. The fix is a commit on next that compares with the crate's version, in a task that the developer reviews; then send the request again. Nothing is pushed, and next is unchanged on origin."
+at = 2026-12-30T01:23:41Z
+seq = 4287
