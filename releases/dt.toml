@@ -1208,6 +1208,17 @@ postponed = ["DT-ARKIV-TASK-0312"]
 removed = []
 at = 2026-12-30T05:22:37Z
 
+[[release_started]]
+key = "01MB2REG7FS301D0FA1Z760DBR"
+member = "dt-desktop"
+main = "b4e35cfc1489455cd412cd095d109536e4b95771"
+approved = ["2e5eb375cac8d79629a56af2490dfabd562f3c95", "f8916d633f976945f73e47a3e843ccad19ea155d", "ec48f1ab5b8b0573ff2885622fd78857baa155e6", "ec48f1ab5b8b0573ff2885622fd78857baa155e6", "ec48f1ab5b8b0573ff2885622fd78857baa155e6", "c3b56d0cec866b9760a82115729a160c0a0d4680", "ec48f1ab5b8b0573ff2885622fd78857baa155e6", "9e799de868235d4c19cd463900492ae33b58d14e"]
+revert = []
+untasked = ["f3da2e87929f66c88b133a8c64199de05c7c27bb"]
+postponed = []
+removed = []
+at = 2026-12-30T05:58:17Z
+
 [[release_closed]]
 key = "01MB0GN2AG49106TF5SEDF8S4F"
 outcome = "released"
