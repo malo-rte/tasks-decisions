@@ -117,6 +117,12 @@ to = 22
 at = 2026-12-30T08:40:44Z
 seq = 4350
 
+[[postponed]]
+task = "DT-WORKSPACE-TASK-1424"
+to = 22
+at = 2026-12-30T08:40:45Z
+seq = 4351
+
 [[plan_decision]]
 proposal = "dt-office:01MB01XTQ7YNTAXQVH513TR623"
 number = 20
