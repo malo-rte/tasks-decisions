@@ -352,6 +352,14 @@ commits = ["1811781b6ca74acd3ea2978fd8235616ae168a42"]
 at = 2026-12-30T13:20:48Z
 seq = 4484
 
+[[approved]]
+task = "DT-ARKIV-TASK-0317"
+commits = ["76977cce9de4ac389dd29d3bda03546ba168b59f"]
+by = "dt-office"
+report = "01MB3J8848DXZAXZM6YJT90PJC"
+at = 2026-12-30T13:29:23Z
+seq = 4485
+
 [[sent_back]]
 task = "DT-INSTALL-TASK-0041"
 comment = "01MB37S4MMFYSER3T879W9CNN1"
