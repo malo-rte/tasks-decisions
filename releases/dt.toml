@@ -1361,6 +1361,15 @@ tip = "ce422f464c401e2e4bba3a4d68d41c8f325bc952"
 packages = "built"
 at = 2026-12-30T07:00:54Z
 
+[[release_closed]]
+key = "01MB2Y2N3XH6WQXJR90Y2RK014"
+outcome = "failed"
+tag = "v0.10.0"
+tip = "88c97bd7049962a027282b19a500447bf5148d27"
+why = "step 14, Build the packages, failed: the build of a target failed, and the targets that built were added (error: the nix build of dt-install v0.10.0 failed; the debian and arch targets were skipped because the tag has no definition of them); `wsctl packages build dt-install v0.10.0` on the host builds the packages again, and the release train runs the step again when it is started again, or `taskctl release accept-failed` accepts the release without them"
+packages = "failed"
+at = 2026-12-30T07:40:42Z
+
 [[release_told]]
 key = "01MB0GN2AG49106TF5SEDF8S4F"
 to = ["dt-embedded"]
