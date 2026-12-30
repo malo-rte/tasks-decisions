@@ -1615,6 +1615,15 @@ tip = "c9af0475ced4be5b5f7fcd1978b7e9670396f456"
 packages = "built"
 at = 2026-12-30T22:35:18Z
 
+[[release_closed]]
+key = "01MB4HCAQ4EKJZYWCHKQ69WQ01"
+outcome = "released"
+tag = "v0.43.0"
+tip = "1576e0079fb1af4c08d9e5c678ae133e7783a247"
+tell = ["dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-lab", "dt-net", "dt-install"]
+packages = "built"
+at = 2026-12-30T22:42:21Z
+
 [[release_told]]
 key = "01MB3FN1SM3J9HVW9WT0AAG8KF"
 to = ["dt-embedded"]
