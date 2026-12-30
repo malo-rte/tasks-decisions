@@ -106,6 +106,14 @@ report = "01MB37QJ7WRFX2T94TZKWSKAFK"
 at = 2026-12-30T10:25:30Z
 seq = 4438
 
+[[sent_back]]
+task = "DT-INSTALL-TASK-0041"
+comment = "01MB37S4MMFYSER3T879W9CNN1"
+commits = ["d1221f1b5f98efa24cbf51f8f333b3bda1053650"]
+by = "dt-office"
+at = 2026-12-30T10:26:22Z
+seq = 4439
+
 [[postponed]]
 task = "DT-INSTALL-TASK-0070"
 to = 21
