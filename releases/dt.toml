@@ -1022,6 +1022,12 @@ tip = "ddaf85ebaf6d07f9219685a3702153154ad006c2"
 packages = "built"
 at = 2026-12-30T01:24:17Z
 
+[[release_closed]]
+key = "01MB28JASJ6MMS2PNK2ZW0JWBS"
+outcome = "failed"
+why = "its member reported that the release failed: step 7: the full test run failed 1 of 78 checks, rust: deny. cargo deny reports advisory RUSTSEC-2026-0740 on zbus 6.9.0 in Cargo.lock: one D-Bus message can end a service's bus connection or make it use up to 3 GiB of memory. zbus 6.10.0 fixes it and is inside the requirement ^6, so the fix is a Cargo.lock update on next in a task. Please choose that task, review its commit, and send the request again. Nothing was committed or pushed; the checkout has the staged changes of step 6 only."
+at = 2026-12-30T01:29:20Z
+
 [[release_told]]
 key = "01MB0GN2AG49106TF5SEDF8S4F"
 to = ["dt-embedded"]
