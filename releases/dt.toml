@@ -4258,6 +4258,14 @@ plan = 4467
 at = 2026-12-30T12:43:52Z
 seq = 4476
 
+[[train]]
+event = "stopped"
+plan = 4537
+member = "dt-shared"
+reason = "the trial release of dt-shared found steps of its release that would fail: image: the image localhost/ws-tools:07e5b23d2e01 was built before the commit 5572a225ff2b on `next` changed the profiles of its container; `wsctl product member up dt-shared dt --rebuild` builds it again, so the train sent no request to dt-shared or to dt-workspace, dt-secrets, dt-arkiv, dt-desktop, dt-lab, dt-net and dt-install, which wait for its release and the trial release of dt-config found steps of its release that would fail: image: the image localhost/ws-tools:302768d4a8e6 was built before the commit 2762b47e68d0 on `next` changed the profiles of its container; `wsctl product member up dt-config dt --rebuild` builds it again, so the train sent no request to dt-config; the train goes on once dt-shared fixes the steps that its trial release reported and dt-config fixes the steps that its trial release reported"
+at = 2026-12-30T19:23:02Z
+seq = 4553
+
 [[placed]]
 id = "DT-INSTALL-TASK-0070"
 from = 20
