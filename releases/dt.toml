@@ -1159,6 +1159,14 @@ tell = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-
 packages = "built"
 at = 2026-12-30T12:52:59Z
 
+[[release_closed]]
+key = "01MB3KB61WW5R0ER9P5D2ER9DF"
+outcome = "released"
+tag = "v0.17.0"
+tip = "6c80799f7c5c953b12e814c2fc1f63f4ff42c562"
+packages = "no-packages"
+at = 2026-12-30T15:50:12Z
+
 [[release_told]]
 key = "01MB3FN1SM3J9HVW9WT0AAG8KF"
 to = ["dt-embedded"]
