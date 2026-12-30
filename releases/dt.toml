@@ -500,6 +500,14 @@ report = "01MB3S4HFQJKE8YKY5VKF01E8A"
 at = 2026-12-30T15:29:41Z
 seq = 4512
 
+[[approved]]
+task = "DT-WORKSPACE-TASK-1447"
+commits = ["85fc112e4cfb888d314b29acad1035aa8a7ba785", "70ba98db5ee27a767a4b7a5b174c063bec62026d", "ca2eaf00e64dfa242000ad94a9bb17f503542f40"]
+by = "dt-office"
+report = "01MB3TFX539PFPA53B7HFKQCMV"
+at = 2026-12-30T15:53:23Z
+seq = 4513
+
 [[sent_back]]
 task = "DT-INSTALL-TASK-0041"
 comment = "01MB37S4MMFYSER3T879W9CNN1"
