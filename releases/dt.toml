@@ -953,6 +953,12 @@ tell = ["dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-lab", "dt-ne
 packages = "built"
 at = 2026-12-29T20:50:02Z
 
+[[release_closed]]
+key = "01MB1JZB9J3W57WSEE2HFQ72RV"
+outcome = "failed"
+why = "its member reported that the release failed: Step 7, the full test run, exited 3: run-all-tests.sh defaulted to dt-treemenu_0.10.0-1_amd64.deb, which the local package repository no longer contains. The fix, DT-CONFIG-TASK-0129, is on next in commit f6e3b74, and the full test run passes with it. Nothing of the release was committed, and main is unchanged. Please make a new release request that includes DT-CONFIG-TASK-0129."
+at = 2026-12-30T01:19:55Z
+
 [[release_told]]
 key = "01MB0GN2AG49106TF5SEDF8S4F"
 to = ["dt-embedded"]
