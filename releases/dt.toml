@@ -1130,6 +1130,14 @@ tip = "c3c58c03f07ebe953e1ab5253da66ee82e6f9dc7"
 packages = "no-packages"
 at = 2026-12-30T02:18:02Z
 
+[[release_closed]]
+key = "01MB2BS3FPHTE33BKQMXNGK7M0"
+outcome = "released"
+tag = "v0.2.0"
+tip = "526d686ac19f31db979f9c9a085a03e3e77f6e43"
+packages = "built"
+at = 2026-12-30T03:12:09Z
+
 [[release_told]]
 key = "01MB0GN2AG49106TF5SEDF8S4F"
 to = ["dt-embedded"]
