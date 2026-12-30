@@ -1197,6 +1197,11 @@ tell = ["dt-arkiv", "dt-desktop", "dt-net", "dt-install"]
 packages = "built"
 at = 2026-12-30T03:15:57Z
 
+[[release_closed]]
+key = "01MB2HBJCPJMSNXAAYKDVH7XJD"
+outcome = "refused"
+at = 2026-12-30T03:54:36Z
+
 [[release_told]]
 key = "01MB0GN2AG49106TF5SEDF8S4F"
 to = ["dt-embedded"]
