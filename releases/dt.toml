@@ -1026,6 +1026,12 @@ to = 21
 at = 2026-12-30T07:36:40Z
 seq = 4321
 
+[[postponed]]
+task = "DT-INSTALL-TASK-0070"
+to = 21
+at = 2026-12-30T08:21:52Z
+seq = 4325
+
 [[kept]]
 commit = "a1c044c55fb434b1715d0c90f1c5b2d4e5e77861"
 reason = "DT-INSTALL-TASK-0072 adopts dt-shared v0.42.0 over this v0.41.0 adoption, so its revert conflicts in project.kdl"
