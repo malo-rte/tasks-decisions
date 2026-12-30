@@ -1014,6 +1014,14 @@ key = "01MB28HTX42WA6R8W4V1ZWDB42"
 outcome = "withdrawn"
 at = 2026-12-30T01:23:41Z
 
+[[release_closed]]
+key = "01MB28K6P4GKBQKK0N9W9AACMC"
+outcome = "released"
+tag = "v0.13.0"
+tip = "ddaf85ebaf6d07f9219685a3702153154ad006c2"
+packages = "built"
+at = 2026-12-30T01:24:17Z
+
 [[release_told]]
 key = "01MB0GN2AG49106TF5SEDF8S4F"
 to = ["dt-embedded"]
