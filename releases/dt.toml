@@ -1370,6 +1370,14 @@ why = "step 14, Build the packages, failed: the build of a target failed, and th
 packages = "failed"
 at = 2026-12-30T07:40:42Z
 
+[[release_closed]]
+key = "01MB2Y2N3XH6WQXJR90Y2RK014"
+outcome = "released"
+tag = "v0.10.0"
+tip = "88c97bd7049962a027282b19a500447bf5148d27"
+accepted = "the tag v0.10.0 exists and is pushed; step 14 failed because the nix build fetches the old devtools input from GitHub (DT-INSTALL-TASK-0041, release 21), and dt-install lists no programs to package; the developer chose on 2026-12-30 to accept it"
+at = 2026-12-30T07:47:31Z
+
 [[release_told]]
 key = "01MB0GN2AG49106TF5SEDF8S4F"
 to = ["dt-embedded"]
