@@ -1,3 +1,0 @@
-by = "dt-office"
-since = 2026-12-30T07:47:16Z
-questions = ["dt-install v0.10.0 failed at step 14 because the nix build fetches the old devtools input from GitHub; accept the release without packages, or build them on the host?"]
