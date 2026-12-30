@@ -1003,6 +1003,12 @@ outcome = "failed"
 why = "its member reported that the release failed: Step 7, the full test run, exited 3: run-all-tests.sh defaulted to dt-treemenu_0.10.0-1_amd64.deb, which the local package repository no longer contains. The fix, DT-CONFIG-TASK-0129, is on next in commit f6e3b74, and the full test run passes with it. Nothing of the release was committed, and main is unchanged. Please make a new release request that includes DT-CONFIG-TASK-0129."
 at = 2026-12-30T01:19:55Z
 
+[[release_closed]]
+key = "01MB28K0HD2QYE0CBA8EDBHHG7"
+outcome = "failed"
+why = "its member reported that the release failed: step 7: ./run-all-tests.sh exited 1. Two component tests compare the output of --version with the fixed text 0.1.0 and fail at version 0.2.0: help_and_version_print_on_standard_output_and_exit_0 in cli/dt-lab-net-identity/tests/component_dt_lab_net_identity_scpi.rs:184 and in cli/dt-lab-usb-identity/tests/component_dt_lab_usb_identity_serial.rs:164. The fix is a commit on next that compares with the crate's version, in a task that the developer reviews; then send the request again. Nothing is pushed, and next is unchanged on origin."
+at = 2026-12-30T01:23:40Z
+
 [[release_told]]
 key = "01MB0GN2AG49106TF5SEDF8S4F"
 to = ["dt-embedded"]
