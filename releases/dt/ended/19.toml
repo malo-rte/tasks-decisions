@@ -1059,12 +1059,6 @@ to = 20
 at = 2026-12-29T01:43:30Z
 seq = 4090
 
-[[postponed]]
-task = "DT-INSTALL-TASK-0070"
-to = 20
-at = 2026-12-29T01:43:34Z
-seq = 4092
-
 [[release_started]]
 key = "01MAWS43YHVMJ24E4RWSD6Q8VZ"
 member = "dt-shared"
