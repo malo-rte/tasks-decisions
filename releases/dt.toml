@@ -2961,3 +2961,9 @@ member = "dt-net"
 reason = "the release of dt-net failed; the daemon refused its request: failed: the workspace daemon did not reply within 5 seconds"
 at = 2026-12-30T03:54:40Z
 seq = 4307
+
+[[train]]
+event = "started"
+plan = 4301
+at = 2026-12-30T03:55:56Z
+seq = 4308
