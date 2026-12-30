@@ -56,6 +56,13 @@ plan = 4330
 at = 2026-12-30T08:33:39Z
 seq = 4331
 
+[[train]]
+event = "stopped"
+plan = 4322
+reason = "the developer made a new decision on the plan of the release"
+at = 2026-12-30T08:33:57Z
+seq = 4332
+
 [[placed]]
 id = "DT-INSTALL-TASK-0070"
 from = 20
