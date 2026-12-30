@@ -926,6 +926,11 @@ tell = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-
 packages = "built"
 at = 2026-12-30T12:52:59Z
 
+[[release_told]]
+key = "01MB3FN1SM3J9HVW9WT0AAG8KF"
+to = ["dt-embedded"]
+at = 2026-12-30T13:08:32Z
+
 [[plan_decision]]
 proposal = "dt-office:01MB01XTQ7YNTAXQVH513TR623"
 number = 20
