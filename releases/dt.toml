@@ -786,6 +786,14 @@ by = "dt-office"
 at = 2026-12-30T18:03:11Z
 seq = 4533
 
+[[sent_back]]
+task = "DT-DESKTOP-TASK-0596"
+comment = "01MB425X5E9JZMQ78YQDW01GBJ"
+commits = ["117b5fa7e25f37b64e3e78cf5c2b6d64b11933eb", "1e7a31f8f8ebbd20722c5e8ca10603f9989c62cd", "45114f2104f95d01c9c8aae95890b10fa2c4f6f5", "778cc3bc122c8a60b872a053fb4219a60abad2bd", "dd5fc08e927a8399f88b7a9afb22c968f3bca839", "9e040dbee4854c0814cc65985771f939f62b1370"]
+by = "dt-office"
+at = 2026-12-30T18:07:43Z
+seq = 4535
+
 [[postponed]]
 task = "DT-INSTALL-TASK-0070"
 to = 21
