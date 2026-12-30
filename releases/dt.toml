@@ -3021,3 +3021,11 @@ event = "started"
 plan = 4301
 at = 2026-12-30T03:55:56Z
 seq = 4308
+
+[[train]]
+event = "stopped"
+plan = 4301
+member = "dt-net"
+reason = "the release of dt-net failed; the daemon refused its request: pending: dt-net has the release request 01MB2HBS3078HXVR6FF7023QRQ, which is open; wait for its report, or withdraw it while it is open, before you make another"
+at = 2026-12-30T04:14:50Z
+seq = 4312
