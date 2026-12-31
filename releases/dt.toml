@@ -1856,6 +1856,17 @@ postponed = []
 removed = []
 at = 2026-12-31T04:58:30Z
 
+[[release_started]]
+key = "01MB57G6WY4HQ9A0Z6XABQ86BJ"
+member = "dt-lab"
+main = "526d686ac19f31db979f9c9a085a03e3e77f6e43"
+approved = ["c7ab54831447df81f466190208e7be1302dee791", "333448a180fae458acf9335edefa1518627b64c5", "b96df7595e1efb2556cd3ab702dc51b78f088d82", "0b1a8973ae73d1a5c2c426eaf4dd9e2075b58092", "8e502434a6bb8a4cfc1f57be71b08fb317a75634", "ee0529c1cd0b767f1514928feeb4e5927816e318", "a81c183f0a319633cecef02976e0bd1a85f3cbb3", "3f1af4eb6e5c45cac500cb67216efcef775b1c1d", "f84e72bad333b5a2f6e40618a13e541b3d91f695", "3a1b6945bbcf0502c4bf692e9938bedbd4214ed2", "6b168deaa3728741d9244150ab80f51a3ee9a77c", "ae85105215adf98d6aee208f2e7fe902d2574e0f", "e395fe140112f7527ace040b4098ffc614c32152", "01f26f11d1e7bc2d34463620d71b07bbebca371e"]
+revert = []
+untasked = ["6082248556a5a45aacd803770741f699c1ce3b62"]
+postponed = ["DT-LAB-TASK-0043"]
+removed = []
+at = 2026-12-31T04:59:51Z
+
 [[release_closed]]
 key = "01MB3FN1SM3J9HVW9WT0AAG8KF"
 outcome = "released"
