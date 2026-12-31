@@ -1754,6 +1754,12 @@ to = 22
 at = 2026-12-31T02:22:11Z
 seq = 4589
 
+[[postponed]]
+task = "DT-LAB-TASK-0043"
+to = 22
+at = 2026-12-31T04:28:20Z
+seq = 4607
+
 [[release_started]]
 key = "01MB3FN1SM3J9HVW9WT0AAG8KF"
 member = "skills"
@@ -2144,26 +2150,37 @@ by = "dt-office"
 at = 2026-12-31T02:22:11Z
 seq = 4590
 
+[[plan_decision]]
+proposal = "dt-office:01MB32HY9BMEBHVAS2QBAPX57T"
+number = 21
+outcome = "edited"
+reason = "Postpone DT-LAB-TASK-0043 to release 22 of dt."
+keeps_train = true
+by = "dt-office"
+at = 2026-12-31T04:28:20Z
+seq = 4608
+
 [plan_decision.plan]
 product = "dt"
 number = 21
 by = "dt-office"
-at = 2026-12-31T02:22:09Z
+at = 2026-12-31T04:28:19Z
 stories = []
 order = ["skills", "dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-desktop", "dt-lab", "dt-config", "dt-net", "dt-install"]
 critical_path = ["task:DT-SHARED-TASK-0697", "task:DT-SHARED-TASK-0705", "task:DT-SHARED-TASK-0716", "task:DT-SHARED-TASK-0727", "release:dt-shared", "task:DT-SECRETS-TASK-0511", "task:DT-SECRETS-TASK-0447", "task:DT-SECRETS-TASK-0548", "release:dt-secrets", "task:DT-ARKIV-TASK-0316", "task:DT-ARKIV-TASK-0315", "release:dt-arkiv", "task:DT-DESKTOP-TASK-0498", "task:DT-DESKTOP-TASK-0369", "task:DT-DESKTOP-TASK-0430", "release:dt-desktop"]
+outside = []
 
 [plan_decision.plan.base]
-dt-arkiv = "f44eb2fbc0da14be97a31024308aeda18205b74c"
+dt-arkiv = "172b4a45a359f08e79e5a0cd17b4502dc8f5c65d"
 dt-config = "8e2f10085d23ce5ab7ea43f735fb0dce5c4c6f27"
 dt-desktop = "8dc1302152254c67545de72a6b4b3897a0560388"
-dt-install = "ab66d27e4ba2870197d0e0f7de553b96a1632d9c"
+dt-install = "6f7bfe86cb56ed77e4bac49b9c1754d2210ed6b4"
 dt-lab = "e395fe140112f7527ace040b4098ffc614c32152"
-dt-net = "4dcebb10464a35d52a71d5dae38929b376cb71b8"
-dt-office = "8b96cc66ea591e7b46d7b14f1bcfe4ff1c28a375"
-dt-secrets = "d33969e59c536599efe1b6664ce14defbeafaf35"
+dt-net = "6728bf1a8a2288c513d434a16b1daf5a153f6165"
+dt-office = "9d6c432ace87782cc585e2e20c64391c31246b6d"
+dt-secrets = "ed66382282eb838b3b716b6c98432f8b25e17f3d"
 dt-shared = "2607c9c5a921b79ef772172de231324c37c56666"
-dt-workspace = "32e1aa065c171323bf031100a90508c5c46bd32c"
+dt-workspace = "e872cabb1d99eddc9f09a727acb1d936e51ffa57"
 skills = "cbf3f4b2e1ba22d72cc337489e1cebd81869681e"
 
 [[plan_decision.plan.task]]
@@ -2537,14 +2554,6 @@ member = "dt-workspace"
 [[plan_decision.plan.task]]
 id = "DT-WORKSPACE-TASK-1331"
 member = "dt-workspace"
-
-[[plan_decision.plan.task]]
-id = "DT-LAB-TASK-0038"
-member = "dt-lab"
-
-[[plan_decision.plan.task]]
-id = "DT-LAB-TASK-0043"
-member = "dt-lab"
 
 [[plan_decision.plan.task]]
 id = "DT-OFFICE-TASK-0218"
@@ -3583,31 +3592,6 @@ after = "release:dt-workspace"
 kind = "release"
 
 [[plan_decision.plan.wait]]
-before = "task:DT-LAB-TASK-0035"
-after = "task:DT-LAB-TASK-0038"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-LAB-TASK-0038"
-after = "release:dt-lab"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-LAB-TASK-0035"
-after = "task:DT-LAB-TASK-0043"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-LAB-TASK-0038"
-after = "task:DT-LAB-TASK-0043"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-LAB-TASK-0043"
-after = "release:dt-lab"
-kind = "release"
-
-[[plan_decision.plan.wait]]
 before = "task:DT-OFFICE-TASK-0218"
 after = "release:dt-office"
 kind = "release"
@@ -4634,6 +4618,18 @@ kind = "crate"
 
 [[plan_decision.plan.revert]]
 member = "dt-office"
+commit = "9d6c432ace87782cc585e2e20c64391c31246b6d"
+conflict = []
+pack_files = []
+
+[[plan_decision.plan.revert]]
+member = "dt-office"
+commit = "9b08b00e4f82cd719b924e56405b1a24fce0891b"
+conflict = []
+pack_files = []
+
+[[plan_decision.plan.revert]]
+member = "dt-office"
 commit = "8b96cc66ea591e7b46d7b14f1bcfe4ff1c28a375"
 conflict = []
 pack_files = []
@@ -4661,11 +4657,6 @@ member = "dt-office"
 commit = "45cd6490384773173de788a51446ce596448310f"
 conflict = []
 pack_files = []
-
-[[plan_decision.plan.outside]]
-task = "DT-LAB-TASK-0043"
-waits_for = "the first flashing tool of dt-lab, which does not exist yet"
-why = "mark"
 
 [[plan_decision.plan.adoption]]
 member = "dt-office"
@@ -4766,7 +4757,7 @@ dependency = "skills"
 [[plan_decision.plan.shared_crate]]
 member = "dt-arkiv"
 owner = "dt-shared"
-crates = ["dt-kdl", "dt-secure", "dt-timing", "dt-wire"]
+crates = ["dt-kdl", "dt-secure", "dt-spawn", "dt-timing", "dt-wire"]
 through = ["dt-secrets", "dt-shared"]
 
 [[plan_decision.plan.shared_crate]]
