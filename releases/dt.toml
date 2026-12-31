@@ -4906,6 +4906,14 @@ plan = 4590
 at = 2026-12-31T03:20:01Z
 seq = 4603
 
+[[train]]
+event = "stopped"
+plan = 4608
+member = "dt-arkiv"
+reason = "the trial release of dt-arkiv found steps of its release that would fail: image: the image localhost/ws-tools:07e5b23d2e01 was built before the commit 76977cce9de4 on `next` changed the profiles of its container; `wsctl product member up dt-arkiv dt --rebuild` builds it again, so the train sent no request to dt-arkiv or to dt-desktop, which waits for its release, the trial release of dt-lab found steps of its release that would fail: image: the image localhost/ws-tools:f943b2f6c5d3 was built before the commit 01f26f11d1e7 on `next` changed the profiles of its container; `wsctl product member up dt-lab dt --rebuild` builds it again, so the train sent no request to dt-lab and the trial release of dt-net found steps of its release that would fail: image: the image localhost/ws-tools:c10ce46c96c3 was built before the commit 64ef5fb6e17e on `next` changed the profiles of its container; `wsctl product member up dt-net dt --rebuild` builds it again, so the train sent no request to dt-net or to dt-install, which waits for its release; the train goes on once dt-arkiv fixes the steps that its trial release reported, dt-lab fixes the steps that its trial release reported and dt-net fixes the steps that its trial release reported"
+at = 2026-12-31T04:28:36Z
+seq = 4609
+
 [[placed]]
 id = "DT-INSTALL-TASK-0070"
 from = 20
