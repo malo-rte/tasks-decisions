@@ -2044,6 +2044,15 @@ tip = "2168aea572f30f59b5cd7f6e9c9f5bbe7df9e3e3"
 accepted = "The tag v0.11.0 exists and its full test run passed. Step 14 failed because the Nix build of the installer fetches the flake input devtools, the old private dev-tools repository, over ssh, which the build container cannot run. v0.10.0 had the same input. The developer accepted the release without its Nix package on 2026-12-31; dt-install removes the input in release 22."
 at = 2026-12-31T09:15:04Z
 
+[[release_closed]]
+key = "01MB5CB21X9MEXDSA6J052JGPN"
+outcome = "released"
+tag = "v0.52.0"
+tip = "11206b936cdd859df05c751fd12c65548fcb1b0f"
+tell = ["dt-desktop"]
+packages = "built"
+at = 2026-12-31T09:00:10Z
+
 [[release_told]]
 key = "01MB3FN1SM3J9HVW9WT0AAG8KF"
 to = ["dt-embedded"]
