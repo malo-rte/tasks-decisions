@@ -1956,6 +1956,15 @@ tell = ["dt-install"]
 packages = "built"
 at = 2026-12-31T05:02:40Z
 
+[[release_closed]]
+key = "01MB57FYZE4WXNAHAKWW4CK1QZ"
+outcome = "released"
+tag = "v0.23.0"
+tip = "9a8f946f9cf3a46aaccf7d51f9e01ebc75ae2665"
+tell = ["dt-desktop"]
+packages = "built"
+at = 2026-12-31T05:07:16Z
+
 [[release_told]]
 key = "01MB3FN1SM3J9HVW9WT0AAG8KF"
 to = ["dt-embedded"]
