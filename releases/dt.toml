@@ -415,6 +415,12 @@ commits = ["605ab95244f64875916bf7ec85c6902f845e67ec"]
 at = 2026-12-31T15:52:18Z
 seq = 4707
 
+[[approved]]
+task = "DT-DESKTOP-TASK-0657"
+commits = ["904dc89425d70926a8bf00a24fbba741c728925e", "d03ec4616b2e0905b9712bbbed3179c6e1d30ee2"]
+at = 2026-12-31T15:52:18Z
+seq = 4708
+
 [[removed]]
 task = "DT-INSTALL-TASK-0070"
 at = 2026-12-31T10:41:57Z
