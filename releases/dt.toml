@@ -2027,6 +2027,15 @@ tell = ["dt-desktop"]
 packages = "built"
 at = 2026-12-31T05:07:16Z
 
+[[release_closed]]
+key = "01MB597Q703X5QMVYA2E6N15BV"
+outcome = "failed"
+tag = "v0.11.0"
+tip = "2168aea572f30f59b5cd7f6e9c9f5bbe7df9e3e3"
+why = "step 14, Build the packages, failed: the build of a target failed, and the targets that built were added (error: the nix build of dt-install v0.11.0 failed; the debian and arch targets were skipped because the tag has no definition of them); `wsctl packages build dt-install v0.11.0` on the host builds the packages again, and the release train runs the step again when it is started again, or `taskctl release accept-failed` accepts the release without them"
+packages = "failed"
+at = 2026-12-31T08:53:42Z
+
 [[release_told]]
 key = "01MB3FN1SM3J9HVW9WT0AAG8KF"
 to = ["dt-embedded"]
