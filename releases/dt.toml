@@ -1947,6 +1947,15 @@ tip = "c7a0af73913df1608bc5c9258ac90d792670002c"
 packages = "built"
 at = 2026-12-31T05:04:32Z
 
+[[release_closed]]
+key = "01MB57GCNC4S4JGYW6YP56JEM5"
+outcome = "released"
+tag = "v0.14.0"
+tip = "19a3f7fc81c13855713281c0bbf23100eafba4c4"
+tell = ["dt-install"]
+packages = "built"
+at = 2026-12-31T05:02:40Z
+
 [[release_told]]
 key = "01MB3FN1SM3J9HVW9WT0AAG8KF"
 to = ["dt-embedded"]
