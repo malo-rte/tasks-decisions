@@ -4922,6 +4922,12 @@ reason = "the trial release of dt-arkiv found steps of its release that would fa
 at = 2026-12-31T04:28:36Z
 seq = 4609
 
+[[train]]
+event = "started"
+plan = 4608
+at = 2026-12-31T04:58:23Z
+seq = 4611
+
 [[placed]]
 id = "DT-INSTALL-TASK-0070"
 from = 20
