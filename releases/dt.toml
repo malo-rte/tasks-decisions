@@ -5024,6 +5024,13 @@ plan = 4608
 at = 2026-12-31T04:58:23Z
 seq = 4611
 
+[[train]]
+event = "extra-release"
+plan = 4608
+member = "dt-workspace"
+at = 2026-12-31T06:24:26Z
+seq = 4614
+
 [[placed]]
 id = "DT-INSTALL-TASK-0070"
 from = 20
