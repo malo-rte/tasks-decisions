@@ -2198,6 +2198,11 @@ key = "01MB57FYZE4WXNAHAKWW4CK1QZ"
 to = ["dt-desktop"]
 at = 2026-12-31T05:18:37Z
 
+[[release_told]]
+key = "01MB5CB21X9MEXDSA6J052JGPN"
+to = ["dt-desktop"]
+at = 2026-12-31T09:15:44Z
+
 [[plan_decision]]
 proposal = "dt-office:01MB01XTQ7YNTAXQVH513TR623"
 number = 20
