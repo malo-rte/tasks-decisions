@@ -1993,6 +1993,11 @@ key = "01MB51TB0WYJ358XSBV5C3YN8S"
 to = ["dt-desktop"]
 at = 2026-12-31T04:07:16Z
 
+[[release_told]]
+key = "01MB51TB0WYJ358XSBV5C3YN8S"
+to = ["dt-net"]
+at = 2026-12-31T04:07:17Z
+
 [[plan_decision]]
 proposal = "dt-office:01MB01XTQ7YNTAXQVH513TR623"
 number = 20
