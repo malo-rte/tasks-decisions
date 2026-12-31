@@ -4813,6 +4813,13 @@ member = "dt-shared"
 at = 2026-12-31T01:15:25Z
 seq = 4585
 
+[[train]]
+event = "stopped"
+plan = 4590
+reason = "the developer stopped the release train"
+at = 2026-12-31T03:18:26Z
+seq = 4602
+
 [[placed]]
 id = "DT-INSTALL-TASK-0070"
 from = 20
