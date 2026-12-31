@@ -1939,6 +1939,14 @@ tell = ["dt-arkiv", "dt-desktop", "dt-net", "dt-install"]
 packages = "built"
 at = 2026-12-31T03:37:17Z
 
+[[release_closed]]
+key = "01MB57G6WY4HQ9A0Z6XABQ86BJ"
+outcome = "released"
+tag = "v0.3.0"
+tip = "c7a0af73913df1608bc5c9258ac90d792670002c"
+packages = "built"
+at = 2026-12-31T05:04:32Z
+
 [[release_told]]
 key = "01MB3FN1SM3J9HVW9WT0AAG8KF"
 to = ["dt-embedded"]
