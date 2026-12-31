@@ -1670,6 +1670,17 @@ postponed = ["DT-CONFIG-TASK-0084"]
 removed = []
 at = 2026-12-30T22:33:23Z
 
+[[release_started]]
+key = "01MB4TN6B66DJKQ7ENATJRCDDE"
+member = "dt-shared"
+main = "1576e0079fb1af4c08d9e5c678ae133e7783a247"
+approved = ["9d03862ced7fcde06ab5b06c93539e364b019a5c"]
+revert = []
+untasked = ["f587a056e4e2f2247fbc41f3129b01137ff5dc2a"]
+postponed = ["DT-SHARED-TASK-0703"]
+removed = []
+at = 2026-12-31T01:15:25Z
+
 [[release_closed]]
 key = "01MB3FN1SM3J9HVW9WT0AAG8KF"
 outcome = "released"
