@@ -445,6 +445,12 @@ to = 23
 at = 2026-12-31T16:42:11Z
 seq = 4714
 
+[[postponed]]
+task = "DT-ARKIV-TASK-0283"
+to = 23
+at = 2026-12-31T19:06:07Z
+seq = 4719
+
 [[removed]]
 task = "DT-INSTALL-TASK-0070"
 at = 2026-12-31T10:41:57Z
@@ -659,11 +665,21 @@ by = "dt-office"
 at = 2026-12-31T19:05:52Z
 seq = 4718
 
+[[plan_decision]]
+proposal = "dt-office:01MB5TGJEE7J14YFEFKG8PSCB6"
+number = 22
+outcome = "edited"
+reason = "Postpone DT-ARKIV-TASK-0283 to a future release of dt."
+keeps_train = true
+by = "dt-office"
+at = 2026-12-31T19:06:07Z
+seq = 4720
+
 [plan_decision.plan]
 product = "dt"
 number = 22
 by = "dt-office"
-at = 2026-12-31T19:05:48Z
+at = 2026-12-31T19:06:04Z
 stories = []
 order = ["skills", "dt-shared", "dt-secrets", "dt-workspace", "dt-office", "dt-arkiv", "dt-desktop", "dt-lab", "dt-config", "dt-net", "dt-install", "dt-kernel"]
 critical_path = ["task:SKILLS-TASK-0301", "task:SKILLS-TASK-0308", "task:SKILLS-TASK-0309", "task:SKILLS-TASK-0310", "release:skills", "task:DT-SHARED-TASK-0769", "release:dt-shared", "task:DT-SECRETS-TASK-0622", "task:DT-SECRETS-TASK-0458", "release:dt-secrets", "task:DT-ARKIV-TASK-0322", "release:dt-arkiv", "task:DT-DESKTOP-TASK-0665", "release:dt-desktop", "release:dt-config"]
@@ -1613,14 +1629,6 @@ member = "skills"
 [[plan_decision.plan.task]]
 id = "DT-NET-TASK-0084"
 member = "dt-net"
-
-[[plan_decision.plan.task]]
-id = "DT-SHARED-TASK-0784"
-member = "dt-shared"
-
-[[plan_decision.plan.task]]
-id = "DT-ARKIV-TASK-0283"
-member = "dt-arkiv"
 
 [[plan_decision.plan.task]]
 id = "DT-ARKIV-TASK-0286"
@@ -3922,26 +3930,6 @@ after = "release:dt-net"
 kind = "release"
 
 [[plan_decision.plan.wait]]
-before = "task:DT-SHARED-TASK-0784"
-after = "release:dt-shared"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-SHARED-TASK-0784"
-after = "task:DT-ARKIV-TASK-0283"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "release:dt-shared"
-after = "release:dt-arkiv"
-kind = "work"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-ARKIV-TASK-0283"
-after = "release:dt-arkiv"
-kind = "release"
-
-[[plan_decision.plan.wait]]
 before = "task:DT-ARKIV-TASK-0286"
 after = "release:dt-arkiv"
 kind = "release"
@@ -5419,6 +5407,11 @@ kind = "dependency"
 [[plan_decision.plan.wait]]
 before = "release:skills"
 after = "release:dt-secrets"
+kind = "dependency"
+
+[[plan_decision.plan.wait]]
+before = "release:dt-shared"
+after = "release:dt-arkiv"
 kind = "dependency"
 
 [[plan_decision.plan.wait]]
