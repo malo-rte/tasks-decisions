@@ -1568,12 +1568,6 @@ at = 2026-12-06T08:13:15Z
 seq = 2031
 
 [[postponed]]
-task = "DT-LAB-TASK-0006"
-to = 4
-at = 2026-12-01T16:50:18Z
-seq = 1746
-
-[[postponed]]
 task = "DT-OFFICE-TASK-0073"
 to = 4
 at = 2026-12-01T16:52:08Z
