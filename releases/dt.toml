@@ -439,6 +439,12 @@ to = 23
 at = 2026-12-31T16:22:46Z
 seq = 4712
 
+[[postponed]]
+task = "DT-INSTALL-TASK-0042"
+to = 23
+at = 2026-12-31T16:42:11Z
+seq = 4714
+
 [[removed]]
 task = "DT-INSTALL-TASK-0070"
 at = 2026-12-31T10:41:57Z
@@ -613,11 +619,21 @@ by = "dt-office"
 at = 2026-12-31T16:22:46Z
 seq = 4713
 
+[[plan_decision]]
+proposal = "dt-office:01MB5TGJEE7J14YFEFKG8PSCB6"
+number = 22
+outcome = "edited"
+reason = "Postpone DT-INSTALL-TASK-0042 to a future release of dt."
+keeps_train = true
+by = "dt-office"
+at = 2026-12-31T16:42:11Z
+seq = 4715
+
 [plan_decision.plan]
 product = "dt"
 number = 22
 by = "dt-office"
-at = 2026-12-31T16:22:42Z
+at = 2026-12-31T16:42:06Z
 stories = []
 order = ["skills", "dt-shared", "dt-secrets", "dt-workspace", "dt-office", "dt-arkiv", "dt-desktop", "dt-lab", "dt-config", "dt-net", "dt-install", "dt-kernel"]
 critical_path = ["task:SKILLS-TASK-0301", "task:SKILLS-TASK-0308", "task:SKILLS-TASK-0309", "task:SKILLS-TASK-0310", "release:skills", "task:DT-SHARED-TASK-0769", "release:dt-shared", "task:DT-SECRETS-TASK-0622", "task:DT-SECRETS-TASK-0458", "release:dt-secrets", "task:DT-ARKIV-TASK-0322", "release:dt-arkiv", "task:DT-DESKTOP-TASK-0665", "release:dt-desktop", "release:dt-config"]
@@ -625,16 +641,16 @@ critical_path = ["task:SKILLS-TASK-0301", "task:SKILLS-TASK-0308", "task:SKILLS-
 [plan_decision.plan.base]
 dt-arkiv = "605ab95244f64875916bf7ec85c6902f845e67ec"
 dt-config = "9e66f5d1902bd813b49c4c166b3ac6bfc19365cc"
-dt-desktop = "54bf0bf48d3452cbff8c3a9975b9385b51aaa35e"
+dt-desktop = "1f6887d4fd88803be9eff06df5c88d4f963375ea"
 dt-install = "d9d20a39a1ac937cc3021e4267b566b4f22fbf80"
 dt-kernel = "915e8242f8667445d42a462d7786489f4c4639d4"
 dt-lab = "1b742f30ac011931dfb9ac7713f9c6d3e75be27b"
 dt-net = "75dd2552bcb263c9fa05d04783922935da24eae7"
 dt-office = "1abbf3811dc6cdefecceb59a1dcd18ddee2f7396"
-dt-secrets = "3715454023aa4e0542bc883007177a0e64cff015"
+dt-secrets = "46eddca89fe9726f6895f8e704c9ca9617880d11"
 dt-shared = "9a529d7c64ed7cd18797c285cad126e2a40243c1"
 dt-workspace = "2f3e6588b5deb70438f0abef66435fed81023b45"
-skills = "2dd4f04756f1180e251a8b1c8a6aec7f1a301367"
+skills = "6aacc53c35311279ec81e145ad3d370a6bc15f14"
 
 [[plan_decision.plan.task]]
 id = "DT-SHARED-TASK-0647"
@@ -1407,10 +1423,6 @@ member = "dt-shared"
 [[plan_decision.plan.task]]
 id = "DT-DESKTOP-TASK-0521"
 member = "dt-desktop"
-
-[[plan_decision.plan.task]]
-id = "DT-INSTALL-TASK-0042"
-member = "dt-install"
 
 [[plan_decision.plan.task]]
 id = "DT-WORKSPACE-TASK-0922"
@@ -3636,11 +3648,6 @@ kind = "release"
 [[plan_decision.plan.wait]]
 before = "task:DT-DESKTOP-TASK-0521"
 after = "release:dt-desktop"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-INSTALL-TASK-0042"
-after = "release:dt-install"
 kind = "release"
 
 [[plan_decision.plan.wait]]
