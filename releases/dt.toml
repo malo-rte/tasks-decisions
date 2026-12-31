@@ -4621,6 +4621,13 @@ plan = 4581
 at = 2026-12-31T01:01:09Z
 seq = 4582
 
+[[train]]
+event = "stopped"
+plan = 4537
+reason = "the lead of the product changed the plan of the release"
+at = 2026-12-31T01:01:20Z
+seq = 4583
+
 [[placed]]
 id = "DT-INSTALL-TASK-0070"
 from = 20
