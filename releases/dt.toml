@@ -19,6 +19,12 @@ reason = "the developer made a new decision on the plan of the release"
 at = 2026-12-31T10:02:36Z
 seq = 4622
 
+[[train]]
+event = "started"
+plan = 4623
+at = 2026-12-31T10:34:41Z
+seq = 4624
+
 [[placed]]
 id = "DT-WORKSPACE-TASK-1476"
 by = "dt-office"
