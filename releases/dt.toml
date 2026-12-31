@@ -4820,6 +4820,12 @@ reason = "the developer stopped the release train"
 at = 2026-12-31T03:18:26Z
 seq = 4602
 
+[[train]]
+event = "started"
+plan = 4590
+at = 2026-12-31T03:20:01Z
+seq = 4603
+
 [[placed]]
 id = "DT-INSTALL-TASK-0070"
 from = 20
