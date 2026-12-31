@@ -4542,3 +4542,10 @@ from = 20
 by = "dt-office"
 at = 2026-12-30T08:21:52Z
 seq = 335
+
+[[confirmed]]
+story = "DT-STORY-0015"
+criteria = ["Each user manual of the round is checked against the code and the --help of its programs, and every difference is fixed or filed", "The round runs as a release of its own, with no other feature work"]
+tasks = ["DT-DESKTOP-TASK-0429", "DT-DESKTOP-TASK-0430", "DT-DESKTOP-TASK-0431"]
+at = 2026-12-31T00:34:05Z
+seq = 4579
