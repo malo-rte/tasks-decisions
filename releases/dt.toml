@@ -1345,6 +1345,12 @@ to = 24
 at = 2027-01-01T05:11:56Z
 seq = 4894
 
+[[postponed]]
+task = "DT-WORKSPACE-TASK-0986"
+to = 24
+at = 2027-01-01T05:30:41Z
+seq = 4897
+
 [[removed]]
 task = "DT-INSTALL-TASK-0070"
 at = 2026-12-31T10:41:57Z
@@ -1820,11 +1826,21 @@ by = "dt-office"
 at = 2027-01-01T05:26:11Z
 seq = 4896
 
+[[plan_decision]]
+proposal = "dt-office:01MB5TGJEE7J14YFEFKG8PSCB6"
+number = 22
+outcome = "edited"
+reason = "Postpone DT-WORKSPACE-TASK-0986 to release 24 of dt."
+keeps_train = true
+by = "dt-office"
+at = 2027-01-01T05:30:41Z
+seq = 4898
+
 [plan_decision.plan]
 product = "dt"
 number = 22
 by = "dt-office"
-at = 2027-01-01T05:26:05Z
+at = 2027-01-01T05:30:25Z
 stories = []
 order = ["skills", "dt-shared", "dt-secrets", "dt-workspace", "dt-office", "dt-arkiv", "dt-desktop", "dt-lab", "dt-config", "dt-net", "dt-install", "dt-kernel"]
 critical_path = ["task:SKILLS-TASK-0301", "task:SKILLS-TASK-0308", "task:SKILLS-TASK-0309", "task:SKILLS-TASK-0310", "release:skills", "task:DT-SHARED-TASK-0769", "release:dt-shared", "task:DT-SECRETS-TASK-0622", "task:DT-SECRETS-TASK-0458", "release:dt-secrets", "task:DT-ARKIV-TASK-0322", "release:dt-arkiv", "task:DT-DESKTOP-TASK-0665", "release:dt-desktop", "release:dt-config"]
@@ -1836,7 +1852,7 @@ dt-desktop = "0f26b4d2b5505bc8e599f63b8e0b9b1074dcc2a9"
 dt-install = "33850b757e8b7d5b8b824870ba30e1d94d7ada58"
 dt-kernel = "020ef4f94bceaa9784d23763fde0f7362c2c6eac"
 dt-lab = "ad7f16dce8050f64b1601b09015397b7f8d21718"
-dt-net = "bfc0ed23604a9f33d100eb8fb7a800787864cf0d"
+dt-net = "dbf62564b61795ea51635f4cb3825aea89ba1969"
 dt-office = "55d08f175f1ab7c174dca5390fc7a6668566a039"
 dt-secrets = "a2f3be6dee4d2aae73064c26eb92f3a5fe35c314"
 dt-shared = "4ed7385257d5e8f93f5e0b4e9a6b08afc1cdb6be"
@@ -1885,10 +1901,6 @@ member = "dt-workspace"
 
 [[plan_decision.plan.task]]
 id = "DT-WORKSPACE-TASK-0982"
-member = "dt-workspace"
-
-[[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0986"
 member = "dt-workspace"
 
 [[plan_decision.plan.task]]
@@ -3340,6 +3352,10 @@ id = "DT-WORKSPACE-TASK-1467"
 member = "dt-workspace"
 
 [[plan_decision.plan.task]]
+id = "SKILLS-TASK-0412"
+member = "skills"
+
+[[plan_decision.plan.task]]
 id = "DT-OFFICE-TASK-0274"
 member = "dt-office"
 
@@ -3845,11 +3861,6 @@ kind = "task"
 
 [[plan_decision.plan.wait]]
 before = "task:DT-WORKSPACE-TASK-0982"
-after = "release:dt-workspace"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0986"
 after = "release:dt-workspace"
 kind = "release"
 
@@ -6104,6 +6115,21 @@ after = "release:dt-workspace"
 kind = "release"
 
 [[plan_decision.plan.wait]]
+before = "task:SKILLS-TASK-0412"
+after = "release:skills"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:SKILLS-TASK-0412"
+after = "task:DT-OFFICE-TASK-0274"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "release:skills"
+after = "release:dt-office"
+kind = "work"
+
+[[plan_decision.plan.wait]]
 before = "task:DT-OFFICE-TASK-0274"
 after = "release:dt-office"
 kind = "release"
@@ -6697,11 +6723,6 @@ kind = "release"
 before = "task:DT-WORKSPACE-TASK-1479"
 after = "release:dt-workspace"
 kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "release:skills"
-after = "release:dt-office"
-kind = "dependency"
 
 [[plan_decision.plan.wait]]
 before = "release:skills"
@@ -7345,6 +7366,11 @@ waits_for = "the field with the entry's local time that dt-secrets adds in its h
 why = "mark"
 
 [[plan_decision.plan.outside]]
+task = "DT-NET-TASK-0090"
+waits_for = "dt-office's answer 01MB7TM2C8Y3CXCZ46KK6Q860B: the well-known bus name of dt-netd, which the build property is served on"
+why = "mark"
+
+[[plan_decision.plan.outside]]
 task = "DT-OFFICE-TASK-0178"
 waits_for = "dt-workspace's list of configurations that are not reproducible (message 01MB5XN2QRTBD3AHW1ZA4AY5HZ)"
 why = "mark"
@@ -7362,6 +7388,11 @@ why = "mark"
 [[plan_decision.plan.outside]]
 task = "DT-DESKTOP-TASK-0646"
 waits_for = "a Nix build of the flake on the host: nix flake lock, nix flake check and nix build of each package"
+why = "mark"
+
+[[plan_decision.plan.outside]]
+task = "DT-OFFICE-TASK-0274"
+waits_for = "the tasks that dt-workspace, dt-desktop, dt-secrets, dt-net and dt-install file for the settings handoffs of 2027-01-01"
 why = "mark"
 
 [[plan_decision.plan.outside]]
