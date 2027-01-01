@@ -1,8 +1,32 @@
 number = 26
-tasks = ["DT-WORKSPACE-TASK-1411"]
+tasks = ["DT-WORKSPACE-TASK-1411", "DT-NET-TASK-0193", "DT-NET-TASK-0194", "DT-NET-TASK-0195", "DT-NET-TASK-0196"]
 
 [[placed]]
 id = "DT-WORKSPACE-TASK-1411"
 by = "dt-office"
 at = 2026-12-29T09:34:58Z
 seq = 1
+
+[[placed]]
+id = "DT-NET-TASK-0193"
+by = "dt-office"
+at = 2027-01-01T07:38:34Z
+seq = 2
+
+[[placed]]
+id = "DT-NET-TASK-0194"
+by = "dt-office"
+at = 2027-01-01T07:38:34Z
+seq = 3
+
+[[placed]]
+id = "DT-NET-TASK-0195"
+by = "dt-office"
+at = 2027-01-01T07:38:34Z
+seq = 4
+
+[[placed]]
+id = "DT-NET-TASK-0196"
+by = "dt-office"
+at = 2027-01-01T07:38:34Z
+seq = 5
