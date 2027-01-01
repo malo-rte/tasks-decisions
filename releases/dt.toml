@@ -8124,6 +8124,14 @@ plan = 4945
 at = 2027-01-01T16:01:38Z
 seq = 4950
 
+[[train]]
+event = "stopped"
+plan = 4945
+member = "dt-kernel"
+reason = """the release of dt-kernel failed; its member reported that the release failed: release-request: tag (fix on main): git --no-pager tag -s v0.1.0 -m 0.1.0 exited 128: "Couldn't get agent socket". Steps 1 to 9 passed, with the full test run. Nothing is pushed and no tag exists; the release commit and the merge are only in the local checkout. Cause: project.kdl of dt-kernel does not list the host access ssh-agent, so the container has no connection to the SSH agent and git cannot use the release key. The script prints "fix on main", but the fix is on next: I add ssh-agent to project.kdl there. Please then (1) review that commit, (2) start the container of dt-kernel again and grant ssh-agent, and (3) send the release request again."""
+at = 2027-01-01T16:07:17Z
+seq = 4952
+
 [[placed]]
 id = "DT-WORKSPACE-TASK-1476"
 by = "dt-office"
