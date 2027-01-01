@@ -7397,6 +7397,12 @@ reason = "the trial release of skills found steps of its release that would fail
 at = 2027-01-01T03:09:40Z
 seq = 4875
 
+[[train]]
+event = "started"
+plan = 4880
+at = 2027-01-01T04:58:02Z
+seq = 4881
+
 [[placed]]
 id = "DT-WORKSPACE-TASK-1476"
 by = "dt-office"
