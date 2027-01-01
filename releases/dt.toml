@@ -8094,6 +8094,12 @@ reason = "the trial release of dt-shared found steps of its release that would f
 at = 2027-01-01T08:10:17Z
 seq = 4949
 
+[[train]]
+event = "started"
+plan = 4945
+at = 2027-01-01T16:01:38Z
+seq = 4950
+
 [[placed]]
 id = "DT-WORKSPACE-TASK-1476"
 by = "dt-office"
