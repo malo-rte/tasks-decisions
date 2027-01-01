@@ -8156,6 +8156,12 @@ reason = """the release of dt-kernel failed; its member reported that the releas
 at = 2027-01-01T16:07:17Z
 seq = 4952
 
+[[train]]
+event = "started"
+plan = 4945
+at = 2027-01-01T17:36:15Z
+seq = 4956
+
 [[placed]]
 id = "DT-WORKSPACE-TASK-1476"
 by = "dt-office"
