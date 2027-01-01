@@ -1662,6 +1662,12 @@ tell = ["dt-office", "dt-shared", "dt-workspace", "dt-secrets", "dt-arkiv", "dt-
 packages = "built"
 at = 2027-01-01T05:03:20Z
 
+[[release_closed]]
+key = "01MB84NS1467ENMWHZN49Z0CE6"
+outcome = "failed"
+why = 'its member reported that the release failed: release-request: verify (fix on next): ./run-all-tests.sh exited 1. Only the check "changelog" failed; the 11 other checks passed. run-all-tests.sh passes --require-unreleased to check_changelog.py, but the release renames the Unreleased section to 0.1.0, so the check fails in every release. This is a fault of the runner, not of the kernel module. Nothing was committed, tagged or pushed. I remove the option in a commit on next. Please review that commit and send the release request again.'
+at = 2027-01-01T08:10:14Z
+
 [[release_told]]
 key = "01MB7STGJ5A064CZRT4BSB9GWB"
 to = ["dt-embedded"]
