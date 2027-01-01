@@ -8086,6 +8086,14 @@ plan = 4906
 at = 2027-01-01T08:03:21Z
 seq = 4940
 
+[[train]]
+event = "stopped"
+plan = 4945
+member = "dt-shared"
+reason = "the trial release of dt-shared found steps of its release that would fail: version: /opt/venv/bin/python3 /run/user/1000/taskctl-trial-8bc362efae59cfd1/checkout/.claude/skills/release/scripts/bump-version --root /tmp/release-trial-gtcq2edu/project minor exited 1: error: could not download file from 'https://static.rust-lang.org/dist/channel-rust-1.99.0.toml.sha256' to '/opt/rustup/tmp/rjhc0_0gh61aar8p_file': error downloading file: error sendin (requirement: version), so the train sent no request to dt-shared or to dt-secrets, dt-workspace, dt-arkiv, dt-desktop, dt-lab, dt-config, dt-net, dt-install and dt-office, which wait for its release; the train goes on once dt-shared fixes the steps that its trial release reported"
+at = 2027-01-01T08:10:17Z
+seq = 4949
+
 [[placed]]
 id = "DT-WORKSPACE-TASK-1476"
 by = "dt-office"
