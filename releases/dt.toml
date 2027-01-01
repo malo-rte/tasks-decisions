@@ -1225,6 +1225,12 @@ commits = ["8d9cbaa84b3ce7c259fb12e5a55f7b91236050ee"]
 at = 2027-01-01T03:08:59Z
 seq = 4872
 
+[[approved]]
+task = "DT-DESKTOP-TASK-0479"
+commits = ["e5addab91e2e096b27be5bb52c498775bc4fd1eb"]
+at = 2027-01-01T03:08:59Z
+seq = 4873
+
 [[postponed]]
 task = "DT-INSTALL-TASK-0009"
 to = 23
