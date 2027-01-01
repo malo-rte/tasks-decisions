@@ -1726,6 +1726,14 @@ outcome = "failed"
 why = """its member reported that the release failed: release-request: tag (fix on main): git --no-pager tag -s v0.1.0 -m 0.1.0 exited 128: "Couldn't get agent socket". Steps 1 to 9 passed, with the full test run. Nothing is pushed and no tag exists; the release commit and the merge are only in the local checkout. Cause: project.kdl of dt-kernel does not list the host access ssh-agent, so the container has no connection to the SSH agent and git cannot use the release key. The script prints "fix on main", but the fix is on next: I add ssh-agent to project.kdl there. Please then (1) review that commit, (2) start the container of dt-kernel again and grant ssh-agent, and (3) send the release request again."""
 at = 2027-01-01T16:07:08Z
 
+[[release_closed]]
+key = "01MB956BG8PVHQEQ6NBQ620JN2"
+outcome = "released"
+tag = "v0.1.0"
+tip = "a06003064d79df0e8f2856cc3e28ecbc854fc0a6"
+packages = "built"
+at = 2027-01-01T17:40:00Z
+
 [[release_told]]
 key = "01MB7STGJ5A064CZRT4BSB9GWB"
 to = ["dt-embedded"]
