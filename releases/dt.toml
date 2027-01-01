@@ -853,6 +853,12 @@ to = 23
 at = 2026-12-31T19:06:07Z
 seq = 4719
 
+[[postponed]]
+task = "DT-WORKSPACE-TASK-0983"
+to = 24
+at = 2027-01-01T03:07:48Z
+seq = 4806
+
 [[removed]]
 task = "DT-INSTALL-TASK-0070"
 at = 2026-12-31T10:41:57Z
@@ -1247,11 +1253,21 @@ by = "dt-office"
 at = 2027-01-01T03:01:25Z
 seq = 4805
 
+[[plan_decision]]
+proposal = "dt-office:01MB5TGJEE7J14YFEFKG8PSCB6"
+number = 22
+outcome = "edited"
+reason = "Postpone DT-WORKSPACE-TASK-0983 to release 24 of dt."
+keeps_train = true
+by = "dt-office"
+at = 2027-01-01T03:07:48Z
+seq = 4807
+
 [plan_decision.plan]
 product = "dt"
 number = 22
 by = "dt-office"
-at = 2027-01-01T03:01:22Z
+at = 2027-01-01T03:07:47Z
 stories = []
 order = ["skills", "dt-shared", "dt-secrets", "dt-workspace", "dt-office", "dt-arkiv", "dt-desktop", "dt-lab", "dt-config", "dt-net", "dt-install", "dt-kernel"]
 critical_path = ["task:SKILLS-TASK-0301", "task:SKILLS-TASK-0308", "task:SKILLS-TASK-0309", "task:SKILLS-TASK-0310", "release:skills", "task:DT-SHARED-TASK-0769", "release:dt-shared", "task:DT-SECRETS-TASK-0622", "task:DT-SECRETS-TASK-0458", "release:dt-secrets", "task:DT-ARKIV-TASK-0322", "release:dt-arkiv", "task:DT-DESKTOP-TASK-0665", "release:dt-desktop", "release:dt-config"]
@@ -1265,7 +1281,7 @@ dt-kernel = "020ef4f94bceaa9784d23763fde0f7362c2c6eac"
 dt-lab = "ad7f16dce8050f64b1601b09015397b7f8d21718"
 dt-net = "75dd2552bcb263c9fa05d04783922935da24eae7"
 dt-office = "b0ae3ad007aaf7333d8678cb7bc3c0b6bf9f9093"
-dt-secrets = "88e66d45330dbacaff3d063533e1c1ed2dc3f441"
+dt-secrets = "e4ffac22f492fe2209f5be46f526193568ff728b"
 dt-shared = "66ab4f5751622e20fa980839197470e486bca965"
 dt-workspace = "367bfd6573a676324f3d4a1a09025ea53f97ba69"
 skills = "89be8600671b31da0cde495c2b6538d968285a64"
@@ -1295,8 +1311,16 @@ id = "DT-SECRETS-TASK-0458"
 member = "dt-secrets"
 
 [[plan_decision.plan.task]]
+id = "DT-WORKSPACE-TASK-1257"
+member = "dt-workspace"
+
+[[plan_decision.plan.task]]
 id = "DT-CONFIG-TASK-0084"
 member = "dt-config"
+
+[[plan_decision.plan.task]]
+id = "DT-SHARED-TASK-0614"
+member = "dt-shared"
 
 [[plan_decision.plan.task]]
 id = "DT-WORKSPACE-TASK-0981"
@@ -1304,10 +1328,6 @@ member = "dt-workspace"
 
 [[plan_decision.plan.task]]
 id = "DT-WORKSPACE-TASK-0982"
-member = "dt-workspace"
-
-[[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-0983"
 member = "dt-workspace"
 
 [[plan_decision.plan.task]]
@@ -1708,10 +1728,6 @@ member = "dt-secrets"
 
 [[plan_decision.plan.task]]
 id = "DT-WORKSPACE-TASK-1256"
-member = "dt-workspace"
-
-[[plan_decision.plan.task]]
-id = "DT-WORKSPACE-TASK-1257"
 member = "dt-workspace"
 
 [[plan_decision.plan.task]]
@@ -3210,9 +3226,39 @@ after = "release:dt-secrets"
 kind = "release"
 
 [[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-1257"
+after = "release:dt-workspace"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-WORKSPACE-TASK-1257"
+after = "task:DT-CONFIG-TASK-0084"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "release:dt-workspace"
+after = "release:dt-config"
+kind = "work"
+
+[[plan_decision.plan.wait]]
 before = "task:DT-CONFIG-TASK-0084"
 after = "release:dt-config"
 kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-SHARED-TASK-0614"
+after = "release:dt-shared"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-SHARED-TASK-0614"
+after = "task:DT-WORKSPACE-TASK-0981"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "release:dt-shared"
+after = "release:dt-workspace"
+kind = "work"
 
 [[plan_decision.plan.wait]]
 before = "task:DT-WORKSPACE-TASK-0981"
@@ -3220,12 +3266,12 @@ after = "release:dt-workspace"
 kind = "release"
 
 [[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0982"
-after = "release:dt-workspace"
-kind = "release"
+before = "task:DT-SHARED-TASK-0614"
+after = "task:DT-WORKSPACE-TASK-0982"
+kind = "task"
 
 [[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-0983"
+before = "task:DT-WORKSPACE-TASK-0982"
 after = "release:dt-workspace"
 kind = "release"
 
@@ -3695,11 +3741,6 @@ after = "task:DT-WORKSPACE-TASK-1119"
 kind = "task"
 
 [[plan_decision.plan.wait]]
-before = "release:dt-shared"
-after = "release:dt-workspace"
-kind = "work"
-
-[[plan_decision.plan.wait]]
 before = "task:DT-WORKSPACE-TASK-1403"
 after = "task:DT-WORKSPACE-TASK-1119"
 kind = "task"
@@ -3801,11 +3842,6 @@ kind = "release"
 
 [[plan_decision.plan.wait]]
 before = "task:DT-WORKSPACE-TASK-1256"
-after = "release:dt-workspace"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-WORKSPACE-TASK-1257"
 after = "release:dt-workspace"
 kind = "release"
 
@@ -6679,7 +6715,7 @@ project = "dt-shared"
 
 [[plan_decision.plan.outside]]
 task = "DT-CONFIG-TASK-0084"
-waits_for = "dt-workspace adds a wsctl command that lists the registered projects with their working trees (handoff 01MB39ZP4QKMN2N8S43EV5PCD6), and the status call for a bar of its handoff of 2026-12-28; the bar module also waits for the choice of DT-CONFIG-TASK-0007"
+waits_for = "dt-workspace adds a wsctl command that lists the registered projects with their working trees (handoff 01MB39ZP4QKMN2N8S43EV5PCD6), and releases RUN-LIST of DT-WORKSPACE-TASK-1257; the bar module also waits for the choice of DT-CONFIG-TASK-0007"
 why = "mark"
 
 [[plan_decision.plan.outside]]
