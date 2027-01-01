@@ -1,0 +1,3 @@
+by = "dt-office"
+since = 2027-01-01T00:42:26Z
+questions = ["Should the image view of dt-shared draw an image in iTerm2's protocol (WezTerm, Konsole) after Sixel and before the line of text, or keep kitty, Sixel, then text only?"]
