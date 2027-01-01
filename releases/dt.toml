@@ -7325,6 +7325,14 @@ plan = 4623
 at = 2026-12-31T10:34:41Z
 seq = 4624
 
+[[train]]
+event = "stopped"
+plan = 4807
+member = "skills"
+reason = "the trial release of skills found steps of its release that would fail: image: the image localhost/ws-tools:917424b3b961 was built before the commit 61de745b59e1 on `next` changed the profiles of its container; `wsctl product member up skills dt --rebuild` builds it again, so the train sent no request to skills or to dt-shared, dt-workspace, dt-office, dt-secrets, dt-arkiv, dt-desktop, dt-lab, dt-config, dt-net, dt-install and dt-kernel, which wait for its release; the train goes on once skills fixes the steps that its trial release reported"
+at = 2027-01-01T03:09:40Z
+seq = 4875
+
 [[placed]]
 id = "DT-WORKSPACE-TASK-1476"
 by = "dt-office"
