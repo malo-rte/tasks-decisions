@@ -1593,6 +1593,12 @@ to = 24
 at = 2027-01-01T08:04:47Z
 seq = 4941
 
+[[postponed]]
+task = "DT-OFFICE-TASK-0181"
+to = 24
+at = 2027-01-01T08:05:12Z
+seq = 4943
+
 [[removed]]
 task = "DT-INSTALL-TASK-0070"
 at = 2026-12-31T10:41:57Z
@@ -2207,11 +2213,21 @@ by = "dt-office"
 at = 2027-01-01T08:04:47Z
 seq = 4942
 
+[[plan_decision]]
+proposal = "dt-office:01MB5TGJEE7J14YFEFKG8PSCB6"
+number = 22
+outcome = "edited"
+reason = "Postpone DT-OFFICE-TASK-0181 to release 24 of dt."
+keeps_train = true
+by = "dt-office"
+at = 2027-01-01T08:05:12Z
+seq = 4944
+
 [plan_decision.plan]
 product = "dt"
 number = 22
 by = "dt-office"
-at = 2027-01-01T08:04:42Z
+at = 2027-01-01T08:05:08Z
 stories = []
 order = ["skills", "dt-shared", "dt-secrets", "dt-workspace", "dt-office", "dt-arkiv", "dt-desktop", "dt-lab", "dt-config", "dt-net", "dt-install", "dt-kernel"]
 critical_path = ["task:SKILLS-TASK-0301", "task:SKILLS-TASK-0308", "task:SKILLS-TASK-0309", "task:SKILLS-TASK-0310", "release:skills", "task:DT-SHARED-TASK-0769", "release:dt-shared", "task:DT-SECRETS-TASK-0622", "task:DT-SECRETS-TASK-0458", "release:dt-secrets", "task:DT-ARKIV-TASK-0322", "release:dt-arkiv", "task:DT-DESKTOP-TASK-0665", "release:dt-desktop", "release:dt-config"]
@@ -3105,10 +3121,6 @@ member = "dt-workspace"
 [[plan_decision.plan.task]]
 id = "DT-WORKSPACE-TASK-0938"
 member = "dt-workspace"
-
-[[plan_decision.plan.task]]
-id = "DT-OFFICE-TASK-0181"
-member = "dt-office"
 
 [[plan_decision.plan.task]]
 id = "DT-WORKSPACE-TASK-0939"
@@ -5502,11 +5514,6 @@ after = "release:dt-workspace"
 kind = "release"
 
 [[plan_decision.plan.wait]]
-before = "task:DT-OFFICE-TASK-0181"
-after = "release:dt-office"
-kind = "release"
-
-[[plan_decision.plan.wait]]
 before = "task:DT-WORKSPACE-TASK-0939"
 after = "release:dt-workspace"
 kind = "release"
@@ -7821,11 +7828,6 @@ why = "mark"
 [[plan_decision.plan.outside]]
 task = "DT-OFFICE-TASK-0178"
 waits_for = "the six members' tasks for the handoffs of reproducible configuration of 2027-01-01"
-why = "mark"
-
-[[plan_decision.plan.outside]]
-task = "DT-OFFICE-TASK-0181"
-waits_for = "dt-shared's commit of the new header, handoff 01MB6R5S7TJCMSBJWHYDRQNF2D"
 why = "mark"
 
 [[plan_decision.plan.outside]]
