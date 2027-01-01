@@ -1686,6 +1686,12 @@ outcome = "failed"
 why = 'its member reported that the release failed: release-request: verify (fix on next): ./run-all-tests.sh exited 1. Only the check "changelog" failed; the 11 other checks passed. run-all-tests.sh passes --require-unreleased to check_changelog.py, but the release renames the Unreleased section to 0.1.0, so the check fails in every release. This is a fault of the runner, not of the kernel module. Nothing was committed, tagged or pushed. I remove the option in a commit on next. Please review that commit and send the release request again.'
 at = 2027-01-01T08:10:14Z
 
+[[release_closed]]
+key = "01MB900BBX8MF8PVXYD51D592V"
+outcome = "failed"
+why = """its member reported that the release failed: release-request: tag (fix on main): git --no-pager tag -s v0.1.0 -m 0.1.0 exited 128: "Couldn't get agent socket". Steps 1 to 9 passed, with the full test run. Nothing is pushed and no tag exists; the release commit and the merge are only in the local checkout. Cause: project.kdl of dt-kernel does not list the host access ssh-agent, so the container has no connection to the SSH agent and git cannot use the release key. The script prints "fix on main", but the fix is on next: I add ssh-agent to project.kdl there. Please then (1) review that commit, (2) start the container of dt-kernel again and grant ssh-agent, and (3) send the release request again."""
+at = 2027-01-01T16:07:08Z
+
 [[release_told]]
 key = "01MB7STGJ5A064CZRT4BSB9GWB"
 to = ["dt-embedded"]
