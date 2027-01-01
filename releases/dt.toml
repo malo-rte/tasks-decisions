@@ -1661,6 +1661,16 @@ postponed = ["DT-KERNEL-TASK-0003"]
 removed = []
 at = 2027-01-01T08:08:07Z
 
+[[release_started]]
+key = "01MB900BBX8MF8PVXYD51D592V"
+member = "dt-kernel"
+main = "6cc342636baac6093ff555a8e1ee8173e316fe47"
+approved = ["dbf6efce84e7d2f37e7a630de07cf8dce192198c", "acbaf8ecc1eaf3465902aa47985d4b11ce2dc9c1", "915e8242f8667445d42a462d7786489f4c4639d4", "020ef4f94bceaa9784d23763fde0f7362c2c6eac", "f74f404a85c5a80a12299203f26b6cae3dde9f29", "824f9e415e2c76cdfc7fce71c798ed4a3689dcb0"]
+revert = []
+postponed = ["DT-KERNEL-TASK-0003"]
+removed = []
+at = 2027-01-01T16:05:50Z
+
 [[release_closed]]
 key = "01MB7STGJ5A064CZRT4BSB9GWB"
 outcome = "released"
