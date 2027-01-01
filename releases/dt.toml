@@ -1426,6 +1426,11 @@ key = "01MB7STGJ5A064CZRT4BSB9GWB"
 to = ["dt-lab"]
 at = 2027-01-01T05:32:07Z
 
+[[release_told]]
+key = "01MB7STGJ5A064CZRT4BSB9GWB"
+to = ["dt-config"]
+at = 2027-01-01T05:32:07Z
+
 [[plan_decision]]
 proposal = "dt-office:01MB5TGJEE7J14YFEFKG8PSCB6"
 number = 22
