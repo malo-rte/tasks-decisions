@@ -1411,6 +1411,11 @@ key = "01MB7STGJ5A064CZRT4BSB9GWB"
 to = ["dt-secrets"]
 at = 2027-01-01T05:32:06Z
 
+[[release_told]]
+key = "01MB7STGJ5A064CZRT4BSB9GWB"
+to = ["dt-arkiv"]
+at = 2027-01-01T05:32:06Z
+
 [[plan_decision]]
 proposal = "dt-office:01MB5TGJEE7J14YFEFKG8PSCB6"
 number = 22
