@@ -1351,6 +1351,12 @@ to = 24
 at = 2027-01-01T05:30:41Z
 seq = 4897
 
+[[postponed]]
+task = "DT-KERNEL-TASK-0003"
+to = 24
+at = 2027-01-01T05:47:01Z
+seq = 4899
+
 [[removed]]
 task = "DT-INSTALL-TASK-0070"
 at = 2026-12-31T10:41:57Z
@@ -1905,25 +1911,35 @@ by = "dt-office"
 at = 2027-01-01T05:30:41Z
 seq = 4898
 
+[[plan_decision]]
+proposal = "dt-office:01MB5TGJEE7J14YFEFKG8PSCB6"
+number = 22
+outcome = "edited"
+reason = "Postpone DT-KERNEL-TASK-0003 to release 24 of dt."
+keeps_train = true
+by = "dt-office"
+at = 2027-01-01T05:47:01Z
+seq = 4900
+
 [plan_decision.plan]
 product = "dt"
 number = 22
 by = "dt-office"
-at = 2027-01-01T05:30:25Z
+at = 2027-01-01T05:46:57Z
 stories = []
-order = ["skills", "dt-shared", "dt-secrets", "dt-workspace", "dt-office", "dt-arkiv", "dt-desktop", "dt-lab", "dt-config", "dt-net", "dt-install", "dt-kernel"]
+order = ["skills", "dt-shared", "dt-secrets", "dt-workspace", "dt-arkiv", "dt-desktop", "dt-lab", "dt-config", "dt-net", "dt-install", "dt-office", "dt-kernel"]
 critical_path = ["task:SKILLS-TASK-0301", "task:SKILLS-TASK-0308", "task:SKILLS-TASK-0309", "task:SKILLS-TASK-0310", "release:skills", "task:DT-SHARED-TASK-0769", "release:dt-shared", "task:DT-SECRETS-TASK-0622", "task:DT-SECRETS-TASK-0458", "release:dt-secrets", "task:DT-ARKIV-TASK-0322", "release:dt-arkiv", "task:DT-DESKTOP-TASK-0665", "release:dt-desktop", "release:dt-config"]
 
 [plan_decision.plan.base]
 dt-arkiv = "1b3a719d5ffd7ff89797d27b298a0475563facc0"
 dt-config = "b240ebbaff37c055e6580c2453976e344bbe3b24"
 dt-desktop = "0f26b4d2b5505bc8e599f63b8e0b9b1074dcc2a9"
-dt-install = "33850b757e8b7d5b8b824870ba30e1d94d7ada58"
-dt-kernel = "020ef4f94bceaa9784d23763fde0f7362c2c6eac"
+dt-install = "d157fd7ef8b0a230e591d24dfa4b6643b33d96cd"
+dt-kernel = "824f9e415e2c76cdfc7fce71c798ed4a3689dcb0"
 dt-lab = "ad7f16dce8050f64b1601b09015397b7f8d21718"
-dt-net = "dbf62564b61795ea51635f4cb3825aea89ba1969"
-dt-office = "55d08f175f1ab7c174dca5390fc7a6668566a039"
-dt-secrets = "a2f3be6dee4d2aae73064c26eb92f3a5fe35c314"
+dt-net = "1961e6e34d63078e30370765e090d70b8b8838d1"
+dt-office = "d7baace088188ea096a052b353cc24f49637be7a"
+dt-secrets = "1f6258c1eab8f8008fff29c84621b39f3c69090a"
 dt-shared = "4ed7385257d5e8f93f5e0b4e9a6b08afc1cdb6be"
 dt-workspace = "d2da6119429a7b4e484a401d530c92f748983bc4"
 skills = "78bdeacdb06882f10eeeff297363e56b271b7fe3"
@@ -2745,6 +2761,14 @@ id = "DT-ARKIV-TASK-0290"
 member = "dt-arkiv"
 
 [[plan_decision.plan.task]]
+id = "DT-NET-TASK-0020"
+member = "dt-net"
+
+[[plan_decision.plan.task]]
+id = "DT-NET-TASK-0008"
+member = "dt-net"
+
+[[plan_decision.plan.task]]
 id = "DT-NET-TASK-0090"
 member = "dt-net"
 
@@ -3425,6 +3449,10 @@ id = "SKILLS-TASK-0412"
 member = "skills"
 
 [[plan_decision.plan.task]]
+id = "DT-INSTALL-TASK-0096"
+member = "dt-install"
+
+[[plan_decision.plan.task]]
 id = "DT-OFFICE-TASK-0274"
 member = "dt-office"
 
@@ -3586,14 +3614,6 @@ member = "dt-kernel"
 
 [[plan_decision.plan.task]]
 id = "DT-KERNEL-TASK-0002"
-member = "dt-kernel"
-
-[[plan_decision.plan.task]]
-id = "DT-KERNEL-TASK-0004"
-member = "dt-kernel"
-
-[[plan_decision.plan.task]]
-id = "DT-KERNEL-TASK-0003"
 member = "dt-kernel"
 
 [[plan_decision.plan.task]]
@@ -3783,6 +3803,10 @@ member = "dt-install"
 [[plan_decision.plan.task]]
 id = "DT-INSTALL-TASK-0087"
 member = "dt-install"
+
+[[plan_decision.plan.task]]
+id = "DT-KERNEL-TASK-0004"
+member = "dt-kernel"
 
 [[plan_decision.plan.task]]
 id = "DT-LAB-TASK-0084"
@@ -5094,6 +5118,41 @@ after = "release:dt-arkiv"
 kind = "release"
 
 [[plan_decision.plan.wait]]
+before = "task:DT-NET-TASK-0002"
+after = "task:DT-NET-TASK-0020"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-NET-TASK-0003"
+after = "task:DT-NET-TASK-0020"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-NET-TASK-0020"
+after = "release:dt-net"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-NET-TASK-0020"
+after = "task:DT-NET-TASK-0008"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-NET-TASK-0021"
+after = "task:DT-NET-TASK-0008"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-NET-TASK-0008"
+after = "release:dt-net"
+kind = "release"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-NET-TASK-0008"
+after = "task:DT-NET-TASK-0090"
+kind = "task"
+
+[[plan_decision.plan.wait]]
 before = "task:DT-NET-TASK-0090"
 after = "release:dt-net"
 kind = "release"
@@ -6189,12 +6248,27 @@ after = "release:skills"
 kind = "release"
 
 [[plan_decision.plan.wait]]
+before = "task:DT-INSTALL-TASK-0096"
+after = "release:dt-install"
+kind = "release"
+
+[[plan_decision.plan.wait]]
 before = "task:SKILLS-TASK-0412"
 after = "task:DT-OFFICE-TASK-0274"
 kind = "task"
 
 [[plan_decision.plan.wait]]
 before = "release:skills"
+after = "release:dt-office"
+kind = "work"
+
+[[plan_decision.plan.wait]]
+before = "task:DT-INSTALL-TASK-0096"
+after = "task:DT-OFFICE-TASK-0274"
+kind = "task"
+
+[[plan_decision.plan.wait]]
+before = "release:dt-install"
 after = "release:dt-office"
 kind = "work"
 
@@ -6469,36 +6543,6 @@ after = "release:dt-kernel"
 kind = "release"
 
 [[plan_decision.plan.wait]]
-before = "task:DT-KERNEL-TASK-0004"
-after = "release:dt-kernel"
-kind = "release"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-KERNEL-TASK-0002"
-after = "task:DT-KERNEL-TASK-0003"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:SKILLS-TASK-0401"
-after = "task:DT-KERNEL-TASK-0003"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "release:skills"
-after = "release:dt-kernel"
-kind = "work"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-KERNEL-TASK-0004"
-after = "task:DT-KERNEL-TASK-0003"
-kind = "task"
-
-[[plan_decision.plan.wait]]
-before = "task:DT-KERNEL-TASK-0003"
-after = "release:dt-kernel"
-kind = "release"
-
-[[plan_decision.plan.wait]]
 before = "task:DT-WORKSPACE-TASK-1480"
 after = "release:dt-workspace"
 kind = "release"
@@ -6739,6 +6783,11 @@ after = "release:dt-install"
 kind = "release"
 
 [[plan_decision.plan.wait]]
+before = "task:DT-KERNEL-TASK-0004"
+after = "release:dt-kernel"
+kind = "release"
+
+[[plan_decision.plan.wait]]
 before = "task:DT-LAB-TASK-0084"
 after = "release:dt-lab"
 kind = "release"
@@ -6876,6 +6925,11 @@ kind = "dependency"
 [[plan_decision.plan.wait]]
 before = "release:skills"
 after = "release:dt-install"
+kind = "dependency"
+
+[[plan_decision.plan.wait]]
+before = "release:skills"
+after = "release:dt-kernel"
 kind = "dependency"
 
 [[plan_decision.plan.wait]]
@@ -7425,18 +7479,8 @@ waits_for = "the developer's checks on the host in the manual test round DT-STOR
 why = "mark"
 
 [[plan_decision.plan.outside]]
-task = "DT-NET-TASK-0087"
-waits_for = "dt-office's answer 01MB7TM2C8Y3CXCZ46KK6Q860B: the well-known bus name of dt-netd for the D-Bus policy"
-why = "mark"
-
-[[plan_decision.plan.outside]]
 task = "DT-CONFIG-TASK-0074"
 waits_for = "the field with the entry's local time that dt-secrets adds in its handoff 01MAHC55CDZ9EA8Y2SKE137E7P"
-why = "mark"
-
-[[plan_decision.plan.outside]]
-task = "DT-NET-TASK-0090"
-waits_for = "dt-office's answer 01MB7TM2C8Y3CXCZ46KK6Q860B: the well-known bus name of dt-netd, which the build property is served on"
 why = "mark"
 
 [[plan_decision.plan.outside]]
@@ -7493,6 +7537,16 @@ why = "mark"
 task = "DT-WORKSPACE-TASK-1505"
 waits_for = "the next failure of the test in a full test run or in run-tests, whose output has the log line of 82167b88; dt-office postpones the task to release 24 if it does not fail before dt-workspace's release"
 why = "mark"
+
+[[plan_decision.plan.needs_input]]
+task = "DT-CONFIG-TASK-0007"
+member = "dt-config"
+questions = ["-"]
+
+[[plan_decision.plan.needs_input]]
+task = "DT-NET-TASK-0121"
+member = "dt-net"
+questions = ["Do you approve DT-NET-ARCH-0003 1.1, the enrollment network ENROLL for devices that do not pass 802.1X, with its one-time token and without MAC authentication bypass?"]
 
 [[plan_decision.plan.needs_input]]
 task = "DT-WORKSPACE-TASK-1493"
