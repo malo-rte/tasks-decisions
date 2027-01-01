@@ -7973,6 +7973,14 @@ plan = 4880
 at = 2027-01-01T04:58:02Z
 seq = 4881
 
+[[train]]
+event = "stopped"
+plan = 4906
+member = "dt-shared"
+reason = "the trial release of dt-shared found steps of its release that would fail: image: the image localhost/ws-tools:be4f28f3559b was built before the commit c67e6dfa674f on `next` changed the profiles of its container; `wsctl product member up dt-shared dt --rebuild` builds it again, so the train sent no request to dt-shared or to dt-secrets, dt-workspace, dt-office, dt-arkiv, dt-desktop, dt-lab, dt-config, dt-net and dt-install, which wait for its release and the trial release of dt-kernel found steps of its release that would fail: image: the image localhost/ws-tools:5634c2588b66 was built before the commit 824f9e415e2c on `next` changed the profiles of its container; `wsctl product member up dt-kernel dt --rebuild` builds it again; sign: user.signingkey is not set in the checkout's settings; the trial copied the signing settings of dt-kernel from /home/malo/ws-work/prod/dt/dt-kernel (requirement: signing); sign: git --no-pager --git-dir=/home/malo/.local/share/workspace/tasks/shared.git show HEAD:keys/release/dt-kernel.pub exited 128: fatal: path 'keys/release/dt-kernel.pub' does not exist in 'HEAD' (requirement: signing); version: /opt/venv/bin/python3 /run/user/1000/taskctl-trial-3d6911b961786a5b/checkout/.claude/skills/release/scripts/bump-version --root /tmp/release-trial-mvj2rxi3/project current exited 1: error: no canonical version source (requirement: version), so the train sent no request to dt-kernel; the train goes on once dt-shared fixes the steps that its trial release reported and dt-kernel fixes the steps that its trial release reported"
+at = 2027-01-01T07:36:05Z
+seq = 4933
+
 [[placed]]
 id = "DT-WORKSPACE-TASK-1476"
 by = "dt-office"
