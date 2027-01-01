@@ -1871,6 +1871,11 @@ key = "01MB9J89KY8GZSF42PMT3CCZNP"
 to = ["dt-net"]
 at = 2027-01-01T22:09:31Z
 
+[[release_told]]
+key = "01MB9J89KY8GZSF42PMT3CCZNP"
+to = ["dt-install"]
+at = 2027-01-01T22:09:31Z
+
 [[plan_decision]]
 proposal = "dt-office:01MB5TGJEE7J14YFEFKG8PSCB6"
 number = 22
